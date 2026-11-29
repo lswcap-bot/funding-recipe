@@ -3,6 +3,27 @@
  "deals": [
   {
    "date": "2026-11-28",
+   "company": "Lianyungang Cangchao Intelligent Painting Technology",
+   "sector": "모빌리티",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "프리시드",
+   "investors": [
+    "Industrial Securities Capital"
+   ],
+   "lead_investor": "Industrial Securities Capital",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "표면 자율주행 기술을 개발하는 창차오가 천만 위안대의 Angel++ 라운드 투자를 유치했다. 총 펀딩액은 약 1,400만 달러에 가까워지고 있으며, Industrial Securities Capital 등이 이번 라운드에 참여했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/176799-china-s-cangchao-raises-angel-round-nearing-14m-total-for-marine-autonom/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-28",
    "company": "Infobird Co., Ltd",
    "sector": "기타",
    "amount_original": {
