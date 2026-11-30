@@ -2,6 +2,232 @@
  "month": "2026-11",
  "deals": [
   {
+   "date": "2026-11-30",
+   "company": "Fedfina",
+   "sector": "핀테크",
+   "amount_original": {
+    "value": 100.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 100000000,
+   "stage": "비공개",
+   "investors": [
+    "International Finance Corporation"
+   ],
+   "lead_investor": "International Finance Corporation",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "인도의 Fedfina(Fedbank Financial Services)가 국제금융공사(IFC)로부터 중소기업 대출 확대를 위해 최대 1억 달러 규모의 담보부 선순위 대출을 확보했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/176933-ifc-backs-india-s-fedfina-with-up-to-100m-for-small-business-lending/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "company": "Astrobase",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 75.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 75000000,
+   "stage": "시리즈 A",
+   "investors": [
+    "Peak XV Partners"
+   ],
+   "lead_investor": "Peak XV Partners",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "벵갈루루 기반 스타트업 Astrobase가 7,500만 달러 규모의 투자를 유치했습니다. 동사는 SpaceX의 Raptor 엔진과 동일한 연소 사이클을 사용하는 엔진으로 구동되는 재사용 가능한 로켓을 개발 중이며, 2029년 첫 궤도 발사를 목표로 하고 있습니다.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
+    },
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/176936-india-s-astrobase-raises-75m-to-build-reusable-rockets/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "company": "Arvica",
+   "sector": "AI",
+   "amount_original": {
+    "value": 28.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 28000000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "오스트레일리아",
+   "region": "오세아니아",
+   "ai_summary_ko": "호주의 AI 기업 Arvica가 2026년 11월 GPU 클라우드 플랫폼 운영 및 아시아태평양 지역의 컴퓨팅 용량 판매 사업 확장을 위해 2,800만 달러의 투자를 유치했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/176867-australia-s-arvica-lands-28m-to-build-out-ai-compute-capacity/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "company": "Wuxi Yingwei Innovation Technology Development",
+   "sector": "AI",
+   "amount_original": {
+    "value": 137.5,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 137500000,
+   "stage": "시리즈 C",
+   "investors": [
+    "Chengtong Shengai",
+    "Suzhou Venture Capital",
+    "Yizhuang"
+   ],
+   "lead_investor": "Chengtong Shengai",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "엣지 AI 칩 기업 Wuxi Yingwei Innovation Technology Development가 시리즈 C 라운드에서 1억 3,750만 달러 이상을 조성했습니다. Chengtong Shengai가 주도하고 Suzhou Venture Capital, Yizhuang 등이 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/176899-china-s-yingwei-innovation-raises-150m-series-c-for-edge-ai-chips/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "company": "Trella",
+   "sector": "커머스",
+   "amount_original": {
+    "value": 22.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 22000000,
+   "stage": "프리시리즈C",
+   "investors": [
+    "Beltone Venture Capital",
+    "Verod-Kepple Africa Ventures"
+   ],
+   "lead_investor": "Beltone Venture Capital",
+   "country": "이집트",
+   "region": "중동/아프리카",
+   "ai_summary_ko": "이집트 물류기술 기업 Trella가 프리시리즈C 라운드에서 2,200만 달러를 조성했습니다. Beltone Venture Capital과 Verod-Kepple Africa Ventures가 주도한 이 투자는 이집트, 사우디아라비아, UAE에서 화물 네트워크 확장에 사용될 예정입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/176901-egypt-s-trella-raises-22m-pre-series-c-led-by-beltone-verod-kepple/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "company": "Ephemera",
+   "sector": "기타",
+   "amount_original": {
+    "value": 2.5,
+    "currency": "EUR",
+    "unit": "million"
+   },
+   "amount_usd": 2739250,
+   "stage": "프리시드",
+   "investors": [
+    "Xavier Niel"
+   ],
+   "lead_investor": "Xavier Niel",
+   "country": "프랑스",
+   "region": "유럽",
+   "ai_summary_ko": "프랑스 몰입형 다이닝 그룹 Ephemera가 초기 단계 투자로 250만 유로를 유치했다. 공동창립자 Jade Frommer의 발표에 따르면, 이 자금은 마드리드와 런던에서의 신규 개점을 위해 사용될 예정이며, 억만장자 Xavier Niel이 투자에 참여했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/176920-ephemera-raises-2-5m-to-take-immersive-dining-to-madrid-and-london/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "company": "Unlockt Brands",
+   "sector": "커머스",
+   "amount_original": {
+    "value": 26.8,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 26800000,
+   "stage": "시리즈 B",
+   "investors": [],
+   "lead_investor": null,
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "K-뷰티 디스트리뷰터 Unlockt Brands가 2026년 11월 미화 2,680만 달러 규모의 시리즈 B 펀딩을 완료했으며, 이를 통해 기업 가치는 1억 9,280만 달러로 평가되었습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/176924-k-beauty-distributor-unlockt-brands-raises-24m-series-b/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "company": "Seascape Intelligence",
+   "sector": "기타",
+   "amount_original": {
+    "value": 2.26,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 2260000,
+   "stage": "시드",
+   "investors": [
+    "Andrew Steel",
+    "Icehouse Ventures",
+    "Aspire"
+   ],
+   "lead_investor": "Andrew Steel",
+   "country": "뉴질랜드",
+   "region": "오세아니아",
+   "ai_summary_ko": "오클랜드 대학 스핀오프인 Seascape Intelligence가 CEO 겸 오클랜드 사업가 Andrew Steel이 주도한 시드 라운드에서 226만 달러를 조성했습니다. Icehouse Ventures와 정부 시드 펀드 Aspire도 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/176930-seascape-raises-1-91m-seed-for-satellite-boat-rescue-reflector/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "company": "Saigen",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Alphawave"
+   ],
+   "lead_investor": "Alphawave",
+   "country": "남아공",
+   "region": "중동/아프리카",
+   "ai_summary_ko": "남아공의 음성 AI 회사 Saigen이 기술 그룹 Alphawave로부터 추가 투자를 받아 음성 기술 확대 및 고객 서비스 AI 에이전트 개발을 추진합니다. 투자 금액은 공개되지 않았습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/176931-sa-s-saigen-lands-follow-on-from-alphawave-to-build-multilingual-ai-agen/"
+    }
+   ]
+  },
+  {
    "date": "2026-11-28",
    "company": "Lianyungang Cangchao Intelligent Painting Technology",
    "sector": "모빌리티",
