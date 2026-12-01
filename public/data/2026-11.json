@@ -3,6 +3,199 @@
  "deals": [
   {
    "date": "2026-11-30",
+   "company": "Supercritical",
+   "sector": "에너지",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "그로스",
+   "investors": [
+    "HSBC Innovation Banking"
+   ],
+   "lead_investor": null,
+   "country": null,
+   "region": "유럽",
+   "ai_summary_ko": "Supercritical는 탄소 제거 마켓플레이스로서 HSBC Innovation Banking의 UK Climate Tech팀으로부터 성장 자본 시설을 확보했습니다. 이는 2026년 5월에 Greencode가 주도한 에퀴티 라운드에 추가되는 것입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177220-supercritical-adds-hsbc-debt-to-its-carbon-removal-war-chest/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "company": "Exicure",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 1.1,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 1100000,
+   "stage": "비공개",
+   "investors": [
+    "Pineapple Investment Partnership"
+   ],
+   "lead_investor": "Pineapple Investment Partnership",
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "바이오테크 기업 Exicure가 한국 기반의 Pineapple Investment Partnership으로부터 $1.1M를 유치했습니다. 본사 1주당 $1.00에 110만 주를 발행했으며, 나스닥 주식공개 요건을 충족하기 위한 자금 조달입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177237-exicure-raises-1-1m-to-clear-nasdaq-equity-threshold/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "company": "Renerva",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 1.5,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 1500000,
+   "stage": "프리시드",
+   "investors": [
+    "The Novogradac Rivers Foundation",
+    "The Cane-Bridge Foundation"
+   ],
+   "lead_investor": null,
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "Renerva는 신경 의료기기 개발 회사로, FDA 승인을 진행하기 위해 150만 달러의 초기 단계 자금을 조달했습니다. 노보그래닥 리버스 재단과 케인-브릿지 재단이 공동 주도했으며, 기존 투자자들도 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177243-renerva-raises-1-5m-to-carry-nerve-device-through-fda-review/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "company": "NeuroSense Therapeutics",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 2.96,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 2960000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "NeuroSense Therapeutics가 JonesTrading이 운영하는 시장공급 프로그램을 통해 296만 달러를 조달했습니다. 이 자금 조달은 나스닥 상장 유지 조건인 300만 달러에 근접하기 위한 목적입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177247-neurosense-raises-2-96m-in-race-to-keep-nasdaq-listing/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "company": "Global Health Clinics",
+   "sector": "기타",
+   "amount_original": {
+    "value": 2100000.0,
+    "currency": "CAD",
+    "unit": "unit"
+   },
+   "amount_usd": 1470840,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "Global Health Clinics가 캐나다달 210만 달러 규모의 비중개 사모 배치를 통해 자금을 조달했습니다. 주당 27센트에 777만 7777주를 발행했으며, 이는 부채 감축을 목적으로 하고 있습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177250-global-health-raises-1-47m-to-cut-debt-in-restructured-placement/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "company": "Dot Ingredients",
+   "sector": "기타",
+   "amount_original": {
+    "value": 161.8,
+    "currency": "USD",
+    "unit": "thousand"
+   },
+   "amount_usd": 161800,
+   "stage": "시드",
+   "investors": [
+    "Booster Innovation Fund"
+   ],
+   "lead_investor": "Booster Innovation Fund",
+   "country": "뉴질랜드",
+   "region": "오세아니아",
+   "ai_summary_ko": "지속 가능한 계면활성제 기술을 개발하는 뉴질랜드 시드 단계 스타트업 Dot Ingredients가 Booster Innovation Fund로부터 약 16.18만 달러의 시드 투자를 유치했습니다. 2024년 설립된 회사는 오클랜드 대학의 연구 기반으로 창립되었습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177251-booster-backs-wood-pulp-surfactant-startup-dot-ingredients-in-136k-seed-/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "company": "Tempest Therapeutics",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 1.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 1000000,
+   "stage": "비공개",
+   "investors": [
+    "Factor Bioscience"
+   ],
+   "lead_investor": "Factor Bioscience",
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "바이오테크 스타트업 Tempest Therapeutics가 Factor Bioscience로부터 약 100만 달러 규모의 자금을 조달했습니다. 이번 투자는 주식 사모로 진행되었으며, 주당 0.2715달러의 가격으로 약 368만 주가 발행되었습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177253-tempest-raises-1m-from-factor-bioscience-as-cash-runs-low/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "company": "Imvision Innovation",
+   "sector": "AI",
+   "amount_original": {
+    "value": 1.0,
+    "currency": "CNY",
+    "unit": "billion"
+   },
+   "amount_usd": 150320000,
+   "stage": "시리즈 C",
+   "investors": [
+    "Chengtong's reform investment fund"
+   ],
+   "lead_investor": "Chengtong's reform investment fund",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "중국의 AI칩 개발사 Imvision Innovation이 RMB 10억을 초과하는 시리즈 C 펀딩을 완료했습니다. 최근 6개월간 총 RMB 20억 이상을 조달했으며, 본 라운드는 Chengtong의 개혁 투자 펀드가 주도했습니다.",
+   "sources": [
+    {
+     "name": "TechNode",
+     "url": "https://technode.com/2026/11/30/ai-chipmaker-imvision-innovation-raises-over-rmb-1-billion-in-series-c/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
    "company": "Fedfina",
    "sector": "핀테크",
    "amount_original": {
@@ -2709,6 +2902,10 @@
     {
      "name": "Tech in Asia",
      "url": "https://www.techinasia.com/how-this-ai-tool-ease-japans-physician-burnout-crisis"
+    },
+    {
+     "name": "KrASIA",
+     "url": "https://kr-asia.com/deals-in-brief-former-nba-star-dwyane-wade-backs-kicks-crew-nihin-media-raises-jpy-515-million-cheche-to-acquire-long-way-fortune-stake-and-more"
     }
    ]
   },

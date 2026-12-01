@@ -1,0 +1,614 @@
+{
+ "month": "2026-12",
+ "deals": [
+  {
+   "date": "2026-12-01",
+   "company": "VEMS",
+   "sector": "에너지",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Achmea Impact Ventures"
+   ],
+   "lead_investor": "Achmea Impact Ventures",
+   "country": "네덜란드",
+   "region": "유럽",
+   "ai_summary_ko": "네덜란드 델프트 소재 에너지 계획 스타트업 VEMS가 Achmea Impact Ventures로부터 투자를 받았습니다. VEMS의 소프트웨어는 태양광, 배터리, EV 충전을 결합한 복잡한 에너지 프로젝트를 모델링하여 비즈니스 케이스로 변환합니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177258-achmea-impact-ventures-backs-dutch-energy-planning-startup-vems/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "company": "Satelyx",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시드",
+   "investors": [
+    "Headline Asia"
+   ],
+   "lead_investor": "Headline Asia",
+   "country": "영국",
+   "region": "유럽",
+   "ai_summary_ko": "영국 우주 인프라 스타트업 Satelyx가 Headline Asia(구 Infinity Ventures)가 주도하는 초기 단계 라운드를 성공적으로 마감했습니다. 투자 규모는 비공개이며, 자금은 궤도상 공동 테스트 계획을 지원하는 데 사용될 예정입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177261-satelyx-raises-headline-asia-led-round-for-shared-in-orbit-testing/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "company": "Arto AI",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시드",
+   "investors": [
+    "Mashup Ventures"
+   ],
+   "lead_investor": "Mashup Ventures",
+   "country": "한국",
+   "region": "동아시아",
+   "ai_summary_ko": "Arto AI는 항공기 및 국방 정비 분야의 온디바이스 음성 AI를 개발하는 한국 스타트업입니다. Mashup Ventures로부터 시드 투자를 유치했으며, 온디바이스 AI 기술을 활용하여 데이터를 기기 내에서 처리합니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177266-arto-ai-raises-seed-from-mashup-ventures-for-on-device-voice-ai-in-noisy/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "company": "Injet Power",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 13.8,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 13800000,
+   "stage": "시리즈 C",
+   "investors": [
+    "Jingneng Fund",
+    "Beijing Venture Capital"
+   ],
+   "lead_investor": "Jingneng Fund와 Beijing Venture Capital",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "저장대학교에서 스핀아웃된 에너지 시스템 AI 스타트업 Injet Power가 시리즈 C 라운드에서 약 1,380만 달러를 유치했습니다. 이 자금은 Jingneng Fund와 Beijing Venture Capital이 공동으로 주도했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177274-injet-power-raises-15m-series-c-for-energy-system-ai/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "company": "DSM",
+   "sector": "게임",
+   "amount_original": {
+    "value": 8.8,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 8800000,
+   "stage": "비공개",
+   "investors": [
+    "Smilegate Innovation Growth Fund"
+   ],
+   "lead_investor": "Smilegate Innovation Growth Fund",
+   "country": "한국",
+   "region": "동아시아",
+   "ai_summary_ko": "한국의 여가 플랫폼 회사 DSM이 실내 엔터테인먼트 테마파크인 9.81 인천공항 개장을 위해 전환사채 발행을 통해 880만 달러를 유치했습니다. Smilegate Innovation Growth Fund가 주도 투자자로 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177275-south-korea-s-dsm-raises-7-92m-to-open-robot-racing-theme-park/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "company": "NeuralGarage",
+   "sector": "AI",
+   "amount_original": {
+    "value": 3.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 3000000,
+   "stage": "시리즈 A",
+   "investors": [
+    "Navam Capital",
+    "Exfinity Ventures"
+   ],
+   "lead_investor": "Navam Capital",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "벵갈루루 기반 AI 스타트업 NeuralGarage는 AI 더빙 서비스의 글로벌 확장을 위해 Navam Capital 주도, Exfinity Ventures 공동 주도로 300만 달러 규모의 시리즈 A 펀딩을 조달했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177288-neuralgarage-raises-3m-series-a-to-take-ai-dubbing-global/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "company": "K+Brown",
+   "sector": "기타",
+   "amount_original": {
+    "value": 865000.0,
+    "currency": "USD",
+    "unit": "unit"
+   },
+   "amount_usd": 865000,
+   "stage": "시드",
+   "investors": [
+    "Blueprint Ventures"
+   ],
+   "lead_investor": "Blueprint Ventures",
+   "country": "대한민국",
+   "region": "동아시아",
+   "ai_summary_ko": "K+Brown은 멜라닌이 풍부한 피부를 위한 한국 스킨케어 제품을 개발하는 서울 기반 뷰티 브랜드로, 영국 런칭을 앞두고 86만 5000달러 규모의 시드 펀딩을 조달했습니다. 싱가포르 기반 벤처캐피탈 Blueprint Ventures가 주도 투자자로 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177295-k-brown-raises-865k-seed-to-bring-melanin-first-k-beauty-to-space-nk/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "company": "Dillion AI",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시리즈 A",
+   "investors": [
+    "Ratmir Timashev"
+   ],
+   "lead_investor": "Ratmir Timashev",
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "Dillion AI가 거래자, 회사 소유자, 거래 자문가를 위한 AI 기반 실사 서비스를 출시했으며, Veeam Software의 공동 창립자인 Ratmir Timashev가 주도하는 시리즈 A 투자로 지원받고 있다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177303-dillion-ai-launches-ai-diligence-service-with-series-a-from-veeam-s-tima/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "company": "QUA",
+   "sector": "커머스",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시드",
+   "investors": [
+    "Spotlight Strategic Partners",
+    "ITI Growth Opportunities"
+   ],
+   "lead_investor": "Spotlight Strategic Partners",
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "프리미엄 여성 의류 브랜드 QUA가 초기 외부 펀딩으로 US$950.6K를 성공적으로 조달했습니다. Spotlight Strategic Partners가 US$679K의 지분 투자로 주도했으며, ITI Growth Opportunities가 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177306-women-s-label-qua-raises-761k-seed-round-led-by-spotlight/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "company": "Newtwen",
+   "sector": "AI",
+   "amount_original": {
+    "value": 7.5,
+    "currency": "EUR",
+    "unit": "million"
+   },
+   "amount_usd": 8170500,
+   "stage": "프리시드",
+   "investors": [
+    "Future Energy Ventures",
+    "Orano Venture Fund",
+    "Join Capital",
+    "CDP Venture Capital"
+   ],
+   "lead_investor": "Future Energy Ventures",
+   "country": "이탈리아",
+   "region": "유럽",
+   "ai_summary_ko": "이탈리아 딥테크 스타트업 Newtwen이 물리 기반 디지털 트윈을 마이크로칩에 탑재하기 위해 Future Energy Ventures가 주도한 €7.5M의 조기단계 펀딩라운드를 성공적으로 완료했습니다. Orano Venture Fund, Join Capital, CDP Venture Capital 등 여러 투자사가 참여한 초과모집된 라운드입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177309-newtwen-raises-7-5m-to-put-physics-based-digital-twins-on-microchips/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "company": "V-Monster",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Krafton"
+   ],
+   "lead_investor": "Krafton",
+   "country": "한국",
+   "region": "동아시아",
+   "ai_summary_ko": "Krafton이 2023년 설립된 한국 스타트업 V-Monster에 투자했습니다. V-Monster는 엔터프라이즈 음성 AI 에이전트를 개발 중이며 CEO는 Min Dong-chan입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177344-krafton-backs-korean-voice-ai-startup-v-monster/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "company": "Quandela",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시리즈 C",
+   "investors": [],
+   "lead_investor": null,
+   "country": null,
+   "region": "유럽",
+   "ai_summary_ko": "프랑스 양자 스타트업 Quandela는 오류 자체 수정이 가능한 내결함 양자 컴퓨터 개발을 가속화하기 위해 시리즈 C 라운드에서 €130M을 조달했습니다. 신규 투자자들이 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177347-quandela-raises-130m-series-c-for-fault-tolerant-quantum-push/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "company": "Kelo",
+   "sector": "부동산",
+   "amount_original": {
+    "value": 1.2,
+    "currency": "EUR",
+    "unit": "million"
+   },
+   "amount_usd": 1307280,
+   "stage": "시리즈 A",
+   "investors": [
+    "Plus Partners",
+    "Decelera"
+   ],
+   "lead_investor": "Plus Partners",
+   "country": "스페인",
+   "region": "유럽",
+   "ai_summary_ko": "스페인 스타트업 Kelo가 부동산 자산 관리를 위한 AI 에이전트 확장을 목표로 Plus Partners 주도 하에 120만 유로 규모의 조기 VC 투자를 유치했습니다. Decelera를 비롯한 여러 투자자들이 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177354-plus-partners-leads-1-2m-round-in-real-estate-ai-startup-kelo/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "company": "Nota",
+   "sector": "AI",
+   "amount_original": {
+    "value": 25.2,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 25200000,
+   "stage": "비공개",
+   "investors": [
+    "SBVA",
+    "Interlace Asset Management"
+   ],
+   "lead_investor": null,
+   "country": "한국",
+   "region": "동아시아",
+   "ai_summary_ko": "남한의 AI 추론 최적화 회사 노타가 IPO 이후 2,520만 달러의 컨버터블 라운드를 조성했다. SBVA와 인터레이스 자산관리가 회사 상장 이후 재투자했으며, SK 등이 참여했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177364-nota-raises-25-2m-post-ipo-to-grow-ai-inference-optimisation/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "company": "Semdor Pharma Group",
+   "sector": "바이오",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "SHS Capital"
+   ],
+   "lead_investor": "SHS Capital",
+   "country": "독일",
+   "region": "유럽",
+   "ai_summary_ko": "의료 투자자 SHS Capital이 독일 의료용 대마초 및 고도로 규제되는 의약품의 수입, 처리, 유통에 중점을 두고 있는 전문 의약품 플랫폼 Semdor Pharma Group에 그로스 펀딩을 주도했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177371-shs-capital-makes-one-of-its-biggest-ever-bets-on-german-pharma-platform/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "company": "AgiBot",
+   "sector": "로보틱스",
+   "amount_original": {
+    "value": 60.0,
+    "currency": "USD",
+    "unit": "billion"
+   },
+   "amount_usd": 60000000000,
+   "stage": "시리즈 D+",
+   "investors": [],
+   "lead_investor": null,
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "중국 휴머노이드 로봇 제조업체 AgiBot이 수십억 위안대 후기 투자 라운드를 종료했으며, 기업가치가 미화 82억 5천만 달러(약 600억 위안)를 넘어섰다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177374-agibot-hits-60b-valuation-in-new-multi-billion-yuan-round/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "company": "FX55 (transferbank)",
+   "sector": "핀테크",
+   "amount_original": {
+    "value": 2.05,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 2050000,
+   "stage": "프리시드",
+   "investors": [
+    "EBANX"
+   ],
+   "lead_investor": null,
+   "country": "브라질",
+   "region": "중남미",
+   "ai_summary_ko": "브라질의 외환 핀테크 기업 transferbank가 US$2.05M의 초기 라운드 투자를 유치하고 FX55로 리브랜딩했습니다. 이 라운드에는 EBANX 공동창립자 Wagner Ruiz 등 신규 투자자와 기존 투자자들이 참여했으며, 라틴아메리카 시장 진출을 목표로 하고 있습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177381-brazil-s-transferbank-raises-1-44m-rebrands-to-fx55-for-latam-push/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "company": "Freyr Energy",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 10.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 10000000,
+   "stage": "비공개",
+   "investors": [
+    "Mirova"
+   ],
+   "lead_investor": "Mirova",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "Freyr Energy는 Mirova로부터 태양광 판넬과 인버터 등 인벤토리 자금을 위해 최대 1천만 달러의 담보 대출을 확보했습니다. 이 자금은 인도의 옥상 태양광 사업 확대에 사용될 계획입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177383-freyr-energy-lands-10m-mirova-loan-for-india-rooftop-solar-push/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "company": "Capria Ventures",
+   "sector": "AI",
+   "amount_original": {
+    "value": 800.0,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 86664000,
+   "stage": "비공개",
+   "investors": [
+    "Startup India Fund of Funds 2.0"
+   ],
+   "lead_investor": "Startup India Fund of Funds 2.0",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "Capria Ventures가 Rs 800 crore 규모의 Fund III를 조성하며, Startup India Fund of Funds 2.0이 앵커 투자자로 참여했다. 이 펀드는 경제의 핵심 부문에 영향을 미칠 수 있는 AI 기반 딥테크 스타트업을 지원하는 것을 목표로 하고 있으며, 이미 9개의 AI 주도 딥테크 스타트업에 투자했다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/startup-india-fund-of-funds-20-to-be-anchor-investor-in-capria-ventures-rs-800-cr-fund-iii"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "company": "Ambak",
+   "sector": "핀테크",
+   "amount_original": {
+    "value": 15.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 15000000,
+   "stage": "시리즈 A",
+   "investors": [
+    "Z47",
+    "Quona Capital",
+    "Peak XV Partners",
+    "AdvantEdge VC",
+    "DeVC"
+   ],
+   "lead_investor": "Z47",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "인도의 구르그람에 본사를 둔 스타트업 Ambak이 Z47과 Quona Capital이 주도한 시리즈 A 펀딩에서 1,500만 달러를 유치했다. 회사는 이 자금을 건설금융과 사업대출 확대, AI 기반 운영 강화, 5개 신규 도시 진출(FY28까지)에 사용할 계획이다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/ambak-raises-15-million-series-a-to-digitise-indias-home-loan-journey"
+    },
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177270-home-loan-startup-ambak-raises-15m-to-expand-beyond-mortgages/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "company": "Kicks Crew",
+   "sector": "커머스",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Dwyane Wade"
+   ],
+   "lead_investor": null,
+   "country": null,
+   "region": null,
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "KrASIA",
+     "url": "https://kr-asia.com/deals-in-brief-former-nba-star-dwyane-wade-backs-kicks-crew-nihin-media-raises-jpy-515-million-cheche-to-acquire-long-way-fortune-stake-and-more"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "company": "Nuvacore",
+   "sector": "AI",
+   "amount_original": {
+    "value": 200.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 200000000,
+   "stage": "비공개",
+   "investors": [
+    "Coatue"
+   ],
+   "lead_investor": "Coatue",
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "Nuvacore가 Coatue로부터 2억 달러의 투자를 유치했습니다. CEO인 Gerard Williams는 2021년 Qualcomm에 14억 달러에 인수된 Nuvia의 창립자입니다.",
+   "sources": [
+    {
+     "name": "Tech in Asia",
+     "url": "https://www.techinasia.com/sequoiabacked-chip-startup-nuvacore-seeks-25b-valuation"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "company": "Away AI",
+   "sector": "모빌리티",
+   "amount_original": {
+    "value": 1.1,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 1100000,
+   "stage": "시드",
+   "investors": [
+    "IndiaQuotient"
+   ],
+   "lead_investor": "IndiaQuotient",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "인도 벵갈루루의 여행 예약 플랫폼 Away AI가 IndiaQuotient 주도로 110만 달러의 시드 펀딩을 조성했다. 이 스타트업은 AI 에이전트를 활용하여 500개 이상의 계약 항공사 네트워크에서 항공료를 협상한다.",
+   "sources": [
+    {
+     "name": "Tech in Asia",
+     "url": "https://www.techinasia.com/why-the-smart-money-is-betting-beyond-ai-models"
+    },
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/177305-away-ai-raises-1-1m-seed-to-unlock-india-s-offline-travel-inventory/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "company": "Aries Global",
+   "sector": "AI",
+   "amount_original": {
+    "value": 500.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 500000000,
+   "stage": "비공개",
+   "investors": [
+    "General Catalyst"
+   ],
+   "lead_investor": "General Catalyst",
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "AI 롤업 스타트업 Aries Global이 General Catalyst로부터 5억 달러의 비희석 펀딩을 받았습니다. 동사는 기존 소프트웨어 회사들을 인수하여 AI 기술로 개편하는 사업 모델을 운영하고 있으며, 더 큰 규모의 딜 추진에 자금을 사용할 계획입니다.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "company": "Soket AI",
+   "sector": "AI",
+   "amount_original": {
+    "value": 27.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 27000000,
+   "stage": "시드",
+   "investors": [
+    "IndiaAI Mission"
+   ],
+   "lead_investor": "IndiaAI Mission",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "SoketAI가 정부의 IndiaAI Mission이 주도한 시드 라운드에서 2,700만 달러를 유치했습니다. 이 회사는 100개 이상의 언어를 이해할 수 있는 260억 파라미터 규모의 오픈 웨이트 기초 모델 EKA-1을 출시했습니다.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+    },
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/soketai-raises-27-million-seed-round-govt-india-ai-mission"
+    }
+   ]
+  }
+ ]
+}
