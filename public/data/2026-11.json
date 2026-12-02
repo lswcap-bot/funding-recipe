@@ -1392,11 +1392,15 @@
    "lead_investor": "Fen Ventures",
    "country": "칠레",
    "region": "중남미",
-   "ai_summary_ko": "AI를 통해 브랜드와 인플루언서를 연결하는 칠레 스타트업 Stilo가 시드 라운드에서 $765,000를 조달했으며, Fen Ventures가 주도하고 Platanus Ventures와 엔젤 투자자들이 참여했다.",
+   "ai_summary_ko": "칠레 스타트업 Stilo가 Fen Ventures가 주도하고 Platanus Ventures 및 엔젤 투자자들이 참여한 라운드에서 76만 5천 달러를 조성했다. 이 자금은 멕시코 진출 확장을 위해 사용될 예정이다.",
    "sources": [
     {
      "name": "Dealroom",
      "url": "https://dealroom.co/news/176765-chile-s-stilo-raises-765k-to-take-its-ai-influencer-platform-to-mexico/"
+    },
+    {
+     "name": "LatamList",
+     "url": "https://latamlist.com/stilo-raises-765k-to-expand-in-mexico/"
     }
    ]
   },
@@ -2689,6 +2693,10 @@
     {
      "name": "Dealroom",
      "url": "https://dealroom.co/news/176326-avra-raises-6m-seed-to-scale-its-relational-ai-model-in-brazil/"
+    },
+    {
+     "name": "LatamList",
+     "url": "https://latamlist.com/avra-raises-6m-seed-round-led-by-nxtp/"
     }
    ]
   },
@@ -3175,6 +3183,10 @@
     {
      "name": "Dealroom",
      "url": "https://dealroom.co/news/175731-canary-backs-brazilian-multicurrency-fintech-ikkb-with-3m-seed/"
+    },
+    {
+     "name": "LatamList",
+     "url": "https://latamlist.com/ikkb-raises-3m-in-seed-round/"
     }
    ]
   },
@@ -10868,9 +10880,10 @@
     "unit": "million"
    },
    "amount_usd": 250000000,
-   "stage": "비공개",
+   "stage": "시리즈 B",
    "investors": [
-    "General Atlantic"
+    "General Atlantic",
+    "M12"
    ],
    "lead_investor": "General Atlantic",
    "country": "미국",
@@ -10884,6 +10897,10 @@
     {
      "name": "Tech in Asia",
      "url": "https://www.techinasia.com/sc-ventures-joins-30m-a-sg-trade-finance-olea"
+    },
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178029-microsoft-s-m12-backs-model-ml-after-its-250m-series-b/"
     }
    ]
   },
