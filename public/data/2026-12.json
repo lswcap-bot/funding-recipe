@@ -2,6 +2,733 @@
  "month": "2026-12",
  "deals": [
   {
+   "date": "2026-12-04",
+   "company": "Jubilabs Sdn Bhd",
+   "sector": "AI",
+   "amount_original": {
+    "value": 1.5,
+    "currency": "MYR",
+    "unit": "million"
+   },
+   "amount_usd": 359850,
+   "stage": "비공개",
+   "investors": [
+    "SRKK AI Bhd"
+   ],
+   "lead_investor": "SRKK AI Bhd",
+   "country": "말레이시아",
+   "region": "동남아",
+   "ai_summary_ko": "말레이시아 스타트업 Jubilabs가 상장사 SRKK AI로부터 RM1.5백만(약 $360,000)에 해당하는 15% 지분 투자를 유치했다. 이번 거래는 1,765개의 신주를 주당 약 RM849.86에 인수하는 방식으로 진행되었다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178710-srkk-ai-takes-15-jubilabs-stake-in-360k-ai-push/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "company": "American PowerGen",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 5.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 5000000,
+   "stage": "시드",
+   "investors": [],
+   "lead_investor": null,
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "American PowerGen는 텍사스 휴스턴 소재의 천연가스 발전소 개발 회사입니다. 규제 크라우드펀딩을 통해 500만 달러 규모의 시드 라운드를 완료했으며, 1,500명 이상의 투자자가 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178715-texas-gas-developer-american-powergen-closes-5m-crowdfunding-round/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "company": "Blunetic",
+   "sector": "AI",
+   "amount_original": {
+    "value": 585000.0,
+    "currency": "GBP",
+    "unit": "unit"
+   },
+   "amount_usd": 759447,
+   "stage": "프리시드",
+   "investors": [
+    "Haatch"
+   ],
+   "lead_investor": "Haatch",
+   "country": "영국",
+   "region": "유럽",
+   "ai_summary_ko": "Blunetic는 2025년 설립된 영국 체셔필드 소재의 중소기업 대상 AI 서비스 제공 회사입니다. 이 회사는 Haatch로부터 58만 5천 파운드 규모의 프리시드 투자를 유치했습니다. 현재 이미 유료 고객을 확보하고 있는 상태입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178716-blunetic-lands-585k-pre-seed-from-haatch-for-small-business-ai/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "company": "xup",
+   "sector": "로보틱스",
+   "amount_original": {
+    "value": 1.6,
+    "currency": "KRW",
+    "unit": "billion"
+   },
+   "amount_usd": 1210736,
+   "stage": "프리시리즈A",
+   "investors": [],
+   "lead_investor": null,
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "자율주행 로봇을 이용한 시설 관리 솔루션을 제공하는 피지컬 AI 스타트업 xup이 프리시리즈 A 라운드에서 약 122만 달러(16억 원)를 유치했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178735-physical-ai-startup-xup-lands-1-22m-pre-series-a-as-peer-testipie-hits-4/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "company": "Enojin",
+   "sector": "농업",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시리즈 B",
+   "investors": [
+    "Mori Trust"
+   ],
+   "lead_investor": "Mori Trust",
+   "country": "일본",
+   "region": "동아시아",
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178738-mori-trust-backs-farming-firm-enojin-in-series-b/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "company": "Canopy",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 22.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 22000000,
+   "stage": "시리즈 B",
+   "investors": [
+    "111° West Capital",
+    "ACME Capital"
+   ],
+   "lead_investor": "111° West Capital",
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "미국 의료시스템을 위한 연결형 안전 및 위치 추적 도구를 제공하는 Canopy가 2,200만 달러 규모의 시리즈 B를 완료했습니다. 111° West Capital과 ACME Capital이 주도했으며 기존 투자자들도 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178740-canopy-raises-22m-to-scale-hospital-staff-safety-platform/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "company": "Spring",
+   "sector": "핀테크",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시리즈 A",
+   "investors": [
+    "General Catalyst"
+   ],
+   "lead_investor": "General Catalyst",
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "중소기업 대상 운영자본 및 재무운영 플랫폼인 Spring이 General Catalyst가 주도한 시리즈 A 펀딩을 완료했습니다. 회사는 430억 달러 이상을 관리하고 있습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178743-spring-raises-series-a-to-fund-smbs-after-lending-300m/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "company": "Sky Net",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "프리시드",
+   "investors": [
+    "ANRI",
+    "a16z Scout Fund"
+   ],
+   "lead_investor": "ANRI",
+   "country": "일본",
+   "region": "동아시아",
+   "ai_summary_ko": "도쿄 기반 엔터프라이즈 시스템 스타트업 Sky Net이 ANRI와 a16z Scout Fund 등으로부터 프리시드 자금을 유치했습니다. 동시에 AI 서비스 Genisys를 론칭했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178744-tokyo-s-sky-net-raises-pre-seed-from-anri-a16z-launches-ai-tool-genisys/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "company": "TOONIQ",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "프리시드",
+   "investors": [
+    "East Ventures"
+   ],
+   "lead_investor": "East Ventures",
+   "country": "일본",
+   "region": "동아시아",
+   "ai_summary_ko": "도쿄 소재 소프트웨어 스타트업 TOONIQ가 East Ventures로부터 비공개 규모의 프리시드 투자를 유치했습니다. 본 회사는 애니메이션 스튜디오가 주문, 청구, 수기 타임시트를 관리할 수 있도록 지원하는 도구를 개발합니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178745-anime-software-startup-tooniq-raises-pre-seed-from-east-ventures/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "company": "Beijing Vifly Intelligence Technology",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시드",
+   "investors": [
+    "Haitang Fund",
+    "Qingliu Capital",
+    "Tongxin Huijin"
+   ],
+   "lead_investor": null,
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "베이징 소재 Vifly Intelligence Technology가 로봇용 완전 국산 컴퓨팅 칩 개발을 위해 천만 위안 대의 엔젤 라운드 투자를 유치했습니다. Haitang Fund, Qingliu Capital, Tongxin Huijin 등 여러 투자자들이 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178746-peking-university-chip-startup-vifly-raises-nine-figure-yuan-angel-round/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "company": "DaoCloud",
+   "sector": "SaaS",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "브릿지",
+   "investors": [
+    "Shenzhen Investment Holdings"
+   ],
+   "lead_investor": "Shenzhen Investment Holdings",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "상하이 소재 클라우드 인프라 회사 DaoCloud가 IPO 직전 단계의 후기 투자 라운드에서 수억 위안을 조달했습니다. 본 딜에는 Shenzhen Investment Holdings를 포함한 산업 계열사들이 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178750-daocloud-lands-hundreds-of-millions-of-yuan-in-pre-ipo-round/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "company": "Sea6 Energy",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 171.2,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 18414272,
+   "stage": "비공개",
+   "investors": [
+    "BIRAC-RDI Fund"
+   ],
+   "lead_investor": "BIRAC-RDI Fund",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "Sea6 Energy가 인도의 BIRAC-RDI 펀드로부터 ₹171.20 crore(약 $18.4 million)를 확보했으며, 이는 해당 펀드의 첫 번째 바이오테크 코호트를 위해 서명된 ₹485.20 crore 규모의 5개 최종 합의 중 가장 큰 규모입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178751-sea6-energy-lands-18-4m-in-india-s-first-birac-rdi-biotech-cohort/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "company": "Entobel",
+   "sector": "농업",
+   "amount_original": {
+    "value": 25.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 25000000,
+   "stage": "비공개",
+   "investors": [
+    "Minderoo Foundation"
+   ],
+   "lead_investor": "Minderoo Foundation",
+   "country": "베트남",
+   "region": "동남아",
+   "ai_summary_ko": "베트남 기반의 곤충 단백질 생산업체인 Entobel은 호주의 Minderoo Foundation으로부터 $2,500만을 유치했으며, 라틴아메리카, 유럽 진출 강화 및 일본 시장 진입을 계획하고 있습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178767-insect-protein-maker-entobel-raises-25m-from-minderoo-for-global-push/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "company": "Papaya",
+   "sector": "SaaS",
+   "amount_original": {
+    "value": 3.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 3000000,
+   "stage": "비공개",
+   "investors": [
+    "Taiwania Hive",
+    "Raisewell Ventures",
+    "Tekton Ventures"
+   ],
+   "lead_investor": "Taiwania Hive",
+   "country": "태국",
+   "region": "동남아",
+   "ai_summary_ko": "방콕에서 창립한 레스토랑, 카페, 바를 위한 POS 및 결제 플랫폼인 Papaya는 Taiwania Hive가 주도한 얼리스테이지 라운드에서 $300만을 유치했으며, AI 어시스턴트 기능을 추가하고 있습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178802-papaya-raises-3m-to-put-its-ai-assistant-inside-restaurant-pos/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "company": "Measurem",
+   "sector": "AI",
+   "amount_original": {
+    "value": 6.0,
+    "currency": "AUD",
+    "unit": "million"
+   },
+   "amount_usd": 3970080,
+   "stage": "프리시드",
+   "investors": [
+    "Aura Ventures"
+   ],
+   "lead_investor": "Aura Ventures",
+   "country": "호주",
+   "region": "오세아니아",
+   "ai_summary_ko": "브리즈번 기반의 Measurem은 컴퓨터 비전과 자체 AI 모델을 활용해 스포츠 영상을 실시간 전술 분석으로 변환하는 AI 스포츠 스타트업으로, Aura Ventures가 주도한 프리시드 라운드에서 A$600만을 유치했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178808-aura-ventures-backs-ai-sports-startup-measurem-in-3-95m-pre-seed/"
+    },
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178724-aura-ventures-opens-fund-iii-with-a-6m-bet-on-sports-ai-startup-measurem/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "company": "GoodMelts",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Growth Sense Group",
+    "Growth91",
+    "Growth Sense Venture Fund"
+   ],
+   "lead_investor": "Growth Sense Group",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "인도의 홈 프래그런스 브랜드 GoodMelts가 Growth Sense Group의 Growth91 플랫폼과 Growth Sense Venture Fund를 통해 투자를 유치했습니다. 같은 라운드에서 기후기술 스타트업 Scrapify Ecotech도 함께 투자를 받았습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178823-growth-sense-backs-india-startups-scrapify-and-goodmelts/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "company": "Scrapify Ecotech",
+   "sector": "에너지",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Growth Sense Group",
+    "Growth91",
+    "Growth Sense Venture Fund"
+   ],
+   "lead_investor": "Growth Sense Group",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "인도의 기후기술 스타트업 Scrapify Ecotech가 Growth Sense Group의 Growth91 플랫폼과 Growth Sense Venture Fund를 통해 투자를 유치했습니다. 같은 라운드에서 홈 프래그런스 브랜드 GoodMelts도 함께 투자를 받았습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178823-growth-sense-backs-india-startups-scrapify-and-goodmelts/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "company": "Aillis",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Murata Manufacturing"
+   ],
+   "lead_investor": "Murata Manufacturing",
+   "country": "일본",
+   "region": "동아시아",
+   "ai_summary_ko": "일본의 의료 AI 회사 Aillis가 교토 소재 전자부품 제조사 Murata Manufacturing으로부터 제3자배치 방식으로 투자를 유치했습니다. 구체적인 투자 규모는 비공개이며, 두 회사는 전략적 협력도 함께 진행하기로 했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178827-medical-ai-firm-aillis-takes-murata-as-strategic-investor/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "company": "Zetrix AI",
+   "sector": "AI",
+   "amount_original": {
+    "value": 3.78,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 3780000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "말레이시아",
+   "region": "동남아",
+   "ai_summary_ko": "말레이시아의 AI 기업 Zetrix AI가 직원 주식옵션 제도를 통해 약 378만 달러(RM1,586만)를 조성했습니다. 이는 회사가 늘어나는 부채(약 4억 7,600만 달러)에 대응하기 위한 드문 현금 조달입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178834-malaysia-s-zetrix-ai-raises-3-78m-via-share-options-as-476m-debt-looms/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "company": "NativeAI",
+   "sector": "AI",
+   "amount_original": {
+    "value": 20000.0,
+    "currency": "CHF",
+    "unit": "unit"
+   },
+   "amount_usd": 23570,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "스위스",
+   "region": "유럽",
+   "ai_summary_ko": "로잔에 본사를 둔 NativeAI는 직장 내 AI 도구의 민감한 데이터를 보호하는 스타트업으로, 혁신기술재단(FIT)으로부터 20,000 CHF의 디지털 그랜트를 수상했다. 이는 AI 데이터 보안 분야에서 기술 개발을 지원하기 위한 지원금이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178838-swiss-ai-data-security-startup-nativeai-lands-23-500-fit-grant/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "company": "Notbet",
+   "sector": "기타",
+   "amount_original": {
+    "value": 1.3,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 1300000,
+   "stage": "프리시드",
+   "investors": [
+    "Farid Gasanov",
+    "Tony Ackers",
+    "Kamran"
+   ],
+   "lead_investor": null,
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "Notbet는 소셜 스포츠 트레이딩 플랫폼으로 유료 기능 테스트를 위해 $1.3백만의 프리시드 펀딩을 유치했습니다. Double Cheque Fund, Penta Capital 등의 엔젤 투자자들이 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178849-notbet-raises-1-3m-to-test-paid-features-on-social-sports-trading-app/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "company": "Pengefix",
+   "sector": "핀테크",
+   "amount_original": {
+    "value": 5.0,
+    "currency": "NOK",
+    "unit": "million"
+   },
+   "amount_usd": 507000,
+   "stage": "비공개",
+   "investors": [
+    "Altitude Capital",
+    "Impact Startup"
+   ],
+   "lead_investor": "Altitude Capital",
+   "country": "노르웨이",
+   "region": "유럽",
+   "ai_summary_ko": "Oslo 기반 금융 웰빙 스타트업 Pengefix가 스웨덴 진출을 위해 NOK 500만 달러를 유치했습니다. Altitude Capital과 Impact Startup이 주도적으로 투자했으며, 직원 금융 건강 서비스를 북유럽으로 확대할 계획입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178853-pengefix-raises-nok-5m-to-take-employee-money-health-service-into-sweden/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "company": "Goodfairy Insurance",
+   "sector": "핀테크",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Eurobank"
+   ],
+   "lead_investor": "Eurobank",
+   "country": "그리스",
+   "region": "유럽",
+   "ai_summary_ko": "그리스 보험기술 스타트업 Goodfairy Insurance가 Eurobank로부터 자금을 확보했습니다. 이 회사는 민간 건강보험 시장을 위한 AI 도구를 개발하고 있으며, 2024년부터 egg 액셀레이터에 참여하고 있습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178859-greece-s-goodfairy-gets-eurobank-backing-for-ai-health-insurance-adviser/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "company": "Makera",
+   "sector": "기타",
+   "amount_original": {
+    "value": 100000000.0,
+    "currency": "CNY",
+    "unit": "million"
+   },
+   "amount_usd": 15018000000000,
+   "stage": "시리즈 A",
+   "investors": [],
+   "lead_investor": null,
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "2019년 설립된 중국 베이징 스타트업 Makera는 데스크톱 CNC 기계를 제조하며, 2021년부터 2025년 사이 킥스타터 캠페인을 통해 1,500만 달러 이상의 펀딩을 모았습니다. 2026년에는 수억 위안(수천만 달러 규모) 규모의 시리즈 A 투자를 유치했습니다.",
+   "sources": [
+    {
+     "name": "TechNode",
+     "url": "https://technode.com/2026/12/04/made-in-china-shaped-by-the-world-how-a-chinese-cnc-maker-is-building-a-global-brand/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "company": "Clouted",
+   "sector": "기타",
+   "amount_original": {
+    "value": 7.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 7000000,
+   "stage": "시드",
+   "investors": [],
+   "lead_investor": null,
+   "country": null,
+   "region": "북미",
+   "ai_summary_ko": "Gen Z 창업자 Adriel Yong이 Clouted를 통해 US 투자자로부터 700만 달러 규모의 시드 펀딩을 유치했다. 창업자가 우연한 만남을 통해 US VC 투자를 받게 된 경험담과 미국 VC 피칭 팁을 공유했다.",
+   "sources": [
+    {
+     "name": "Tech in Asia",
+     "url": "https://www.techinasia.com/gen-founders-guide-raising-investors"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "company": "Nimbe",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Monashees Capital",
+    "Google AI Futures Fund"
+   ],
+   "lead_investor": null,
+   "country": null,
+   "region": "남미",
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178694-google-and-monashees-10m-gama-fund-names-first-four-ai-startups/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "company": "KonaSense",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Monashees Capital",
+    "Google AI Futures Fund"
+   ],
+   "lead_investor": null,
+   "country": null,
+   "region": "남미",
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178694-google-and-monashees-10m-gama-fund-names-first-four-ai-startups/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "company": "Galaxies",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Monashees Capital",
+    "Google AI Futures Fund"
+   ],
+   "lead_investor": null,
+   "country": null,
+   "region": "남미",
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178694-google-and-monashees-10m-gama-fund-names-first-four-ai-startups/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "company": "Eventer Technologies",
+   "sector": "SaaS",
+   "amount_original": {
+    "value": 3.94,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 3940000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "캐나다",
+   "region": "북미",
+   "ai_summary_ko": "라이브 이벤트 티켓 판매 관리 플랫폼인 Eventer Technologies가 C$5,622,800(약 394만 달러)의 비공개 플레이스먼트를 통해 자금을 조달했다. 이를 통해 이스라엘 자회사에 대한 완전한 통제권을 확보할 수 있게 되었다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178705-eventer-closes-3-94m-placement-to-take-full-control-of-israeli-unit/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "company": "Aditya Birla Housing Finance",
+   "sector": "핀테크",
+   "amount_original": {
+    "value": 296.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 296000000,
+   "stage": "그로스",
+   "investors": [
+    "Advent International"
+   ],
+   "lead_investor": "Advent International",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "Aditya Birla Housing Finance가 프라이빗 에퀴티 펌 Advent International의 자회사 Indriya에 14.29% 지분을 매각하는 형식으로 2,750크로어(약 2억 9,600만 달러)의 그로스 캐피탈을 조달했다. 이는 회사의 부동산 금융 사업 확장을 위한 투자이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178706-aditya-birla-housing-finance-raises-296m-from-advent-s-indriya/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "company": "Traversal Health",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 36984994.0,
+    "currency": "USD",
+    "unit": "unit"
+   },
+   "amount_usd": 36984994,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "내슈빌 소재 헬스케어 회사 Traversal Health가 Reg D 506(b) 공모로 약 $36.98백만의 완전 매각된 엔젤 라운드를 기록했으며, 37명의 투자자가 참여했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178709-nashville-s-traversal-health-files-for-37m-equity-round/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-03",
    "company": "Method Security",
    "sector": "보안",
@@ -317,6 +1044,10 @@
     {
      "name": "Dealroom",
      "url": "https://dealroom.co/news/178617-baseten-raises-3b-at-30b-valuation-as-ai-inference-booms/"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
     }
    ]
   },
@@ -466,14 +1197,15 @@
   {
    "date": "2026-12-03",
    "company": "Gaidly",
-   "sector": "기타",
+   "sector": "AI",
    "amount_original": null,
    "amount_usd": null,
    "stage": "프리시드",
    "investors": [
     "Gama Fund",
     "Monashees",
-    "Google AI Futures Fund"
+    "Google AI Futures Fund",
+    "Monashees Capital"
    ],
    "lead_investor": "Gama Fund",
    "country": "브라질",
@@ -483,6 +1215,10 @@
     {
      "name": "Dealroom",
      "url": "https://dealroom.co/news/178653-google-backed-gaidly-raises-pre-seed-to-sell-influencer-travel-itinerari/"
+    },
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/178694-google-and-monashees-10m-gama-fund-names-first-four-ai-startups/"
     }
    ]
   },
@@ -650,6 +1386,10 @@
     {
      "name": "Dealroom",
      "url": "https://dealroom.co/news/178675-cognition-raises-3b-at-a-78b-valuation-tripling-its-price-in-seven-month/"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
     }
    ]
   },
