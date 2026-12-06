@@ -3,6 +3,254 @@
  "deals": [
   {
    "date": "2026-12-05",
+   "company": "IGC Pharma",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 786500.0,
+    "currency": "USD",
+    "unit": "unit"
+   },
+   "amount_usd": 786500,
+   "stage": "비공개",
+   "investors": [
+    "Vanquish Funding Group",
+    "Dune Equity Holdings"
+   ],
+   "lead_investor": null,
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "IGC Pharma가 Vanquish Funding Group과 Dune Equity Holdings로부터 약 78만 6,500달러를 전환 약속어음을 통해 조달했다. 이 자금은 알츠하이머병 임상시험을 완료하기 위해 사용될 예정이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/179094-igc-pharma-raises-787k-in-notes-to-close-alzheimer-s-trial/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "company": "Maris-Tech",
+   "sector": "기타",
+   "amount_original": {
+    "value": 6.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 6000000,
+   "stage": "비공개",
+   "investors": [
+    "L.I.A. Pure Capital"
+   ],
+   "lead_investor": "L.I.A. Pure Capital",
+   "country": "이스라엘",
+   "region": "중동/아프리카",
+   "ai_summary_ko": "이스라엘의 비디오 및 엣지 컴퓨팅 기업 Maris-Tech가 L.I.A. Pure Capital로부터 최대 600만 달러 규모의 무담보 전환 약속어음 발행 계약을 체결했다. 이 자금 조달을 통해 회사는 기술 개발 및 시장 확대를 추진할 계획이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/179095-maris-tech-secures-up-to-6m-convertible-note-facility-from-l-i-a-pure-ca/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "company": "Hangzhou Liang'an Technology",
+   "sector": "보안",
+   "amount_original": {
+    "value": 100.0,
+    "currency": "CNY",
+    "unit": "million"
+   },
+   "amount_usd": 14991000,
+   "stage": "시리즈 B",
+   "investors": [],
+   "lead_investor": null,
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "저장대학과 Zhijiang Laboratory에서 분사한 양자보안 스타트업 Hangzhou Liang'an Technology가 시리즈 B 라운드에서 1억 위안(약 1,500만 달러)을 조달했습니다. 포스트-양자 암호화 기술 개발을 목표로 하고 있습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/179099-zhejiang-quantum-security-startup-hangzhou-liang-an-raises-15m-series-b/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "company": "Deep Hospital",
+   "sector": "헬스케어",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Ujala Cygnus",
+    "Cygnus Medicare"
+   ],
+   "lead_investor": "Cygnus Medicare",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "루디아나 소재의 Deep Hospital이 Ujala Cygnus의 성장 투자를 통해 지분을 획득하고, 다중 전문 병원 네트워크에 편입되었습니다. 금액은 비공개이며, 약 40년 역사의 병원이 Cygnus Medicare의 주도로 투자받았습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/179100-ujala-cygnus-takes-stake-in-ludhiana-s-deep-hospital-eyes-500-beds/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "company": "Blur India",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시드",
+   "investors": [
+    "The Chennai Angels",
+    "Kerala Angels",
+    "Lead Angel Fund"
+   ],
+   "lead_investor": "The Chennai Angels",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "Blur India는 청년층을 타겟한 향수 및 개인용품 브랜드로, The Chennai Angels가 주도하고 Kerala Angels와 Lead Angel Fund 등이 참여한 시드 라운드 펀딩을 유치했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/179110-fragrance-startup-blur-india-raises-seed-round-from-the-chennai-angels/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "company": "LOEKAL",
+   "sector": "푸드테크",
+   "amount_original": {
+    "value": 3.19,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 3190000,
+   "stage": "시리즈 A",
+   "investors": [
+    "Unseen Seed Capital"
+   ],
+   "lead_investor": "Unseen Seed Capital",
+   "country": "한국",
+   "region": "동아시아",
+   "ai_summary_ko": "한국의 AI 푸드테크 스타트업 LOEKAL이 미국 벤처캐피탈 Unseen Seed Capital이 주도하는 시리즈 A 라운드에서 약 319만 달러(42억 원)를 유치했다. 황제돈이라는 한식 브랜드를 약 70개 매장에서 운영 중이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/179114-korea-s-loekal-raises-3-19m-series-a-to-expand-ai-food-tech/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "company": "X1 EcoChain",
+   "sector": "기타",
+   "amount_original": {
+    "value": 1.1,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 1100000,
+   "stage": "시드",
+   "investors": [
+    "Quantix Capital",
+    "Evolution DAO",
+    "Oddiyana Ventures"
+   ],
+   "lead_investor": "Quantix Capital",
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "X1 EcoChain은 에너지 효율적인 레이어 1 블록체인으로서 Quantix Capital, Evolution DAO, Oddiyana Ventures로부터 $1.1 million 시드 펀딩을 조성했다. 이 자금은 인프라 및 생태계 구축에 사용될 예정이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/179128-x1-ecochain-raises-1-1m-seed-to-prep-energy-efficient-layer-1-for-mainne/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "company": "Mehman",
+   "sector": "AI",
+   "amount_original": {
+    "value": 100000.0,
+    "currency": "USD",
+    "unit": "unit"
+   },
+   "amount_usd": 100000,
+   "stage": "시드",
+   "investors": [],
+   "lead_investor": null,
+   "country": null,
+   "region": "남아시아",
+   "ai_summary_ko": "Mehman은 WhatsApp을 통해 작동하는 AI 기반 여행 어시스턴트 mehman.ai를 개발하기 위해 $100,000의 엔젤 투자를 유치했다. 이 자금으로 여행객들이 단일 플랫폼에서 여행을 계획하고 예약할 수 있도록 지원한다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/179137-mehman-raises-100k-to-build-a-whatsapp-travel-assistant/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "company": "Batera",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 1.1,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 1100000,
+   "stage": "시드",
+   "investors": [
+    "Taram Capital",
+    "Reciprocal",
+    "Plug and Play",
+    "Add Ventures"
+   ],
+   "lead_investor": "Taram Capital",
+   "country": "칠레",
+   "region": "중남미",
+   "ai_summary_ko": "Batera는 칠레의 에너지 관리 스타트업으로, AI 기술을 활용한 배터리 저장 솔루션을 제공합니다. Taram Capital이 주도한 시드 라운드에서 110만 달러를 유치했으며, Reciprocal, Plug and Play, Add Ventures 등이 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/179142-batera-raises-1-1m-seed-to-scale-ai-run-battery-storage-in-chile/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "company": "First Bite",
+   "sector": "푸드테크",
+   "amount_original": {
+    "value": 5.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 5000000,
+   "stage": "시드",
+   "investors": [
+    "Dogwood Ventures",
+    "Bread & Butter Ventures"
+   ],
+   "lead_investor": "Dogwood Ventures",
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "First Bite는 식음료 제조업체가 푸드서비스 채널로 판매할 수 있도록 지원하는 미국 샌프란시스코 기반의 고-투-마켓 플랫폼입니다. Dogwood Ventures이 주도한 시드 라운드에서 500만 달러를 유치했으며, 기존 투자자인 Bread & Butter Ventures도 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/179146-first-bite-raises-5m-seed-to-take-foodservice-rebates-to-operators/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
    "company": "Suzhou Intelligent Technology (JOY SPREADER)",
    "sector": "로보틱스",
    "amount_original": {
