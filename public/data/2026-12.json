@@ -2,6 +2,416 @@
  "month": "2026-12",
  "deals": [
   {
+   "date": "2026-12-07",
+   "company": "AI Hay",
+   "sector": "AI",
+   "amount_original": {
+    "value": 26.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 26000000,
+   "stage": "비공개",
+   "investors": [
+    "Gentree Fund",
+    "OSK-SBI Venture Partners"
+   ],
+   "lead_investor": "Gentree Fund",
+   "country": "베트남",
+   "region": "동남아",
+   "ai_summary_ko": "베트남 스타트업 AI Hay가 신규 펀딩을 조달하여 총 자금 조성액이 2,600만 달러를 초과했다. 베트남의 프라이버시와 인권을 다루는 AI 규제 법안이 시행되는 가운데 이루어진 투자이다.",
+   "sources": [
+    {
+     "name": "Tech in Asia",
+     "url": "https://www.techinasia.com/a16z-leads-16m-series-a-for-ex-spotify-execs-startup-oboe"
+    },
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/179229-vietnam-s-ai-hay-raises-26m-led-by-gentree-fund/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "company": "Trackk",
+   "sector": "핀테크",
+   "amount_original": {
+    "value": 8.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 8000000,
+   "stage": "시리즈 A",
+   "investors": [
+    "Z47",
+    "Lightspeed",
+    "Info Edge Ventures",
+    "Samay Raina",
+    "Scapia"
+   ],
+   "lead_investor": "Z47",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "Trackk는 인도의 젊은층을 타겟한 투자 앱으로, Z47과 Lightspeed로부터 800만 달러 규모의 투자를 유치했습니다. 인도의 청년 투자 시장이 경쟁이 심화되는 가운데 이루어진 펀딩입니다.",
+   "sources": [
+    {
+     "name": "Tech in Asia",
+     "url": "https://www.techinasia.com/lightspeed-leads-32m-indian-stock-trading-app-trackk"
+    },
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/gen-z-investing-platform-trackk-raises-series-a-led-by-z47"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "company": "Lanjie Technology (Riingvo)",
+   "sector": "기타",
+   "amount_original": {
+    "value": 10.0,
+    "currency": "CNY",
+    "unit": "million"
+   },
+   "amount_usd": 1499100,
+   "stage": "프리시드",
+   "investors": [
+    "Xiyang Capital"
+   ],
+   "lead_investor": "Xiyang Capital",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "전 LVMH 매니저가 설립한 스마트 주얼리 브랜드 리링보를 개발하는 란지에 테크놀로지가 샤양 캐피탈이 주도하는 엔젤 라운드에서 약 150만 달러(천만 위안)를 조달했습니다. 이 자금은 제품 개발과 제조 역량 확대 및 AI 개발에 사용될 예정입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/179148-ex-lvmh-manager-s-smart-jewelry-startup-riingvo-raises-1-5m-angel-round/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "company": "Luming Robotics",
+   "sector": "로보틱스",
+   "amount_original": {
+    "value": 200.0,
+    "currency": "CNY",
+    "unit": "million"
+   },
+   "amount_usd": 29982000,
+   "stage": "시리즈 A+",
+   "investors": [],
+   "lead_investor": null,
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "루밍 로보틱스는 체화형 인공지능 로봇 개발 스타트업으로, 로봇 기능의 대량 생산을 위해 2억 위안(약 3천만 달러) 규모의 시리즈 A+ 펀딩을 조달했습니다. 중국 미디어에 따르면 실제 조달액은 수억 위안대인 것으로 보도되고 있습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/179149-china-s-luming-raises-30m-series-a-to-mass-produce-robot-skills/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "company": "Vashishtha Research",
+   "sector": "기타",
+   "amount_original": {
+    "value": 14.47,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 1556248,
+   "stage": "비공개",
+   "investors": [
+    "Cochin Shipyard Limited"
+   ],
+   "lead_investor": "Cochin Shipyard Limited",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "Cochin Shipyard Limited가 케랄라 소재 딥테크 스타트업 3곳에 총 ₹14.47 crore(약 $1.56M)를 주식 투자했습니다. 투자 대상사는 Savtoa Software Technologies, Vashishtha Research 등입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/179152-cochin-shipyard-backs-three-kerala-deep-tech-startups-with-1-56m/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "company": "Savtoa Software Technologies",
+   "sector": "기타",
+   "amount_original": {
+    "value": 14.47,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 1556248,
+   "stage": "비공개",
+   "investors": [
+    "Cochin Shipyard Limited"
+   ],
+   "lead_investor": "Cochin Shipyard Limited",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "Cochin Shipyard Limited가 케랄라 소재 딥테크 스타트업 3곳에 총 ₹14.47 crore(약 $1.56M)를 주식 투자했습니다. 투자 대상사는 Savtoa Software Technologies, Vashishtha Research 등입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/179152-cochin-shipyard-backs-three-kerala-deep-tech-startups-with-1-56m/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "company": "Slide",
+   "sector": "기타",
+   "amount_original": {
+    "value": 82.7,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 82700000,
+   "stage": "시리즈 B",
+   "investors": [
+    "Base10 Partners",
+    "Glynn Capital",
+    "Vine Ventures",
+    "Benchstrength",
+    "Blue Cloud Ventures"
+   ],
+   "lead_investor": "Base10 Partners",
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "Slide가 Base10 Partners와 Glynn Capital이 주도하고 Vine Ventures, Benchstrength, Blue Cloud Ventures가 참여한 Series B 연장 라운드에서 8,270만 달러를 조달했으며, 10억 달러의 사전 평가액으로 유니콘 반열에 올랐다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/179195-slide-hits-1b-valuation-with-82-7m-round-founders-fund-i-s-first-unicorn/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "company": "Legora",
+   "sector": "AI",
+   "amount_original": {
+    "value": 20.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 20000000,
+   "stage": "비공개",
+   "investors": [
+    "Pershing Square"
+   ],
+   "lead_investor": "Pershing Square",
+   "country": "스웨덴",
+   "region": "유럽",
+   "ai_summary_ko": "빌 애크만의 헤지펀드 퍼싱 스퀘어가 스웨덴 소재 법률 AI 스타트업 레고라에 2천만 달러를 투자했다. 퍼싱 스퀘어는 기존에 사용하던 법률 AI 솔루션 하비에서 레고라로 전환했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/179203-ackman-reveals-20m-legora-bet-sells-firm-s-harvey-stake/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "company": "AIM Intelligence",
+   "sector": "AI",
+   "amount_original": {
+    "value": 11.5,
+    "currency": "KRW",
+    "unit": "billion"
+   },
+   "amount_usd": 8713090,
+   "stage": "시리즈 A",
+   "investors": [
+    "Samsung Venture Investment"
+   ],
+   "lead_investor": "Samsung Venture Investment",
+   "country": "한국",
+   "region": "동아시아",
+   "ai_summary_ko": "서울 기반 AI 보안 스타트업 AIM Intelligence가 삼성벤처투자가 주도한 시리즈 A 펀딩에서 약 115억 원(830만 달러)을 조성했다. 누적 펀딩은 약 130억 원에 이른다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/179210-aim-intelligence-raises-8-73m-series-a-to-secure-enterprise-ai/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "company": "Grevoro",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 430000000.0,
+    "currency": "INR",
+    "unit": "unit"
+   },
+   "amount_usd": 4624650,
+   "stage": "시드",
+   "investors": [
+    "Atha Group",
+    "Misra Group"
+   ],
+   "lead_investor": null,
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "벵갈루루 기반의 Grevoro가 Atha Group과 Misra Group의 패밀리 오피스로부터 43억 인도 루피(약 462만 달러) 규모의 시드 펀딩을 조달했습니다. 지난해 설립된 이 스타트업은 저탄소 금속과 재활용 금속을 제조하고 있습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/179212-grevoro-raises-4-62m-seed-to-sell-low-carbon-metals-abroad/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "company": "General Inference",
+   "sector": "AI",
+   "amount_original": {
+    "value": 7.6,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 7600000,
+   "stage": "시드",
+   "investors": [
+    "Blackbird"
+   ],
+   "lead_investor": "Blackbird",
+   "country": "호주",
+   "region": "오세아니아",
+   "ai_summary_ko": "Atlassian의 전직 리더 두 명이 창립한 호주 스타트업 General Inference가 Blackbird가 주도한 760만 달러 규모의 시드 펀딩을 조달했습니다. 이 회사는 사무실 컴퓨터의 메모리와 연산 능력을 통합하여 AI 클러스터를 구성하는 소프트웨어를 개발하고 있습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/179213-general-inference-raises-7-6m-to-turn-office-laptops-into-ai-clusters/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "company": "Numica",
+   "sector": "SaaS",
+   "amount_original": {
+    "value": 21.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 21000000,
+   "stage": "비공개",
+   "investors": [
+    "Roosh X",
+    "Flashpoint Capital"
+   ],
+   "lead_investor": "Roosh X",
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "뉴욕 기반의 AI 중심 회계 플랫폼인 Numica가 Roosh X와 Flashpoint Capital의 공동 주도로 2,100만 달러의 지분과 부채 결합 자금을 조달했습니다. 동사는 미국 내 소규모 회계사무소를 인수하여 AI 플랫폼으로 마이그레이션하고 있습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/179216-numica-lands-21m-to-roll-up-retiring-us-accounting-firms/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "company": "Onefind",
+   "sector": "AI",
+   "amount_original": {
+    "value": 650000.0,
+    "currency": "USD",
+    "unit": "unit"
+   },
+   "amount_usd": 650000,
+   "stage": "프리시드",
+   "investors": [
+    "Paul Codrea",
+    "Johnny Chirvasoiu"
+   ],
+   "lead_investor": "Paul Codrea",
+   "country": "영국",
+   "region": "유럽",
+   "ai_summary_ko": "런던 기반 Onefind는 Paul Codrea와 Johnny Chirvasoiu가 주도한 프리시드 라운드에서 65만 달러를 조성했습니다. 생성형 엔진 최적화(GEO) 도구를 판매하는 회사입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/179217-onefind-raises-650k-to-chase-the-ai-search-optimization-market/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "company": "Grafir",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 21030000.0,
+    "currency": "SEK",
+    "unit": "unit"
+   },
+   "amount_usd": 2021593,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "스웨덴",
+   "region": "유럽",
+   "ai_summary_ko": "Grafir는 스웨덴 에너지청으로부터 약 2,030만 SEK(약 203만 달러)의 공개 보조금을 확보했습니다. 바이오매스에서 흑연 생산을 산업적 규모로 입증하기 위한 자금입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/179218-sweden-s-grafir-wins-2-03m-grant-to-scale-forest-waste-graphite/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "company": "HashUnBox",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "TETH AI Group"
+   ],
+   "lead_investor": "TETH AI Group",
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "블록체인 기반 미스터리 박스 서비스인 HashUnBox가 TETH AI Group으로부터 비공개 규모의 투자를 유치했습니다. 투자금은 글로벌 확장에 사용될 예정입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/179223-blockchain-mystery-box-startup-hashunbox-raises-undisclosed-round-from-t/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "company": "Atlassian alumni 스타트업",
+   "sector": "AI",
+   "amount_original": {
+    "value": 7.6,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 7600000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "호주",
+   "region": "오세아니아",
+   "ai_summary_ko": "Atlassian 출신 창업자들이 설립한 스타트업이 760만 달러를 조성했으며, 클라우드 대신 사무실 PC에서 AI 모델을 실행하는 솔루션을 개발하고 있다.",
+   "sources": [
+    {
+     "name": "Startup Daily",
+     "url": "https://www.startupdaily.net/topic/funding/atlassian-alumni-raise-7-6m-to-run-ai-across-office-computers/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-05",
    "company": "IGC Pharma",
    "sector": "바이오",
