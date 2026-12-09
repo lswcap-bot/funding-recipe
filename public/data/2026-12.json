@@ -2,6 +2,1212 @@
  "month": "2026-12",
  "deals": [
   {
+   "date": "2026-12-09",
+   "company": "Hazer Group",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 1.0,
+    "currency": "AUD",
+    "unit": "million"
+   },
+   "amount_usd": 657810,
+   "stage": "비공개",
+   "investors": [
+    "M Resources"
+   ],
+   "lead_investor": "M Resources",
+   "country": "호주",
+   "region": "오세아니아",
+   "ai_summary_ko": "호주 기후기술 회사 Hazer Group이 M Resources로부터 100만 호주 달러의 전략적 투자를 유치했습니다. 2026년 12월 9일 발표된 이번 거래를 통해 M Resources는 Hazer Group의 주주가 되었습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180129-m-resources-takes-658-000-hazer-stake-deepens-whyalla-steel-bet/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "company": "Moda Biotechnology",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 80.0,
+    "currency": "CNY",
+    "unit": "million"
+   },
+   "amount_usd": 11988000,
+   "stage": "시리즈 A2",
+   "investors": [
+    "Oriza Seed",
+    "Danlu Capital",
+    "HKSTP Venture Fund"
+   ],
+   "lead_investor": "Oriza Seed",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "면역-신진대사 치료제 개발사 Moda Biotechnology가 Oriza Seed와 Danlu Capital이 주도한 8천만 위안의 시리즈 A2 펀딩을 완료했습니다. HKSTP Venture Fund 등 국내외 투자자들이 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180130-moda-biotechnology-raises-about-12-million-for-immune-metabolism-drug/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "company": "Autonomous A2Z",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Kanematsu Corporation"
+   ],
+   "lead_investor": "Kanematsu Corporation",
+   "country": "한국",
+   "region": "동아시아",
+   "ai_summary_ko": "한국의 물리 AI 회사 Autonomous A2Z가 일본의 종합상사 Kanematsu Corporation으로부터 후기 단계 전략적 투자를 유치했습니다. 2026년 12월 9일 발표된 이번 투자는 A2Z의 첫 해외 펀딩입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180135-korea-s-a2z-lands-first-overseas-deal-from-japan-s-kanematsu/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "company": "Ajax Defense",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Stifel North Atlantic"
+   ],
+   "lead_investor": "Stifel North Atlantic",
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "루이빌 소재 정밀 제조 회사 Ajax Defense는 국방 및 항공우주 산업을 지원하는 Stifel North Atlantic의 SBIC Critical Technologies 펀드로부터 첫 기관 투자를 유치했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180136-ajax-defense-lands-first-institutional-capital-from-stifel-north-atlanti/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "company": "Ordinary Folk",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 7.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 7000000,
+   "stage": "시리즈 B",
+   "investors": [],
+   "lead_investor": null,
+   "country": "싱가포르",
+   "region": "동남아",
+   "ai_summary_ko": "싱가포르 기반 디지털 헬스케어 회사 Ordinary Folk은 남성 브랜드 Noah와 여성 브랜드 Zoey를 운영 중이며, 일본 진출을 목표로 시리즈 B 첫 번째 클로즈에서 700만 달러(지분 및 채무 포함)를 투자받았다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180137-ordinary-folk-raises-7m-series-b-first-close-for-japan-push/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "company": "Monara",
+   "sector": "AI",
+   "amount_original": {
+    "value": 150000.0,
+    "currency": "USD",
+    "unit": "unit"
+   },
+   "amount_usd": 150000,
+   "stage": "시드",
+   "investors": [
+    "Casa212"
+   ],
+   "lead_investor": "Casa212",
+   "country": "멕시코",
+   "region": "중남미",
+   "ai_summary_ko": "멕시코 스타트업 Monara는 수출입업자의 무역 위험 관리를 돕는 AI 기반 플랫폼을 개발 중이며, Casa212 액셀러레이터로부터 15만 달러를 투자받았다. 동사는 해당 액셀러레이터의 첫 번째 배치에서 일곱 번째 최종 선발 회사다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180140-monara-lands-150k-from-casa212-to-build-trade-risk-platform/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "company": "PT Multi Medika",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 10.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 10000000,
+   "stage": "비공개",
+   "investors": [
+    "Brookland Group & Partners Limited"
+   ],
+   "lead_investor": "Brookland Group & Partners Limited",
+   "country": "인도네시아",
+   "region": "동남아",
+   "ai_summary_ko": "자카르타 상장 의약품 및 위생용품 제조업체인 PT Multi Medika가 싱가포르 기반 사모차입투자회사 Brookland Group & Partners Limited로부터 최대 1,840억 루피아($1,000만)를 투자유치했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180144-brookland-backs-indonesia-s-multi-medika-with-up-to-10m-in-rare-equity-d/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "company": "Cube Labs",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 720000.0,
+    "currency": "EUR",
+    "unit": "unit"
+   },
+   "amount_usd": 780912,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "이탈리아",
+   "region": "유럽",
+   "ai_summary_ko": "로마 소재 헬스 테크 벤처빌더인 큐브 랩스가 기관투자자로부터 72만 유로를 유치했다. 주당 2.40유로에 30만주를 발행한 자본 확충이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180153-cube-labs-draws-720-000-from-institutional-investor-in-capital-raise/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "company": "Villoid",
+   "sector": "커머스",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Varner"
+   ],
+   "lead_investor": "Varner",
+   "country": "노르웨이",
+   "region": "유럽",
+   "ai_summary_ko": "노르웨이 패션 그룹 Varner가 온라인 소매업체 Villoid의 지분을 추가 인수하는 거래를 체결했으며, 이 거래로 Villoid의 기업가치는 약 8,000만 달러로 평가되었다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180154-varner-deal-values-villoid-at-80m-as-founders-reinvest/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "company": "HPC-AI Tech",
+   "sector": "AI",
+   "amount_original": {
+    "value": 7.1,
+    "currency": "CNY",
+    "unit": "billion"
+   },
+   "amount_usd": 1063935000,
+   "stage": "비공개",
+   "investors": [
+    "OPPO",
+    "Sinnet",
+    "COL Group"
+   ],
+   "lead_investor": null,
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "Colossal-AI와 Open-Sora 개발사 HPC-AI Tech가 약 10억 달러(71억 위안)의 기업가치로 새로운 펀딩 라운드를 완료했으며, OPPO 등 11개 기관이 참여했다.",
+   "sources": [
+    {
+     "name": "TechNode",
+     "url": "https://technode.com/2026/12/09/colossal-ai-developer-hpc-ai-tech-reaches-roughly-1-billion-valuation-in-new-funding/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "company": "Basil",
+   "sector": "커머스",
+   "amount_original": {
+    "value": 60.0,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 6483600,
+   "stage": "시리즈 A",
+   "investors": [
+    "Vertex Ventures SEA & India",
+    "Vertex Ventures SEA and India",
+    "Prime Venture Partners"
+   ],
+   "lead_investor": "Vertex Ventures SEA & India",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "직접판매 주방용품 및 도시락 브랜드 Basil이 Vertex Ventures SEA and India 주도로 6천만 인도 루피의 시리즈 A 펀딩을 조달했습니다. 기존 투자자 Prime Venture Partners도 참여했으며, 이를 통해 다범주 확장을 추진합니다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/funding-kids-lifestyle-brand-basil-rs-60-cr-series-a-vertex-ventures"
+    },
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180131-kids-brand-basil-raises-6-48m-series-a-to-go-multi-category/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "company": "Atome",
+   "sector": "핀테크",
+   "amount_original": {
+    "value": 167.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 167000000,
+   "stage": "비공개",
+   "investors": [
+    "HSBC",
+    "Maybank",
+    "Public Bank",
+    "GX Bank",
+    "Ryt Bank"
+   ],
+   "lead_investor": "HSBC",
+   "country": "말레이시아",
+   "region": "동남아",
+   "ai_summary_ko": "Atome가 말레이시아 확장을 위해 HSBC 솔로 코디네이터와 여러 현지 은행들로부터 1억 6,700만 달러 규모의 신용시설을 확보했습니다. HSBC, Maybank, Public Bank, GX Bank, Ryt Bank 등이 대출 기관으로 참여했습니다.",
+   "sources": [
+    {
+     "name": "Tech in Asia",
+     "url": "https://www.techinasia.com/grab-agrees-buy-60-atome-financial-149b"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "CIEL HR Group",
+   "sector": "SaaS",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "그로스",
+   "investors": [],
+   "lead_investor": null,
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "첸나이 기반의 인력 솔루션 기업 CIEL HR Group이 2030년까지 6,000억 루피 규모의 기업으로 성장하기 위해 그로스 단계 비공개 규모의 자금을 조달했습니다. 향후 IPO 가능성을 염두에 두고 사업 확장을 추진 중입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180020-ciel-hr-raises-undisclosed-growth-capital-to-fund-expansion-ahead-of-pos/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "ArcaScience",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 3.1,
+    "currency": "EUR",
+    "unit": "million"
+   },
+   "amount_usd": 3362260,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "프랑스",
+   "region": "유럽",
+   "ai_summary_ko": "ArcaScience가 임상시험 전 약물 후보를 평가하는 Flow Predict 프로그램 개발을 위해 프랑스로부터 310만 유로를 조달했습니다. 36개월 연구개발 프로젝트로 제약 팀의 약물 위험도 사전 평가를 돕는데 활용될 예정입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180023-arcascience-lands-3-1m-in-french-backing-for-earlier-drug-risk-checks/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Final Sequence",
+   "sector": "로보틱스",
+   "amount_original": {
+    "value": 10000000.0,
+    "currency": "CNY",
+    "unit": "unit"
+   },
+   "amount_usd": 1498500,
+   "stage": "시드",
+   "investors": [
+    "Suzhou Qingzhi",
+    "Hangzhou Chizi Zhiteng",
+    "Dongyuan Rongke",
+    "Hangzhou Huafang",
+    "Huazhang Fund"
+   ],
+   "lead_investor": null,
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "상하이 로봇공학 스타트업 Final Sequence가 뇌 같은 비행 AI 기술 개발을 위해 천만 위안대의 엔젤 라운드 펀딩을 유치했습니다. 중국의 여러 벤처캐피탈과 펀드가 투자자로 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180025-final-sequence-raises-tens-of-millions-of-yuan-to-build-brain-like-fligh/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Yingxun Xinguang",
+   "sector": "기타",
+   "amount_original": {
+    "value": 300000000.0,
+    "currency": "CNY",
+    "unit": "unit"
+   },
+   "amount_usd": 44955000,
+   "stage": "시리즈 A",
+   "investors": [
+    "SMIC Capital",
+    "Shanghai Semiconductor Fund",
+    "Shenzhen Capital Group"
+   ],
+   "lead_investor": "SMIC Capital",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "중국의 실리콘 포토닉스 스타트업 Yingxun Xinguang이 SMIC Capital과 Shanghai Semiconductor Fund이 공동 주도한 시리즈 A에서 3억 CNY(약 4,500만 달러)를 조성했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180027-yingxun-xinguang-raises-45m-series-a-for-silicon-photonics/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Mindsetup Sport+",
+   "sector": "스포츠/피트니스",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Krzysztof Hołowczyc"
+   ],
+   "lead_investor": null,
+   "country": "폴란드",
+   "region": "유럽",
+   "ai_summary_ko": "폴란드의 운동선수, 코치, 클럽을 위한 정신 준비 디지털 플랫폼인 Mindsetup Sport+에 폴란드 랠리 드라이버 크리스토프 홀로우치크가 에인절 투자를 진행했으며, 그는 주주이자 공동창립자가 되었습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180029-rally-champion-ho-owczyc-takes-angel-stake-in-poland-s-mindsetup-sport/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Bohui Hesheng",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 10.0,
+    "currency": "CNY",
+    "unit": "million"
+   },
+   "amount_usd": 1498500,
+   "stage": "프리시리즈A",
+   "investors": [
+    "Xingxiang Capital",
+    "Dongfang Jiafu",
+    "CAS Star"
+   ],
+   "lead_investor": "Xingxiang Capital",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "항저우 기반의 AI와 합성생물학을 결합한 생물 색소 스타트업 Bohui Hesheng이 Xingxiang Capital 주도로 천만 위안대의 Pre-A 라운드 투자를 유치했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180041-china-s-bohui-hesheng-raises-tens-of-millions-of-yuan-for-bio-pigments/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Goldfish (GGBR Inc.)",
+   "sector": "핀테크",
+   "amount_original": {
+    "value": 1.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 1000000,
+   "stage": "비공개",
+   "investors": [
+    "Vandergrid Ventures"
+   ],
+   "lead_investor": "Vandergrid Ventures",
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "토큰화된 금을 거래하는 스타트업 Goldfish를 운영하는 GGBR Inc.가 Vandergrid Ventures로부터 100만 달러의 전략적 투자를 받았으며, 이는 GGBR 토큰 25만 개의 비공개 매입을 포함한다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180042-vandergrid-puts-1m-into-tokenized-gold-startup-goldfish/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "bearies",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시드",
+   "investors": [
+    "spurcle no.1 fund"
+   ],
+   "lead_investor": "spurcle no.1 fund",
+   "country": "일본",
+   "region": "동아시아",
+   "ai_summary_ko": "Omagi 지역의 AI 스타트업 bearies가 카메라와 센서 영상을 산업용으로 해석하는 시스템을 개발하고 있으며, Sendai 기반 spurcle no.1 펀드가 주도하는 시드 라운드 투자를 유치했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180043-sendai-s-spurcle-fund-leads-seed-round-in-omagi-ai-startup-bearies/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Baku",
+   "sector": "AI",
+   "amount_original": {
+    "value": 100.0,
+    "currency": "JPY",
+    "unit": "million"
+   },
+   "amount_usd": 622440,
+   "stage": "시리즈 A",
+   "investors": [
+    "DNX Capital",
+    "PKSHA Technology Capital"
+   ],
+   "lead_investor": "DNX Capital",
+   "country": "일본",
+   "region": "동아시아",
+   "ai_summary_ko": "일본의 요코하마 기반 스타트업 Baku가 DNX Capital과 PKSHA Technology Capital이 주도한 시리즈 A 라운드에서 1억 엔 규모의 투자를 유치했다. 회사는 요구사항 분석 AI 에이전트 Cobak을 개발하고 있다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180044-japan-s-baku-raises-624k-to-scale-requirements-ai-agent-cobak/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Eldera",
+   "sector": "게임",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "프리시드",
+   "investors": [
+    "KenKo Ventures"
+   ],
+   "lead_investor": "KenKo Ventures",
+   "country": "이집트",
+   "region": "중동/아프리카",
+   "ai_summary_ko": "이집트의 비디오 게임 스튜디오 Eldera가 KenKo Ventures가 주도한 프리시드 라운드 투자를 유치했다. 자금은 첫 게임 타이틀인 Last Emir의 출시와 사우디아라비아 시장 진출을 위해 사용될 예정이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180045-kenko-ventures-leads-pre-seed-in-egypt-s-eldera-ahead-of-2027-game-launc/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Juntong Future Technology",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "엔젤플러스",
+   "investors": [
+    "Shenzhen Tianjing Century Network Technology"
+   ],
+   "lead_investor": "Shenzhen Tianjing Century Network Technology",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "중국의 AI 보안 및 거버넌스 솔루션 제공업체 Juntong Future Technology가 Shenzhen Tianjing Century Network Technology로부터 엔젤플러스 라운드 투자를 유치했다. 투자 규모는 공개되지 않았다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180046-ai-governance-startup-juntong-future-closes-angel-plus-round/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Mercury Computing",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 4.5,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 4500000,
+   "stage": "시드",
+   "investors": [
+    "Banyan Ventures",
+    "Flume Ventures",
+    "NRG Energy"
+   ],
+   "lead_investor": "Banyan Ventures",
+   "country": null,
+   "region": "북미",
+   "ai_summary_ko": "Mercury Computing이 전력망 유연성 운영 프로그램을 제공하기 위해 420만 달러의 시드 펀딩을 조달했다. 데이터 센터 수요 급증으로 인한 전력망 압박을 해결하기 위해 유틸리티 기업에 직접 그리드 유연성을 제공할 계획이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180051-mercury-computing-raises-4-5m-seed-to-run-utility-flexibility-programs/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Oak Lab",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시드",
+   "investors": [
+    "Sequoia Capital",
+    "Radical Ventures",
+    "Amplify Partners"
+   ],
+   "lead_investor": null,
+   "country": "캐나다",
+   "region": "북미",
+   "ai_summary_ko": "튜링상 수상자인 Richard Sutton이 설립한 토론토 소재 AI 연구실 Oak Lab이 Sequoia Capital, Radical Ventures, Amplify Partners의 공동 주도로 시드 라운드를 조달했습니다. 구체적인 금액은 공개되지 않았습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180055-turing-winner-sutton-s-oak-lab-lands-seed-from-sequoia-radical-amplify/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "rayne care",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 426000.0,
+    "currency": "USD",
+    "unit": "unit"
+   },
+   "amount_usd": 426000,
+   "stage": "시드",
+   "investors": [],
+   "lead_investor": null,
+   "country": "스위스",
+   "region": "유럽",
+   "ai_summary_ko": "스위스 취리히 소재의 여성 건강 스타트업 rayne care가 컨버터블 론으로 약 426,000달러를 조달했습니다. 목표액인 300,000프랑을 초과 달성했으며, 의료용 재사용 가능한 월경 디스크를 생산하고 있습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180058-swiss-femtech-rayne-care-raises-426k-to-push-into-europe/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Bravera Bio",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 171.1,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 171100000,
+   "stage": "시리즈 A",
+   "investors": [],
+   "lead_investor": null,
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "Bravera Bio는 전 BeOne 혈액학 최고의료책임자 Jane Huang이 설립한 캘리포니아 바이오테크 회사로, 1억 7,110만 달러의 시리즈 A 펀딩을 조달했으며 중국 유래 암 치료제에 대한 글로벌 권리를 최대 11억 9,500만 달러에 인수하기로 합의했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180060-ex-beone-hematology-chief-raises-171m-strikes-1-195b-china-cancer-deal/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Overwatch Imaging",
+   "sector": "기타",
+   "amount_original": {
+    "value": 500000.0,
+    "currency": "USD",
+    "unit": "unit"
+   },
+   "amount_usd": 500000,
+   "stage": "시드",
+   "investors": [
+    "Elevate Capital"
+   ],
+   "lead_investor": "Elevate Capital",
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "Overwatch Imaging은 Elevate Capital이 주도한 초기 투자 라운드에서 50만 달러를 조달했습니다. 이 투자는 오리건 주 스타트업에 160만 달러를 배분한 주 정부 지원 벤처 프로그램의 5개 투자 중 가장 규모가 큽니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180070-overwatch-imaging-lands-500k-in-elevate-s-1-6m-oregon-startup-push/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "BlackHawk Technology Group",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "그로스",
+   "investors": [
+    "Acadian Capital Group"
+   ],
+   "lead_investor": "Acadian Capital Group",
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "BlackHawk Technology Group는 중요 기반시설 기술 서비스 제공업체로, Acadian Capital Group이 주도한 그로스 단계 투자를 유치했습니다. 투자 금액은 비공개입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180071-acadian-capital-backs-blackhawk-technology-group-with-growth-investment/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "BioSapien",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 1500000.0,
+    "currency": "AED",
+    "unit": "unit"
+   },
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": null,
+   "region": "중동/아프리카",
+   "ai_summary_ko": "BioSapien은 암 약물 전달 회사로서 Hub71의 Bright 프로그램에 선정되어 최대 1,500,000 AED의 지원을 받게 됩니다. 이 지원은 아부다비에서 글로벌 시장으로 확장하기 위한 것입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180076-hub71-picks-seven-startups-for-bright-offering-up-to-408k-each/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Brain Co.",
+   "sector": "AI",
+   "amount_original": {
+    "value": 150.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 150000000,
+   "stage": "시리즈 B",
+   "investors": [
+    "Kleiner Perkins"
+   ],
+   "lead_investor": "Kleiner Perkins",
+   "country": null,
+   "region": "북미",
+   "ai_summary_ko": "Brain Co.는 보험사와 금융기관을 위한 안전하고 감시 가능한 AI 에이전트를 개발하는 샌프란시스코 스타트업입니다. Kleiner Perkins가 주도한 시리즈 B 라운드에서 $150 million을 조성하여 회사 가치를 $1 billion으로 평가받았습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180078-brain-co-lands-150m-series-b-at-1b-valuation-to-scale-ai-agents/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "ClickHouse",
+   "sector": "SaaS",
+   "amount_original": {
+    "value": 500.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 500000000,
+   "stage": "비공개",
+   "investors": [
+    "Goldman Sachs"
+   ],
+   "lead_investor": "Goldman Sachs",
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "ClickHouse가 Goldman Sachs의 성장지분 부문 주도로 약 5억 달러를 250억 달러 기업가치로 모금하는 협상 중이다. 연간화 수익이 4억 달러에 달했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180117-clickhouse-in-talks-to-raise-about-500m-at-a-25b-valuation-led-by-goldma/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Igalphan",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 1.0,
+    "currency": "JPY",
+    "unit": "billion"
+   },
+   "amount_usd": 6224400,
+   "stage": "프리시드",
+   "investors": [
+    "Newton Biocapital"
+   ],
+   "lead_investor": "Newton Biocapital",
+   "country": "일본",
+   "region": "동아시아",
+   "ai_summary_ko": "도쿄 소재 바이오 스타트업 Igalphan이 벨기에의 Newton Biocapital이 주도한 시드 라운드를 완료했다. 정부 보조금 지원을 포함한 총 자금 조달액은 약 10억 엔(약 622만 달러)이다. 회사는 경구용 장내 항체를 개발하고 있다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180087-igalphan-secures-jpy-1bn-6-22m-seed-plus-grant-for-oral-gut-antibody/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Quality EDGAR Solutions (QES)",
+   "sector": "SaaS",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Polaris Growth Fund"
+   ],
+   "lead_investor": "Polaris Growth Fund",
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "뉴욕의 SEC 서류 작성 및 규제 보고 아웃소싱 서비스 제공업체 Quality EDGAR Solutions(QES)가 Polaris Growth Fund로부터 전략적 성장 투자를 받았다. 투자 금액은 명시되지 않았다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180088-polaris-growth-fund-backs-sec-filing-specialist-qes/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Zo",
+   "sector": "AI",
+   "amount_original": {
+    "value": 20.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 20000000,
+   "stage": "시리즈 A",
+   "investors": [
+    "Decibel",
+    "Lightspeed"
+   ],
+   "lead_investor": "Decibel",
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "뉴욕 기반 AI 스타트업 Zo가 Decibel 주도, Lightspeed 참여로 2,000만 달러의 시리즈 A 펀딩을 완료했다. 인간과 AI 에이전트 간의 협업을 위한 인프라를 구축하고 있다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180089-zo-raises-20m-to-build-human-ai-collaboration-tools-from-new-york/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Color",
+   "sector": "AI",
+   "amount_original": {
+    "value": 12.5,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 12500000,
+   "stage": "시드",
+   "investors": [],
+   "lead_investor": null,
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "Color는 일상적인 작업을 위한 음성 AI 어시스턴트를 개발하는 스타트업으로, 1,250만 달러의 시드 라운드 펀딩으로 출시했습니다. CEO 케빈 장이 이 자금 조달을 통해 음성 AI 기술 개발을 진행할 계획입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180093-voice-ai-startup-color-launches-with-12-5m-seed/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Daxian Shenshou",
+   "sector": "로보틱스",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "프리시드",
+   "investors": [
+    "GSR Ventures",
+    "Shunwei Capital"
+   ],
+   "lead_investor": null,
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "Daxian Shenshou는 5개 손가락을 가진 로봇 손을 개발하는 중국 스타트업으로, 6개월 내 세 번째 초기 단계 펀딩 라운드를 완료했습니다. GSR Ventures와 Shunwei Capital이 주요 투자자로 돌아왔고 후속 투자자들이 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180094-china-s-daxian-shenshou-lands-third-dexterous-hand-round-in-six-months/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Citius Oncology",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 4.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 4000000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "Citius Oncology는 나스닥 상장 종양학 생물의약품 회사로, LYMPHIR 개발을 위해 등록 직접 공모를 통해 약 400만 달러를 조달했습니다. 나스닥 규정에 따라 시장가로 책정된 이 자금 조달은 회사의 임상 개발을 지원할 계획입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180095-citius-oncology-raises-4m-in-stock-sale-taps-credit-line-for-lymphir/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "FlightPath3D",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "그로스",
+   "investors": [
+    "Cambridge Information Group",
+    "AltitudeX Aviation Group",
+    "CLEAR"
+   ],
+   "lead_investor": "Cambridge Information Group",
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "FlightPath3D는 기내 이동 지도 서비스를 확장하기 위해 Cambridge Information Group이 주도하는 성장 단계 지분 투자를 유치했습니다. AltitudeX Aviation Group과 CLEAR 공동창립자 Ken Cornick도 이 라운드에 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180104-flightpath3d-lands-growth-equity-to-scale-its-inflight-moving-map/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Sealonix",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 12.5,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 12500000,
+   "stage": "시리즈 B",
+   "investors": [
+    "Kennedy Capital Management",
+    "AMED"
+   ],
+   "lead_investor": "Kennedy Capital Management",
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "매사추세츠주 버링턴 소재 임상 단계 의료기기 회사 Sealonix가 PramStat Hemostatic Patch 개발을 위해 1,250만 달러 시리즈 B를 완료했습니다. Kennedy Capital Management가 주도 투자자로 참여했으며, AMED를 포함한 여러 투자자가 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180109-sealonix-raises-12-5m-series-b-to-push-bleeding-control-patch-to-fda/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Black Swift Technologies",
+   "sector": "로보틱스",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시드",
+   "investors": [
+    "KrateoSky"
+   ],
+   "lead_investor": "KrateoSky",
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "콜로라도주 볼더 소재 극한 환경용 자율 무인항공기 시스템 개발 업체 Black Swift Technologies가 항공 로보틱스 AI 기업 KrateoSky로부터 초기 단계 벤처 펀딩을 유치했습니다. 구체적인 투자 금액은 명시되지 않았습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180110-krateosky-backs-black-swift-the-first-startup-on-its-aerial-robotics-pla/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Apollyon Dynamics",
+   "sector": "로보틱스",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시드",
+   "investors": [
+    "Tonbo Imaging",
+    "HBL Engineering"
+   ],
+   "lead_investor": null,
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "2025년 설립된 Apollyon Dynamics는 인도 국방군을 위한 자율 항공 시스템을 개발하고 있으며, Tonbo Imaging과 HBL Engineering의 투자를 받았습니다. BITS Pilani 하이데라바드 캠퍼스에서 인큐베이션되었습니다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/tonbo-imaging-and-hbl-engineering-invests-apollyon-dynamics"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Curefoods",
+   "sector": "푸드테크",
+   "amount_original": {
+    "value": 125.0,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 13507500,
+   "stage": "비공개",
+   "investors": [
+    "BlackSoil Capital"
+   ],
+   "lead_investor": "BlackSoil Capital",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "Curefoods가 BlackSoil Capital로부터 1억 2,500만 루피의 부채 펀딩을 조달했습니다. 이 자금은 운영자금 및 크리스피 크림 아울렛 전국 확장에 사용될 예정입니다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/curefoods-raises-rs-125-crore-in-debt-from-blacksoil-capital"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "slice",
+   "sector": "핀테크",
+   "amount_original": {
+    "value": 100.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 100000000,
+   "stage": "비공개",
+   "investors": [
+    "Goodwater Capital",
+    "Neo Group"
+   ],
+   "lead_investor": "Goodwater Capital",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "핀테크 스타트업 slice가 Goodwater Capital과 Neo Group 주도로 1억 달러의 투자를 유치했다. 이 자금은 사이버보안 인프라 강화 및 AI 기반 은행 서비스로의 전환을 추진하는 데 사용될 예정이다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/slice-raises-100-million-led-by-goodwater-capital-and-neo-group"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Sree Sumangala Metals",
+   "sector": "기타",
+   "amount_original": {
+    "value": 31.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 31000000,
+   "stage": "비공개",
+   "investors": [
+    "Circulate Capital"
+   ],
+   "lead_investor": "Circulate Capital",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "인도 첸나이 기반 금속 스크랩 처리 회사 Sree Sumangala가 Circulate Capital로부터 3,100만 달러를 유치했습니다. 이 자금은 스크랩 금속 처리 능력을 강화하고 인도 전역의 국내 스크랩 수집 네트워크를 확대하는 데 사용될 예정입니다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/circulate-capital-to-invest-usd-31m-in-sree-sumangala-metals"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Formal",
+   "sector": "보안",
+   "amount_original": {
+    "value": 35.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 35000000,
+   "stage": "비공개",
+   "investors": [
+    "a16z",
+    "Thrive"
+   ],
+   "lead_investor": null,
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "AI 보안 솔루션 회사 Formal이 a16z와 Thrive로부터 3,500만 달러를 투자받았습니다. 창업자 Mokhtar Bacha가 설립한 회사는 네트워크 계층에서 AI 에이전트의 권한을 제한하는 기술로 주목받고 있습니다.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Mottu",
+   "sector": "모빌리티",
+   "amount_original": {
+    "value": 125.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 125000000,
+   "stage": "그로스",
+   "investors": [
+    "Uber",
+    "Baillie Gifford",
+    "Valor Capital Group"
+   ],
+   "lead_investor": "Uber",
+   "country": "브라질",
+   "region": "남미",
+   "ai_summary_ko": "브라질의 오토바이 렌탈 스타트업 Mottu가 Uber 주도로 1억 2,500만 달러 규모의 후기 단계 투자 라운드를 유치했다. 이번 투자로 회사 평가액은 12억 달러에 도달하여 브라질의 최신 유니콘이 되었다.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/"
+    },
+    {
+     "name": "LatamList",
+     "url": "https://latamlist.com/mottu-raises-125m-and-becomes-a-unicorn/"
+    },
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180068-uber-leads-125m-round-in-brazil-s-mottu-at-1-2b-valuation/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Concept",
+   "sector": "AI",
+   "amount_original": {
+    "value": 18.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 18000000,
+   "stage": "시드",
+   "investors": [
+    "Andreessen Horowitz",
+    "Abstract",
+    "Conviction Embed"
+   ],
+   "lead_investor": "Andreessen Horowitz",
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "Concept는 AI 에이전트가 직원처럼 회사의 미션과 역할을 이해하도록 교육하는 솔루션 개발을 위해 1,800만 달러를 유치했다. 이는 현재 AI 에이전트들이 직원과 같은 비즈니스 이해도를 갖지 못한다는 문제를 해결하려는 시도이다.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+    },
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180063-ai-agent-operator-joins-backblaze-after-concept-s-18m-seed-round/"
+    },
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180039-concept-raises-18m-seed-from-a16z-to-build-company-aligned-ai-agents/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "company": "Mecka",
+   "sector": "로보틱스",
+   "amount_original": {
+    "value": 126.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 126000000,
+   "stage": "시리즈 C",
+   "investors": [
+    "Lightspeed Venture Partners"
+   ],
+   "lead_investor": "Lightspeed Venture Partners",
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "뉴욕 기반 로봇 훈련 데이터 스타트업 Mecka가 Lightspeed Venture Partners 주도로 1억 2,600만 달러의 시리즈 C 펀딩을 완료해 기업가치 14억 달러에 도달했다. 2025년 4월 설립된 회사는 로봇 훈련용 데이터 솔루션을 개발하고 있다.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+    },
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180091-mecka-raises-126m-series-c-at-1-4b-valuation-for-robot-training-data/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-08",
    "company": "Arkle Energy",
    "sector": "에너지",
@@ -304,7 +1510,11 @@
    "stage": "시리즈 C",
    "investors": [
     "Shandong New Industrialization Development Equity Fund Partnership",
-    "Zhejiang Yueke"
+    "Zhejiang Yueke",
+    "Shandong's New Industrialization Fund",
+    "Zhejiang fund (Yueke Financial)",
+    "Bojia Capital",
+    "Huafu Capital"
    ],
    "lead_investor": null,
    "country": "중국",
@@ -314,6 +1524,10 @@
     {
      "name": "Dealroom",
      "url": "https://dealroom.co/news/179767-synsense-raises-series-c-to-fund-neuromorphic-chip-push/"
+    },
+    {
+     "name": "TechNode",
+     "url": "https://technode.com/2026/12/09/synsense-raises-hundreds-of-millions-of-yuan-for-neuromorphic-chips-and-brain-computer-interfaces/"
     }
    ]
   },
@@ -467,6 +1681,32 @@
     {
      "name": "Tech in Asia",
      "url": "https://www.techinasia.com/quobly-bags-134m-taps-sg-develop-quantum-cases"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "company": "Suridata",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 525.0,
+    "currency": "USD",
+    "unit": "thousand"
+   },
+   "amount_usd": 525000,
+   "stage": "시드",
+   "investors": [
+    "Triaxis Capital",
+    "Crescera Capital"
+   ],
+   "lead_investor": null,
+   "country": "브라질",
+   "region": "중남미",
+   "ai_summary_ko": "브라질의 헬스테크 스타트업 Suridata가 Triaxis Capital과 Crescera Capital의 공동 주도로 525,000달러의 시드 펀딩을 조성했다.",
+   "sources": [
+    {
+     "name": "LatamList",
+     "url": "https://latamlist.com/suridata-raises-525k-in-seed-round/"
     }
    ]
   },
