@@ -2,6 +2,915 @@
  "month": "2026-12",
  "deals": [
   {
+   "date": "2026-12-11",
+   "company": "Higgsfield",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Nvidia"
+   ],
+   "lead_investor": "Nvidia",
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "Nvidia가 AI 비디오 스타트업 Higgsfield에 투자했다. 해당 기업의 연간 수익률은 최근 13억 5천만 달러에 달하고 있으며, Nvidia는 10월 발표된 후기 단계 투자에 참여했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180990-nvidia-backs-higgsfield-the-ai-video-startup-at-a-1-35b-run-rate/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Lytix Biopharma",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 543000.0,
+    "currency": "USD",
+    "unit": "unit"
+   },
+   "amount_usd": 543000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "노르웨이",
+   "region": "유럽",
+   "ai_summary_ko": "오슬로 상장된 임상 단계 바이오텍 기업 Lytix Biopharma가 후속 공모를 통해 약 543,000달러(NOK 5,400,728)를 모금했습니다. 이는 총 8.5백만 달러 규모의 펀드레이징를 마감하는 것입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180997-lytix-raises-543-000-in-subsequent-offering-capping-8-5m-fundraise/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Clean Planet",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 1.12,
+    "currency": "JPY",
+    "unit": "billion"
+   },
+   "amount_usd": 6948032,
+   "stage": "그로스",
+   "investors": [],
+   "lead_investor": null,
+   "country": "일본",
+   "region": "동아시아",
+   "ai_summary_ko": "도쿄 기반 클린에너지 스타트업 Clean Planet이 후기 단계 라운드에서 약 6.93백만 달러(11.2억 엔)를 조달했습니다. 이번 조달로 현재 펀딩 시리즈의 총 조달액은 27억 엔에 도달했습니다. 양자 수소 에너지 개발에 투자될 예정입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180998-clean-planet-raises-6-93m-for-quantum-hydrogen-energy-push/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Surzen Biotherapeutics",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 400.0,
+    "currency": "JPY",
+    "unit": "million"
+   },
+   "amount_usd": 2481440,
+   "stage": "시드",
+   "investors": [
+    "Saisei Ventures",
+    "OLtV Seed Fund",
+    "OSTC Investment",
+    "Shinryo"
+   ],
+   "lead_investor": "Saisei Ventures",
+   "country": "일본",
+   "region": "동아시아",
+   "ai_summary_ko": "오키나와 기반 바이오테크 스타작업 Surzen Biotherapeutics가 시드 라운드 첫 클로징으로 약 2.48백만 달러(4억 엔)를 조달했습니다. Saisei Ventures가 주도 투자자로 참여했고, OLtV Seed Fund, OSTC Investment, Shinryo 등이 함께 투자했습니다. 이 자금은 오피오이드 진통제 최적화 연구에 사용될 계획입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181002-okinawa-s-surzen-raises-2-48m-seed-to-optimise-opioid-painkillers/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "VIE",
+   "sector": "헬스케어",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "JR East Startup"
+   ],
+   "lead_investor": "JR East Startup",
+   "country": "일본",
+   "region": "동아시아",
+   "ai_summary_ko": "VIE는 신경과학 기술 기반의 교대 근무 피로 해결 솔루션을 개발하는 가마쿠라 기반 신경기술 스타트업입니다. 동일본여객철도의 벤처팜인 JR East Startup으로부터 전략적 지분 투자를 유치했습니다. 투자 금액은 비공개이며, 양사의 기존 파트너십을 더욱 심화시키는 거래입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181008-jr-east-startup-backs-neurotech-startup-vie-to-fight-shift-work-fatigue/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Abhi",
+   "sector": "핀테크",
+   "amount_original": {
+    "value": 7.4,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 7400000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "파키스탄",
+   "region": "남아시아",
+   "ai_summary_ko": "파키스탄 핀테크 스타트업 Abhi가 마이크로파이낸스 은행으로서 Rs2.05 billion(약 $7.4M)을 IPO를 통해 조달했습니다. IPO 불과 몇 주 후 아부다비의 Hub71 Bright Programme에 선정되어 프로그램의 지원을 받게 됩니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181031-abhi-joins-abu-dhabi-program-weeks-after-7-4m-bank-ipo/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "noew",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 400000.0,
+    "currency": "EUR",
+    "unit": "unit"
+   },
+   "amount_usd": 434200,
+   "stage": "프리시드",
+   "investors": [],
+   "lead_investor": null,
+   "country": "네덜란드",
+   "region": "유럽",
+   "ai_summary_ko": "암스테르담 헬스테크 스타트업 noew가 12명의 엔젤 투자자로부터 40만 유로의 프리시드 투자를 유치했습니다. 2026년 9월 창립된 회사는 웨어러블 데이터를 보충제와 연결합니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181064-amsterdam-s-noew-raises-400k-to-tie-supplements-to-your-apple-watch/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Budhi Aama Organic Agro, Tourism and Research Pvt Ltd",
+   "sector": "농업",
+   "amount_original": {
+    "value": 6000000.0,
+    "currency": "NPR",
+    "unit": "unit"
+   },
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Investors Cabinet"
+   ],
+   "lead_investor": null,
+   "country": "네팔",
+   "region": "남아시아",
+   "ai_summary_ko": "네팔 카트만두 소재 유기농 생산 회사 Budhi Aama가 Shark Tank Nepal 시즌 2에서 600만 NPR(약 4만 500달러)의 엔젤 투자를 유치했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181065-nepali-organic-farm-budhi-aama-lands-40-500-on-shark-tank/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Raphe mPhibr",
+   "sector": "로보틱스",
+   "amount_original": {
+    "value": 175.0,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 18861500,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181077-india-s-raphe-mphibr-raises-18-9m-at-reported-2-3b-valuation/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "ZeroPact",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 600000.0,
+    "currency": "EUR",
+    "unit": "unit"
+   },
+   "amount_usd": 651300,
+   "stage": "비공개",
+   "investors": [
+    "Caixa Capital",
+    "1520 Innovation Fund"
+   ],
+   "lead_investor": "Caixa Capital",
+   "country": "포르투갈",
+   "region": "유럽",
+   "ai_summary_ko": "리스본 소재 클린테크 스타트업 ZeroPact가 Caixa Capital이 주도하고 1520 Innovation Fund가 참여한 라운드에서 60만 유로를 조달했습니다. 포르투갈 우정사업공사 CTT의 지원을 받는 Iberis Capital이 운영하는 펀드가 투자에 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181080-zeropact-raises-600k-to-take-environmental-data-platform-across-europe/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Priothera",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 83.6,
+    "currency": "EUR",
+    "unit": "million"
+   },
+   "amount_usd": 90747800,
+   "stage": "시리즈 B",
+   "investors": [
+    "Bioqube Ventures",
+    "Korys"
+   ],
+   "lead_investor": "Bioqube Ventures, Korys",
+   "country": "아일랜드",
+   "region": "유럽",
+   "ai_summary_ko": "아일랜드와 프랑스에 본사를 두고 있는 후기 임상 단계 바이오팜 회사인 Priothera가 시리즈 B 펀딩라운드에서 8,360만 유로(약 9,000만 달러)를 유치했습니다. Bioqube Ventures와 Korys가 공동으로 이 라운드를 주도했으며, 자금은 급성 골수성 백혈병(AML) 치료제의 3상 임상시험 자금으로 사용될 예정입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181087-priothera-raises-83-6m-series-b-to-fund-phase-3-aml-trial/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "AUMdrive",
+   "sector": "핀테크",
+   "amount_original": {
+    "value": 890000.0,
+    "currency": "EUR",
+    "unit": "unit"
+   },
+   "amount_usd": 966095,
+   "stage": "프리시드",
+   "investors": [
+    "Next Tier GVC Gaesco"
+   ],
+   "lead_investor": "Next Tier GVC Gaesco",
+   "country": "스페인",
+   "region": "유럽",
+   "ai_summary_ko": "AUMdrive는 자산관리 산업을 위한 AI 도구를 개발하는 핀테크 회사로, Next Tier GVC Gaesco가 주도한 프리시드 라운드에서 €890,000을 조달했습니다. 이 마드리드 기반 스타트업은 머신러닝을 사용하여 순자본흐름을 예측합니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181094-aumdrive-raises-890-000-to-predict-where-fund-money-flows-next/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Manugy",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 6.0,
+    "currency": "EUR",
+    "unit": "million"
+   },
+   "amount_usd": 6513000,
+   "stage": "시리즈 A",
+   "investors": [],
+   "lead_investor": null,
+   "country": "독일",
+   "region": "유럽",
+   "ai_summary_ko": "Manugy는 Fraunhofer IPT와 Fraunhofer FFB의 스핀오프 회사로, 모듈식 배터리 셀 장비의 연쇄 생산을 위해 €6백만을 조달했습니다. 이 자금은 €2.5백만의 시드 라운드를 포함하고 있으며, 유럽에서 배터리 셀 장비 제조에 집중하고 있습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181097-manugy-raises-6m-to-build-modular-battery-cell-equipment-in-europe/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Clear Blue Technologies International",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 521000.0,
+    "currency": "USD",
+    "unit": "unit"
+   },
+   "amount_usd": 521000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "캐나다",
+   "region": "북미",
+   "ai_summary_ko": "Clear Blue Technologies International은 오프그리드 주문 증가에 힘입어 비공개 배치를 통해 약 $521,000(C$750,000)을 모금하고 있다. 토론토 상장사인 Clear Blue는 1,500만 주를 주당 5센트에 발행하는 방식으로 자금을 조달한다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181099-clear-blue-seeks-521k-in-private-placement-amid-off-grid-order-wins/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "EsaDres",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 100000.0,
+    "currency": "EUR",
+    "unit": "unit"
+   },
+   "amount_usd": 108550,
+   "stage": "비공개",
+   "investors": [
+    "NATO DIANA"
+   ],
+   "lead_investor": null,
+   "country": "에스토니아",
+   "region": "유럽",
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181109-nato-s-diana-picks-two-estonian-startups-100k-each-for-narva-cohort/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "MindChip",
+   "sector": "AI",
+   "amount_original": {
+    "value": 100000.0,
+    "currency": "EUR",
+    "unit": "unit"
+   },
+   "amount_usd": 108550,
+   "stage": "비공개",
+   "investors": [
+    "NATO DIANA"
+   ],
+   "lead_investor": null,
+   "country": "에스토니아",
+   "region": "유럽",
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181109-nato-s-diana-picks-two-estonian-startups-100k-each-for-narva-cohort/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "AIREV",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시리즈 A",
+   "investors": [
+    "B Capital"
+   ],
+   "lead_investor": "B Capital",
+   "country": "아랍에미리트",
+   "region": "중동/아프리카",
+   "ai_summary_ko": "아부다비 본사의 AI 플랫폼 기업 AIREV가 페이스북 공동창업자 에두아르도 사베린이 공동창업한 글로벌 투자사 B Capital이 주도하는 초기 단계 라운드 투자를 유치했으며, 이는 B Capital의 UAE 첫 투자 사건입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181123-b-capital-makes-first-uae-bet-backing-abu-dhabi-ai-firm-airev/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "MineralRite",
+   "sector": "기타",
+   "amount_original": {
+    "value": 100000.0,
+    "currency": "USD",
+    "unit": "unit"
+   },
+   "amount_usd": 100000,
+   "stage": "브릿지",
+   "investors": [
+    "DebtFund L.P."
+   ],
+   "lead_investor": "DebtFund L.P.",
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "MineralRite가 DebtFund L.P.로부터 10만 달러의 전환사채를 조달했습니다. 또한 36개월 동안 최대 1천만 달러의 보통주를 발행할 수 있는 별도의 에쿼티 라인 계약도 체결했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181129-mineralrite-banks-100k-convertible-note-opens-10m-equity-line/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "ZFunds",
+   "sector": "핀테크",
+   "amount_original": {
+    "value": 50.0,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 5389000,
+   "stage": "비공개",
+   "investors": [
+    "Elevation Capital"
+   ],
+   "lead_investor": "Elevation Capital",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "인도의 자산 관리 플랫폼 ZFunds가 기존 투자자 Elevation Capital이 주도한 라운드에서 약 539만 달러(50크로르 루피)를 모금했습니다. PB Fintech의 회장 겸 최고경영자가 참여했습니다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/zfunds-raises-rs-50-crore-led-by-elevation-capital"
+    },
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180995-zfunds-raises-5-39m-to-equip-india-s-wealth-distributors/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Frido",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 250.0,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 26945000,
+   "stage": "비공개",
+   "investors": [
+    "Claypond Capital",
+    "OrbiMed"
+   ],
+   "lead_investor": "Claypond Capital",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "Frido는 펀다 기반의 소비자 건강 브랜드로 클레이폰드 캐피탈과 오비메드가 주도한 라운드에서 250 크로어 루피를 조달했습니다. 조달 자금은 신규 제품 개발, 제조 시설 확대 및 인도 전역의 브랜드 스토어 확장에 사용될 예정입니다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/consumer-health-brand-frido-raises-rs-250-crore-claypond-capital-orbimed"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "TBX",
+   "sector": "핀테크",
+   "amount_original": {
+    "value": 30.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 30000000,
+   "stage": "시리즈 C",
+   "investors": [
+    "Unbound",
+    "Bessemer Venture Partners",
+    "Arkam Ventures"
+   ],
+   "lead_investor": "Unbound",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "TBX는 기업 뱅킹 운영을 현대화하고 간소화하는 플랫폼을 제공하는 핀테크 스타트업입니다. 언바운드가 주도한 시리즈 C 라운드에서 3천만 달러를 조달했으며, 무역금융 및 상업카드 사업 확대와 글로벌 재무 담당자를 위한 AI 기반 현금 및 위험 관리 솔루션 구축에 자금을 사용할 계획입니다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/fintech-startup-tbx-raises-30m-in-series-c-round-led-by-unbound"
+    },
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180996-tbx-raises-30m-to-take-corporate-banking-infrastructure-global/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Ninjacart",
+   "sector": "커머스",
+   "amount_original": {
+    "value": 57.28,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 6173638,
+   "stage": "시리즈 D+",
+   "investors": [
+    "Flipkart"
+   ],
+   "lead_investor": "Flipkart",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "Flipkart이 Ninjacart에 Rs 57.28 crore를 투자하여 지분을 12.29%로 늘리는 시리즈 D1 라운드를 진행 중입니다. 회사의 경영권 변화는 없으며, Ninjacart의 평가는 $700M입니다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/flipkart-to-invest-rs-5728-cr-in-ninjacart-at-usd-700m-valuation"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Prime Minute",
+   "sector": "기타",
+   "amount_original": {
+    "value": 24.5,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 24500000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "군인 출신 창립자들이 주도하는 스타트업 Prime Minute이 2,450만 달러를 투자유치했습니다. 이 회사는 자동 조종이 가능한 물/폼 용기를 높은 곳에서 떨어뜨려 산불이 작을 때 진화하려고 합니다.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "company": "Pure Catalytic",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 500000.0,
+    "currency": "CAD",
+    "unit": "unit"
+   },
+   "amount_usd": 349485,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "캐나다",
+   "region": "북미",
+   "ai_summary_ko": "캐나다 캘거리 소재 순수촉매회사 Pure Catalytic이 메탄 저감 기술을 현장 시범하기 위해 NGIF 액셀러레이터의 메탄 감소 시연 프로그램을 통해 캐나다달러 50만 달러(약 347,000 미국달러) 보조금을 획득했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180950-pure-catalytic-lands-347k-grant-to-field-test-methane-tech/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "company": "eFLY",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "PROM12"
+   ],
+   "lead_investor": null,
+   "country": "독일",
+   "region": "유럽",
+   "ai_summary_ko": "PROM12가 독일의 슈투트가르트 기반 마켓플레이스 및 소매미디어 에이전시인 eFLY의 지분을 인수하며 성장 파트너십을 체결했습니다. 구체적인 투자 금액은 공개되지 않았습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180957-efly-lands-prom12-as-growth-partner-to-expand-marketplace-reach/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "company": "AtomCrest",
+   "sector": "기타",
+   "amount_original": {
+    "value": 10.0,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 1077800,
+   "stage": "프리시드",
+   "investors": [
+    "Speciale Invest",
+    "IIMA Ventures",
+    "R Narayan",
+    "Srivenkata Subramanian Narasimhan",
+    "Tanay"
+   ],
+   "lead_investor": "Speciale Invest",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "인도의 딥테크 스타트업 AtomCrest가 Speciale Invest 주도로 IIMA Ventures와 함께 프리시드 라운드에서 약 $1.08M(₹10 crore)을 유치했습니다. 여러 에인절 투자자들이 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180961-atomcrest-raises-1-08m-to-catch-material-flaws-as-they-are-made/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "company": "jishin",
+   "sector": "AI",
+   "amount_original": {
+    "value": 1.52,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 1520000,
+   "stage": "프리시리즈A",
+   "investors": [
+    "Gravity Ventures",
+    "Bilance Investment",
+    "goorm labs"
+   ],
+   "lead_investor": "Gravity Ventures",
+   "country": "대한민국",
+   "region": "동아시아",
+   "ai_summary_ko": "남한의 제조업 AI 스타트업 jishin이 프리시리즈 A 단계에서 약 152만 달러(20억 원)를 모금했습니다. Gravity Ventures가 주도 투자자로 참여했으며, Bilance Investment와 goorm labs도 함께 투자했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180962-manufacturing-ai-startup-jishin-raises-1-52m-pre-series-a/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "company": "Legend",
+   "sector": "AI",
+   "amount_original": {
+    "value": 2.5,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 2500000,
+   "stage": "프리시드",
+   "investors": [
+    "Hollywood backers"
+   ],
+   "lead_investor": null,
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "소셜 미디어 팬 토론을 분석하는 AI 스타트업 Legend가 할리우드 투자자들로부터 250만 달러의 엔젤 펀딩을 조성했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180969-hollywood-vets-back-ai-fan-data-startup-legend-with-2-5m/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "company": "Tiancheng Advanced",
+   "sector": "기타",
+   "amount_original": {
+    "value": 480000000.0,
+    "currency": "CNY",
+    "unit": "unit"
+   },
+   "amount_usd": 71942400,
+   "stage": "시리즈 A",
+   "investors": [
+    "Huihua Fund Management"
+   ],
+   "lead_investor": "Huihua Fund Management",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "중국 주하이의 국영 칩 패키징 회사 Tiancheng Advanced가 시리즈 A 라운드에서 약 4억 8천만 위안(약 7천 1백 90만 달러)을 모금했습니다. 국가급 산업펀드 Huihua Fund Management가 주도했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180970-tiancheng-raises-71-9m-to-build-2-5d-3d-chip-packaging-capacity/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "company": "Mengmou Biotech",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 10000000.0,
+    "currency": "CNY",
+    "unit": "unit"
+   },
+   "amount_usd": 1498800,
+   "stage": "시드",
+   "investors": [
+    "Yuanzhi Fund",
+    "Zhongfa Lingchuang",
+    "Guangzhou Chengfa Fund",
+    "IDG"
+   ],
+   "lead_investor": "Yuanzhi Fund",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "중국의 안구질환 약물 개발 회사 Mengmou Biotech이 초기 단계 라운드에서 수천만 위안을 모금했습니다. Yuanzhi Fund가 주도했으며, Zhongfa Lingchuang, Guangzhou Chengfa Fund, IDG 등이 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180971-mengmou-biotech-raises-tens-of-millions-of-yuan-for-eye-disease-therapie/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "company": "Allarity Therapeutics",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 2.169,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 2169000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": null,
+   "region": null,
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180973-allarity-ties-2-17m-preferred-raise-to-a-redemption-escrow/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "company": "United Commercial Telecom",
+   "sector": "모빌리티",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Crosstimbers Capital Group"
+   ],
+   "lead_investor": "Crosstimbers Capital Group",
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180977-crosstimbers-backs-united-commercial-telecom-to-grow-wireless-infrastruc/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "company": "Oddness",
+   "sector": "AI",
+   "amount_original": {
+    "value": 1.8,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 1800000,
+   "stage": "프리시드",
+   "investors": [
+    "Kamay Ventures"
+   ],
+   "lead_investor": "Kamay Ventures",
+   "country": "칠레",
+   "region": "중남미",
+   "ai_summary_ko": "칠레 스타트업 오드니스는 팔레트 감사를 AI로 자동화하는 솔루션을 개발 중이며, 코카콜라, 그루포 아르코르, 그루포 빔보, 미주개발은행, 미 정부가 지원하는 카마이 벤처스 주도의 180만 달러 초기 단계 투자유치를 완료했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/180983-chile-s-oddness-raises-1-8m-to-audit-pallets-with-ai/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "company": "Hubber",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 20.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 20000000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "영국",
+   "region": "유럽",
+   "ai_summary_ko": "Hubber는 런던 기반 스타트업으로 회원 전용 PowerHubs 시설을 구축 중이며, 최대 600킬로와트의 초고속 충전 베이를 갖춘 전기자동차 및 로봇택시, AI 데이터 센터용 전원 솔루션을 제공한다. 최근 2000만 달러를 조달했다.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "company": "Sunflower",
+   "sector": "AI",
+   "amount_original": {
+    "value": 4.2,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 4200000,
+   "stage": "시드",
+   "investors": [],
+   "lead_investor": null,
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "Sunflower는 AI를 활용하여 이메일 수신함을 개인화하고 복잡성을 줄이는 AI 이메일 앱이다. 최근 420만 달러의 시드 펀딩을 유치했으며, 사용자의 목소리로 이메일에 대응하도록 돕는 기능을 제공한다.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "company": "Rogo",
+   "sector": "핀테크",
+   "amount_original": {
+    "value": 400.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 400000000,
+   "stage": "시리즈 E",
+   "investors": [
+    "Bessemer Venture Partners",
+    "General Catalyst"
+   ],
+   "lead_investor": null,
+   "country": null,
+   "region": "북미",
+   "ai_summary_ko": "AI 금융 분석 플랫폼 Rogo가 Bessemer Venture Partners와 General Catalyst의 공동 주도로 4억 달러 규모의 시리즈 E 투자를 유치하여 기업가치 37.5억 달러에 도달했다. 최근 대규모 펀딩 이후 8개월 만에 이루어진 투자이다.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "company": "Runlayer",
+   "sector": "기타",
+   "amount_original": {
+    "value": 90.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 90000000,
+   "stage": "비공개",
+   "investors": [
+    "Iconiq",
+    "Satya Nadella",
+    "Mustafa Suleyman"
+   ],
+   "lead_investor": null,
+   "country": null,
+   "region": "북미",
+   "ai_summary_ko": "Runlayer가 Iconiq, Satya Nadella, Mustafa Suleyman으로부터 9천만 달러 규모의 프리엠프티브 라운드 투자를 유치했다. 이번 투자는 1주일 만에 성사되었으며, 회사의 총 펀딩을 1억 3,200만 달러로 늘렸다.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-10",
    "company": "Ride Shotgun",
    "sector": "기타",
