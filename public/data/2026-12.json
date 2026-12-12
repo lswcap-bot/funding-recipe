@@ -2,6 +2,866 @@
  "month": "2026-12",
  "deals": [
   {
+   "date": "2026-12-12",
+   "company": "Origin BCI",
+   "sector": "로보틱스",
+   "amount_original": {
+    "value": 100000.0,
+    "currency": "EUR",
+    "unit": "unit"
+   },
+   "amount_usd": 108200,
+   "stage": "시드",
+   "investors": [
+    "Nucleo Ventures"
+   ],
+   "lead_investor": "Nucleo Ventures",
+   "country": "루마니아",
+   "region": "유럽",
+   "ai_summary_ko": "루마니아 클루즈 소재의 Origin BCI는 모듈식 로봇 손을 개발 중인 스타트업으로, Nucleo Ventures로부터 10만 유로의 첫 번째 촉매 보조금(catalytic grant)을 지원받았습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181275-romania-s-origin-bci-gets-first-100-000-catalytic-grant-from-nucleo-vent/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "company": "Porto Saúde",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 80.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 80000000,
+   "stage": "비공개",
+   "investors": [
+    "International Finance Corporation"
+   ],
+   "lead_investor": "International Finance Corporation",
+   "country": "브라질",
+   "region": "중남미",
+   "ai_summary_ko": "브라질 Grupo Porto의 건강보험 부문인 Porto Saúde에 세계은행 산하 국제금융공사(IFC)가 8,000만 달러를 투자했다. 2026년 11월 27일 체결되었으며 회사 가치는 23억 달러로 평가되었다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181276-ifc-takes-80m-stake-in-brazil-s-porto-sa-de-at-2-3b-valuation/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "company": "Bicycle Health",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 24.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 24000000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "보스턴 소재 오피오이드 중독 치료 가상 의료 서비스 제공업체인 Bicycle Health가 2,400만 달러를 유치했다. 모바일 앱을 통해 환자와 중독 전문가를 연결하여 회복 계획을 제공한다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181277-bicycle-health-raises-24m-for-virtual-opioid-care/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "company": "Edviro",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 4.2,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 4200000,
+   "stage": "시드",
+   "investors": [
+    "Y Combinator",
+    "Reach Capital"
+   ],
+   "lead_investor": null,
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "Edviro는 건물 에너지 낭비를 줄이는 AI 스타트업으로, 19세의 창업자 Hursh Shah와 Tanuj Siripurapu가 설립했습니다. Y Combinator와 Reach Capital로부터 420만 달러의 시드 펀딩을 조달했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181281-edviro-raises-4-2m-seed-to-cut-building-energy-waste/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "company": "SeaTwirl",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 2.68,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 2680000,
+   "stage": "비공개",
+   "investors": [
+    "Vator Securities"
+   ],
+   "lead_investor": null,
+   "country": "스웨덴",
+   "region": "유럽",
+   "ai_summary_ko": "스웨덴의 부유식 풍력 발전 개발사 SeaTwirl이 약정 발행으로 SEK 2,800만 달러(약 $268만)를 조달했습니다. 보증인 Vator Securities가 투자자들이 인수하지 않은 25%의 주식을 인수하면서 발행이 성사되었습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181298-seatwirl-lands-2-68m-as-guarantor-backstops-undersold-share-issue/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "company": "Made by Bramble",
+   "sector": "기타",
+   "amount_original": {
+    "value": 12500.0,
+    "currency": "GBP",
+    "unit": "unit"
+   },
+   "amount_usd": 16196,
+   "stage": "시드",
+   "investors": [
+    "British Business Bank"
+   ],
+   "lead_investor": null,
+   "country": "영국",
+   "region": "유럽",
+   "ai_summary_ko": "Made by Bramble는 웹 개발 에이전시로, 영국 British Business Bank의 Start Up Loan 프로그램을 통해 £12,500의 자금을 유치했다. 이는 초기 단계 스타트업을 지원하는 정부 지원 대출 프로그램이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181305-west-yorkshire-web-agency-bramble-lands-12-500-start-up-loan/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "company": "Sarwa",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": null,
+   "region": null,
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "Tech in Asia",
+     "url": "https://www.techinasia.com/2027-typing"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "company": "CasTianta",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": null,
+   "region": null,
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "Tech in Asia",
+     "url": "https://www.techinasia.com/2027-typing"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Eldico Scientific",
+   "sector": "기타",
+   "amount_original": {
+    "value": 5.24,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 5240000,
+   "stage": "시리즈 A",
+   "investors": [],
+   "lead_investor": null,
+   "country": "스위스",
+   "region": "유럽",
+   "ai_summary_ko": "바젤 소재의 전자 회절 기기 제조업체 Eldico Scientific이 시리즈 A 라운드에서 약 500만 달러(CHF 450만)를 유치했습니다. 이 자금은 회사의 사업 성장과 목표 달성을 지원할 것입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181157-eldico-scientific-raises-5-24m-series-a-for-electron-diffraction-push/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Verne Advanced Manufacturing",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "AIRBUS Développement"
+   ],
+   "lead_investor": "AIRBUS Développement",
+   "country": "프랑스",
+   "region": "유럽",
+   "ai_summary_ko": "파리 근처 플레지르에 위치한 프랑스 스타트업 Verne AM은 에어버스의 자회사인 AIRBUS Développement로부터 지원을 받았다. 이 지원은 3D 프린팅 레이더 렌즈 개발에 사용될 예정이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181158-airbus-developpement-backs-verne-am-s-3d-printed-radar-lenses/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "NORAM Electrolysis Systems (NESI)",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 33.7,
+    "currency": "CAD",
+    "unit": "million"
+   },
+   "amount_usd": 23488563,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "캐나다",
+   "region": "북미",
+   "ai_summary_ko": "밴쿠버 소재 NESI는 전기화학 리튬 처리 기술을 유럽으로 확대하기 위해 캐나다 연방 정부로부터 최대 3,370만 CAD의 조건부 승인 자금을 받았다. 이 자금은 회사의 상용화 계획을 지원한다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181159-nesi-lands-up-to-23-5m-to-take-lithium-refining-tech-to-europe/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Perpetual Next",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 60.0,
+    "currency": "EUR",
+    "unit": "million"
+   },
+   "amount_usd": 64920000,
+   "stage": "비공개",
+   "investors": [
+    "Momentum Global Ventures"
+   ],
+   "lead_investor": "Momentum Global Ventures",
+   "country": "네덜란드",
+   "region": "유럽",
+   "ai_summary_ko": "네덜란드의 바이오상품 생산업체 Perpetual Next가 에스토니아의 Vägari 부지에 두 번째 반응기를 건설하기 위해 Momentum Global Ventures로부터 6,000만 유로의 추가 자금을 조달했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181166-momentum-adds-60m-to-double-perpetual-next-s-estonian-carbon-plant/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Elios Biotechnology",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 100.0,
+    "currency": "CNY",
+    "unit": "million"
+   },
+   "amount_usd": 14969000,
+   "stage": "시리즈 B",
+   "investors": [
+    "CSPC Guofang Fund",
+    "Xinneng Venture"
+   ],
+   "lead_investor": "CSPC Guofang Fund",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "의약품 제조용 여과 제품을 만드는 중국 상하이의 엘리오스 바이오테크놀로지가 시리즈 B 라운드에서 1억 위안(약 1,500만 달러)을 모금했다. CSPC Guofang Fund가 라운드를 주도했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181167-china-s-elios-raises-15m-series-b-for-self-made-filtration-membranes/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "FiveBrane",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 50000.0,
+    "currency": "USD",
+    "unit": "unit"
+   },
+   "amount_usd": 50000,
+   "stage": "비공개",
+   "investors": [
+    "Plug and Play"
+   ],
+   "lead_investor": "Plug and Play",
+   "country": "아르메니아",
+   "region": "동아시아",
+   "ai_summary_ko": "FiveBrane은 병원 데이터를 외부로 옮기지 않고 AI 모델을 훈련하는 아르메니아의 헬스테크 스타트업이다. Plug and Play로부터 5만 달러를 투자받았다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181170-plug-and-play-backs-armenian-healthtech-fivebrane-with-50k/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Koyal",
+   "sector": "AI",
+   "amount_original": {
+    "value": 3.5,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 3500000,
+   "stage": "시드",
+   "investors": [
+    "Pioneer Fund",
+    "Audacity VC"
+   ],
+   "lead_investor": null,
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "Koyal은 스크립트, 음성 녹음, 노래를 완성된 영화로 변환하는 샌프란시스코 스타트업입니다. Pioneer Fund와 Audacity VC의 지원으로 시드 단계에서 350만 달러를 유치했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181173-koyal-raises-3-5m-to-turn-audio-into-ai-films/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Neion Bio",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 25.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 25000000,
+   "stage": "시드",
+   "investors": [
+    "Addition",
+    "Trust Ventures"
+   ],
+   "lead_investor": "Addition",
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "Neion Bio는 계란 기반 생물의약품을 개발하는 회사로 2,500만 달러의 초기 자금 조달을 단행했다. 신규 투자자인 Addition이 주도했으며 기존 투자사인 Trust Ventures가 참여했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181177-neion-bio-adds-25m-to-push-egg-based-biologics-beyond-biosimilars/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Power-Fabric",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 2.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 2000000,
+   "stage": "시드",
+   "investors": [],
+   "lead_investor": null,
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "피닉스 소재의 Power-Fabric은 AI 데이터센터를 전력망에 연결하는 소프트웨어를 개발하는 회사로, 200만 달러를 조달했다. 추가적으로 378,950달러의 그랜트가 프로젝트 자금 조달에 도움을 주고 있다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181178-phoenix-startup-power-fabric-raises-2m-to-speed-grid-connections-for-ai-/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "LeoMab",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 150000.0,
+    "currency": "CHF",
+    "unit": "unit"
+   },
+   "amount_usd": 174570,
+   "stage": "시드",
+   "investors": [],
+   "lead_investor": null,
+   "country": "스위스",
+   "region": "유럽",
+   "ai_summary_ko": "스위스 바이오테크 스타트업 LeoMab은 혈액 줄기세포 이식을 위한 항체 기반 치료법 개발을 위해 Venture Kick로부터 15만 스위스프랑의 그랜트를 획득했다. 이 자금은 선도 항체 선택 및 전임상 단계에 사용될 예정이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181179-leomab-wins-175k-venture-kick-grant-for-safer-stem-cell-transplants/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Karman Industries",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 320.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 320000000,
+   "stage": "비공개",
+   "investors": [
+    "Interlagos",
+    "Riot Ventures",
+    "Google",
+    "Microsoft"
+   ],
+   "lead_investor": "Interlagos, Riot Ventures",
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "로스앤젤레스 기반의 Karman Industries는 AI 데이터센터를 위한 무수 냉각 시스템을 개발하는 회사로, 16억 달러의 기업가치로 3억 2천만 달러를 조달했다. 이번 라운드는 Interlagos와 Riot Ventures가 공동으로 주도했으며 Google과 Microsoft가 참여했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181283-karman-industries-raises-320m-at-1-6b-for-water-free-ai-data-centre-cool/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Oswal Cables",
+   "sector": "기타",
+   "amount_original": {
+    "value": 15.1,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 15100000,
+   "stage": "비공개",
+   "investors": [
+    "ValueQuest",
+    "Malabar Investments"
+   ],
+   "lead_investor": null,
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "Oswal Cables는 IPO 직전 단계에서 ValueQuest와 Malabar Investments로부터 약 1,500만 달러를 유치했으며, 회사 가치는 2억 4,800만 달러로 평가되었습니다. 이 라운드는 계획된 초기공개에 앞서 진행되었습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181187-oswal-cables-raises-15-1m-pre-ipo-at-248m-valuation/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "MetaVia",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 5.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 5000000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": null,
+   "region": "북미",
+   "ai_summary_ko": "MetaVia는 나스닥 상장 임상단계 바이오텍 회사로, 약 500만 달러 규모의 사모 배치 증자를 진행했습니다. 매사추세츠 케임브리지에 위치한 이 회사는 간 질환 치료제를 2027년 임상 데이터 마일스톤으로 추진하고 있습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181192-metavia-raises-5m-to-push-liver-drug-toward-2027-data-milestone/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "GenWorks Health",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 20.0,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 2164000,
+   "stage": "프리시드",
+   "investors": [
+    "Entero Healthcare Solutions"
+   ],
+   "lead_investor": "Entero Healthcare Solutions",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "Entero Healthcare Solutions가 GenWorks Health에 ₹20 crore(약 $2.16백만)를 초기 투자했습니다. Entero는 Wipro GE 유통권을 확보하기 위해 GenWorks에 의무전환우선주와 보통주를 취득했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181199-entero-puts-2-16m-into-genworks-to-win-wipro-ge-distribution-rights/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Observe Medical",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 2.42,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 2420000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "노르웨이",
+   "region": "유럽",
+   "ai_summary_ko": "노르웨이 메드테크 회사 Observe Medical이 프라이빗 플레이스먼트와 전환사채를 통해 NOK 24 million(약 $2.42 million)을 조달했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181205-observe-medical-secures-2-42m-to-scale-unometer-rollout/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Ryvu Therapeutics",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 5.4,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 5400000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": "Polish Agency for Enterprise Development (PARP)",
+   "country": "폴란드",
+   "region": "유럽",
+   "ai_summary_ko": "폴란드 바이오텍 Ryvu Therapeutics가 폴란드 기업개발청(PARP)으로부터 DUALIS 플랫폼 개발을 위해 PLN 22.2 million(약 $5.4 million)의 보조금을 확보했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181206-poland-s-ryvu-lands-5-4m-grant-for-cancer-adc-payload-platform/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Cyberlynk",
+   "sector": "보안",
+   "amount_original": {
+    "value": 10000.0,
+    "currency": "EUR",
+    "unit": "unit"
+   },
+   "amount_usd": 10820,
+   "stage": "시드",
+   "investors": [],
+   "lead_investor": null,
+   "country": "아일랜드",
+   "region": "유럽",
+   "ai_summary_ko": "Limerick에 본사를 둔 산업용 사이버 보안 스타트업 Cyberlynk가 PorterShed의 €10,000 피치 경진대회에서 우승하여 비지분 펀딩 €10,000을 확보했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181207-cyberlynk-wins-10-000-portershed-pitch-prize-in-galway/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Concerto Biosciences",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 16128131.0,
+    "currency": "USD",
+    "unit": "unit"
+   },
+   "amount_usd": 16128131,
+   "stage": "시드",
+   "investors": [],
+   "lead_investor": null,
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181215-concerto-biosciences-targets-16-1m-for-microbe-based-ingredients/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Familiar Labs",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Tekedia Capital"
+   ],
+   "lead_investor": null,
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181218-tekedia-capital-backs-ai-dubbing-startup-familiar-labs/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Royma",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 300.0,
+    "currency": "CNY",
+    "unit": "million"
+   },
+   "amount_usd": 44907000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "중국의 산업용 CT 검사 회사 Royma가 3억 위안(약 4,490만 달러)을 펀딩했습니다. 약 10개의 상장 A주식 및 홍콩 상장 회사들이 투자에 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181223-china-s-royma-raises-44-9m-for-domestic-industrial-ct-scanners/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Edgecom Energy",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 8.0,
+    "currency": "CAD",
+    "unit": "million"
+   },
+   "amount_usd": 5575920,
+   "stage": "시리즈 A",
+   "investors": [
+    "BDC's Sustainability Venture Fund",
+    "ABB",
+    "No Bull Capital"
+   ],
+   "lead_investor": "BDC's Sustainability Venture Fund",
+   "country": "캐나다",
+   "region": "북미",
+   "ai_summary_ko": "토론토 기반 Edgecom Energy가 AI 기반 에너지 관리 플랫폼 확대를 위해 C$800만을 시리즈 A 펀딩으로 유치했습니다. BDC의 지속가능성 벤처펀드가 주도 투자자로 참여했으며, ABB와 No Bull Capital 등이 함께 투자했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181226-edgecom-raises-5-57m-series-a-to-turn-factories-into-grid-capacity/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "FintechWerz International Software Services",
+   "sector": "핀테크",
+   "amount_original": {
+    "value": 1316707.75,
+    "currency": "USD",
+    "unit": "unit"
+   },
+   "amount_usd": 1316708,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "캐나다",
+   "region": "북미",
+   "ai_summary_ko": "캐나다 핀테크 기업 FintechWerx International Software Services가 운영자금 조달을 위해 비중개 사모 방식으로 약 131만 달러 규모의 개인 투자 배치를 추진했습니다. 주당 25센트에 526만 개 이상의 유닛을 판매하는 방식으로 진행되었습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181227-fintechwerx-lines-up-1-32-million-placement-for-working-capital/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Yusuan Intelligence",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시드",
+   "investors": [
+    "Saturn Bole"
+   ],
+   "lead_investor": "Saturn Bole",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "상하이 소재 AI 인프라 개발사 Yusuan Intelligence가 Saturn Bole이 주도하는 시드 플러스 라운드에서 수천만 위안대의 투자를 유치했습니다. 월드 모델 AI 기술 개발 및 사업화를 위해 벤처캐피탈, 산업자본, 정부 자금 등이 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181230-china-s-yusuan-raises-tens-of-millions-for-world-model-ai-infra/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Kewei Quantum",
+   "sector": "기타",
+   "amount_original": {
+    "value": 100000000.0,
+    "currency": "CNY",
+    "unit": "unit"
+   },
+   "amount_usd": 14969000,
+   "stage": "프리시리즈A",
+   "investors": [
+    "Puhua Capital"
+   ],
+   "lead_investor": "Puhua Capital",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "베이징 소재 양자센싱 및 양자정밀측정 제품 개발사 Kewei Quantum이 1,000만 달러 규모의 프리시리즈A 펀딩을 완료했습니다. Puhua Capital 등의 투자자로부터 1억 위안을 조달하여 양자센싱 기술 확대에 활용할 계획입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181231-kewei-quantum-raises-15m-to-scale-quantum-precision-measurement/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Darway Coast",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 83.2,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 83200000,
+   "stage": "비공개",
+   "investors": [
+    "International Finance Corporation",
+    "Norfund"
+   ],
+   "lead_investor": null,
+   "country": "나이지리아",
+   "region": "중동/아프리카",
+   "ai_summary_ko": "다르웨이 코스트는 국제금융공사(IFC)와 노르펀드로부터 8천320만 달러 규모의 채무 자금조달을 받았습니다. 이는 나이지리아의 태양광 소규모전력망 개발자들을 지원하기 위한 패키지의 일환입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181251-ifc-and-norfund-back-nigerian-solar-minigrids-with-83-2m-debt-deal/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Green Village Electricity (GVE)",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 83.2,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 83200000,
+   "stage": "비공개",
+   "investors": [
+    "International Finance Corporation",
+    "Norfund"
+   ],
+   "lead_investor": null,
+   "country": "나이지리아",
+   "region": "중동/아프리카",
+   "ai_summary_ko": "그린 빌리지 일렉트리시티(GVE)는 국제금융공사(IFC)와 노르펀드로부터 8천320만 달러 규모의 채무 자금조달을 받았습니다. 이는 나이지리아의 태양광 소규모전력망 개발자들을 지원하기 위한 패키지의 일환입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181251-ifc-and-norfund-back-nigerian-solar-minigrids-with-83-2m-debt-deal/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Tokenwell Platforms",
+   "sector": "기타",
+   "amount_original": {
+    "value": 350000.0,
+    "currency": "CAD",
+    "unit": "unit"
+   },
+   "amount_usd": 243946,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "캐나다",
+   "region": "북미",
+   "ai_summary_ko": "토론토 상장 기술회사 Tokenwell Platforms가 무담보 전환사채 비중개 개인공모로 35만 캐나다달러를 조달했습니다. 전환사채는 연 8% 이자를 지급합니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181261-tokenwell-closes-243k-convertible-debenture-round-amid-going-concern-dou/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Karman",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 320.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 320000000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": null,
+   "region": "북미",
+   "ai_summary_ko": "Karman은 데이터센터 냉각용 열펌프 기술을 개발하는 스타트업으로, SpaceX의 영감을 받아 설립되었다. 회사의 HPU 기술은 10MW의 열을 이동할 수 있으며 기존 냉각기 5대를 대체하면서도 10% 적은 전력을 사용한다. 이번 라운드에서 3억 2천만 달러를 조달했다.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-11",
    "company": "Higgsfield",
    "sector": "AI",
@@ -3299,6 +4159,10 @@
     {
      "name": "YourStory",
      "url": "https://yourstory.com/2026/12/slice-raises-100-million-led-by-goodwater-capital-and-neo-group"
+    },
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-5-11-vc-inflows-surge-100m-deals"
     }
    ]
   },
@@ -3909,6 +4773,14 @@
     {
      "name": "Dealroom",
      "url": "https://dealroom.co/news/179769-navi-lands-100m-series-b-from-elevation-prosus-ahead-of-ipo/"
+    },
+    {
+     "name": "Tech in Asia",
+     "url": "https://www.techinasia.com/2027-typing"
+    },
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-5-11-vc-inflows-surge-100m-deals"
     }
    ]
   },
