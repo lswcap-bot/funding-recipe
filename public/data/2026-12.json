@@ -2,6 +2,206 @@
  "month": "2026-12",
  "deals": [
   {
+   "date": "2026-12-13",
+   "company": "K2Lab",
+   "sector": "AI",
+   "amount_original": {
+    "value": 10000000.0,
+    "currency": "CNY",
+    "unit": "unit"
+   },
+   "amount_usd": 1496900,
+   "stage": "엔젤+",
+   "investors": [
+    "KaiTai Capital"
+   ],
+   "lead_investor": "KaiTai Capital",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "K2Lab은 AI 커머스 에이전트 개발 중국 스타트업으로, 카이타이 캐피탈이 주도한 엔젤+ 라운드에서 수천만 위안대 투자를 유치했다. 이는 6개월 내 세 번째 펀딩 라운드이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181345-k2lab-lands-third-raise-in-six-months-for-ai-commerce-agent/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "company": "HK Hospitality (Hitesh Keswani Hospitality Private Limited)",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Aspect Global Ventures"
+   ],
+   "lead_investor": "Aspect Global Ventures",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "Aspect Global Ventures가 Hitesh Keswani의 호스피탈리티 사업을 HK Hospitality로 재출범시키기 위해 전략적 투자를 단행했습니다. 이 회사는 인도의 프리미엄 소비자 시장을 타겟팅하는 통합 엔터프라이즈입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181348-aspect-global-ventures-backs-keswani-to-relaunch-hospitality-arm-as-hk-h/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "company": "SOMO",
+   "sector": "게임",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Animoca Brands",
+    "Sublime Ventures",
+    "JPEG Trading"
+   ],
+   "lead_investor": null,
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "SOMO는 디지털 수집품 및 카드 게임 브랜드로서 Animoca Brands에서 독립 회사로 분사되었습니다. Animoca Brands, Sublime Ventures, JPEG Trading으로부터 새로운 펀딩을 받아 운영될 예정입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181318-animoca-spins-out-collectibles-brand-somo-with-fresh-funding/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "company": "Limaca Medical",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 400.0,
+    "currency": "USD",
+    "unit": "thousand"
+   },
+   "amount_usd": 400000,
+   "stage": "비공개",
+   "investors": [
+    "Librae Holdings"
+   ],
+   "lead_investor": "Librae Holdings",
+   "country": "싱가포르",
+   "region": "남아시아",
+   "ai_summary_ko": "의료기기 회사인 Limaca Medical이 Trendlines의 대주주인 Librae Holdings로부터 40만 달러의 전환형 SAFE 투자를 확보했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181327-limaca-medical-lands-400k-safe-from-trendlines-shareholder-librae/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "company": "PACT",
+   "sector": "핀테크",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Anagram",
+    "Maven 11",
+    "Theia",
+    "Sigil Fund"
+   ],
+   "lead_investor": null,
+   "country": null,
+   "region": "유럽",
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181328-tether-backed-pact-adds-anagram-maven-11-to-stablecoin-payroll-round/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "company": "Everli Global Holdings",
+   "sector": "기타",
+   "amount_original": {
+    "value": 1.5,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 1500000,
+   "stage": "브릿지",
+   "investors": [
+    "Yorkville"
+   ],
+   "lead_investor": "Yorkville",
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "Everli Global Holdings가 Yorkville로부터 150만 달러 규모의 전환사채를 발행했습니다. 이는 최근 급속도로 이루어지고 있는 채무 금융의 일환으로, 회사는 최대 750만 달러까지 발행할 수 있습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181339-everli-takes-1-5m-yorkville-note-as-cash-dwindles-to-300k/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "company": "Gujarat startup 3",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "Gujarat의 Seva First Startup Conclave 2026에서 73개 스타트업의 76건 투자 거래가 성사되었으며, 총 Rs 280 crore의 투자 약정이 이루어졌습니다. 행사 중 Rs 87.32 crore의 수표 배분이 있었고 64개의 혁신 기업이 Rs 1 crore 상당의 상금을 받았습니다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/gujarat-startups-funding-280-crore-sfic-2026"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "company": "Gujarat startup 2",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "Gujarat의 Seva First Startup Conclave 2026에서 73개 스타트업의 76건 투자 거래가 성사되었으며, 총 Rs 280 crore의 투자 약정이 이루어졌습니다. 행사 중 Rs 87.32 crore의 수표 배분이 있었고 64개의 혁신 기업이 Rs 1 crore 상당의 상금을 받았습니다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/gujarat-startups-funding-280-crore-sfic-2026"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "company": "Gujarat startup 1",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "Gujarat의 Seva First Startup Conclave 2026에서 73개 스타트업의 76건 투자 거래가 성사되었으며, 총 Rs 280 crore의 투자 약정이 이루어졌습니다. 행사 중 Rs 87.32 crore의 수표 배분이 있었고 64개의 혁신 기업이 Rs 1 crore 상당의 상금을 받았습니다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/gujarat-startups-funding-280-crore-sfic-2026"
+    }
+   ]
+  },
+  {
    "date": "2026-12-12",
    "company": "Origin BCI",
    "sector": "로보틱스",
@@ -3372,6 +3572,10 @@
     {
      "name": "Dealroom",
      "url": "https://dealroom.co/news/180131-kids-brand-basil-raises-6-48m-series-a-to-go-multi-category/"
+    },
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/how-basil-grew-to-rs-80-cr-revenue-building-a-kids-brand"
     }
    ]
   },
