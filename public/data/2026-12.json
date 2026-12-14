@@ -2,6 +2,755 @@
  "month": "2026-12",
  "deals": [
   {
+   "date": "2026-12-14",
+   "company": "Kinolights",
+   "sector": "커머스",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시리즈 B",
+   "investors": [
+    "KNET Investment Partners",
+    "Colopl Next Korea",
+    "S2L Partners"
+   ],
+   "lead_investor": null,
+   "country": "한국",
+   "region": "동아시아",
+   "ai_summary_ko": "한국의 콘텐츠-테크 회사 Kinolights가 스트리밍 서비스 Watcha 인수를 위해 시리즈 B 펀딩을 조성했습니다. KNET Investment Partners, Colopl Next Korea, S2L Partners 등 새로운 투자자들이 이번 라운드에 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181429-kinolights-raises-series-b-completes-watcha-takeover/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "company": "Nabhdrishti Aerospace",
+   "sector": "기타",
+   "amount_original": {
+    "value": 77.0,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 8331400,
+   "stage": "비공개",
+   "investors": [
+    "35North Ventures",
+    "Ronnie Screwvala",
+    "Navam Capital"
+   ],
+   "lead_investor": "35North Ventures",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "벵갈루루 기반 제트엔진 스타트업 나브드리슈티 에어로스페이스가 35North Ventures 주도로 77크로어 루피(약 833만 달러)의 초기 단계 라운드를 조성했다. 기업가 로니 스크루발라가 20크로어를 투자했으며, 나밤캐피탈이 참여했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181434-jet-engine-startup-nabhdrishti-raises-8-33m-to-scale-production/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "company": "Baiyao Technology (Vitaura)",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Huakong Fund",
+    "Kangjun Capital",
+    "01VC",
+    "Kaitai Capital",
+    "Qiji Investment"
+   ],
+   "lead_investor": null,
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "베이징 기반 AI 가상세포 스타트업 바이야오(비타우라)가 훽콩펀드, 강준캐피탈, 01VC, 카이타이캐피탈, 치지인베스트먼트가 참여한 초기 단계 VC 라운드를 연속으로 완료했다. 6개월 내에 네 번째 라운드를 조성했으며, 구체적인 금액은 미공개 상태이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181436-ai-virtual-cell-startup-baiyao-lands-fourth-round-in-six-months/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "company": "Daimon Robotics",
+   "sector": "로보틱스",
+   "amount_original": {
+    "value": 300.0,
+    "currency": "CNY",
+    "unit": "million"
+   },
+   "amount_usd": 44907000,
+   "stage": "비공개",
+   "investors": [
+    "Kunpeng Capital",
+    "Hunan Energy Group",
+    "Guoxin Capital",
+    "Tianqi Capital"
+   ],
+   "lead_investor": null,
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "다이몬 로보틱스가 쿤펑캐피탈, 후난에너지그룹 등 여러 투자자로부터 전략 라운드 투자로 3억 위안(약 4,490만 달러)을 조달했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181438-daimon-robotics-raises-44-9m-as-six-month-haul-hits-1b-yuan/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "company": "PulpoSemi",
+   "sector": "AI",
+   "amount_original": {
+    "value": 10.5,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 10500000,
+   "stage": "시드",
+   "investors": [],
+   "lead_investor": null,
+   "country": "아일랜드",
+   "region": "유럽",
+   "ai_summary_ko": "아일랜드 반도체 회사 PulpoSemi가 AI 데이터센터 전력 손실을 줄이기 위한 기술 개발을 목표로 시드 펀딩 1,050만 달러를 조달했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181440-pulposemi-raises-10-5m-to-cut-ai-data-center-power-losses/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "company": "Beijing Weimian Technology",
+   "sector": "AI",
+   "amount_original": {
+    "value": 100.0,
+    "currency": "CNY",
+    "unit": "million"
+   },
+   "amount_usd": 14969000,
+   "stage": "비공개",
+   "investors": [
+    "Ant Group",
+    "Inno Angel Fund"
+   ],
+   "lead_investor": "Ant Group",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "칭화대학 팀이 설립한 감정 인식 AI 스타트업으로, 앤트그룹과 이노엔젤펀드 주도로 천백만 위안(약 1,500만 달러) 규모의 엔젤 라운드 투자를 유치했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181441-tsinghua-team-s-emotion-sensing-ai-startup-raises-15m-led-by-ant-group/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "company": "Shortgun Games",
+   "sector": "게임",
+   "amount_original": {
+    "value": 250.0,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 27050000,
+   "stage": "시드",
+   "investors": [
+    "Navyug Global Ventures"
+   ],
+   "lead_investor": "Navyug Global Ventures",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "뭄바이 기반 프리미엄 게임 스튜디오 Shortgun Games가 Navyug Global Ventures로부터 초기 단계 자금을 조성했다. 투자사는 1.125% 지분을 취득했으며, 회사 가치는 약 2억 5천만 인도 루피(약 2천 8백만 달러)로 평가된다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181448-navyug-global-ventures-backs-shortgun-games-at-28m-valuation/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "company": "Setpoint",
+   "sector": "핀테크",
+   "amount_original": {
+    "value": 330.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 330000000,
+   "stage": "비공개",
+   "investors": [
+    "Hg"
+   ],
+   "lead_investor": "Hg",
+   "country": null,
+   "region": "유럽",
+   "ai_summary_ko": "자산담보금융 플랫폼 Setpoint이 유럽 기술 투자사 Hg로부터 3억 3천만 달러의 전략적 투자를 유치했다. 이 자금은 유럽 시장으로의 확장을 추진하는 데 사용될 예정이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181454-setpoint-lands-330m-from-hg-to-take-asset-backed-finance-to-europe/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "company": "Gain",
+   "sector": "AI",
+   "amount_original": {
+    "value": 150.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 150000000,
+   "stage": "그로스",
+   "investors": [
+    "Great Hill Partners"
+   ],
+   "lead_investor": "Great Hill Partners",
+   "country": "네덜란드",
+   "region": "유럽",
+   "ai_summary_ko": "암스테르담 기반의 민간 시장 인텔리전스 플랫폼 Gain이 Great Hill Partners로부터 약 1억 5천만 달러의 소수지분 그로스 투자를 확보했습니다. 이 투자는 플랫폼의 확장과 개발에 사용될 예정입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181464-gain-raises-150m-from-great-hill-to-scale-private-markets-ai/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "company": "Merantix",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Viessmann Generations Group"
+   ],
+   "lead_investor": "Viessmann Generations Group",
+   "country": null,
+   "region": "유럽",
+   "ai_summary_ko": "베를린과 런던에 기반한 AI 그룹 Merantix는 Viessmann Generations Group으로부터 소수지분을 인수받았습니다. CEO Max Viessmann은 Merantix 이사회에 합류합니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181468-viessmann-takes-minority-stake-in-103m-ai-group-merantix/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "company": "Vivoryon Therapeutics",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 7.0,
+    "currency": "EUR",
+    "unit": "million"
+   },
+   "amount_usd": 7574000,
+   "stage": "비공개",
+   "investors": [
+    "Apeiron Investment Group",
+    "Harmony"
+   ],
+   "lead_investor": null,
+   "country": null,
+   "region": "유럽",
+   "ai_summary_ko": "Vivoryon Therapeutics는 당뇨병성 신장질환(DKD) 치료제 varoglutamstat의 2b임상시험 자금 조달을 위해 약 700만 유로를 민간 배치를 통해 조성했습니다. 주요 투자자는 Apeiron Investment Group과 Harmony입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181469-vivoryon-raises-7m-to-fund-kidney-disease-trial-through-2028/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "company": "Hazer Group",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 7.3,
+    "currency": "AUD",
+    "unit": "million"
+   },
+   "amount_usd": 4769382,
+   "stage": "비공개",
+   "investors": [
+    "M Resources"
+   ],
+   "lead_investor": "M Resources",
+   "country": "호주",
+   "region": "오세아니아",
+   "ai_summary_ko": "호주의 저배출 수소 생산 기업 Hazer Group이 Kwinana 수소 및 흑연 생산시설 건설 추진을 위해 730만 호주달러 규모의 주식 배치 투자를 유치했다. M Resources가 주도 투자자로 참여했으며, 자금은 시설 개발 및 상용화 추진에 사용될 예정이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181472-hazer-raises-4-7m-to-advance-kwinana-hydrogen-plant/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "company": "MATARIA",
+   "sector": "AI",
+   "amount_original": {
+    "value": 100.0,
+    "currency": "CNY",
+    "unit": "million"
+   },
+   "amount_usd": 14969000,
+   "stage": "프리시드",
+   "investors": [
+    "CDH VGC",
+    "Glory Ventures",
+    "Hengxu Capital",
+    "Kexi Capital"
+   ],
+   "lead_investor": "CDH VGC",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "중국의 재료 과학 AI 스타트업 MATARIA가 2개월 만에 두 번째로 1천만 달러 규모의 시드+ 투자유치에 성공했다. CDH VGC와 Glory Ventures가 주도하고 Hengxu Capital과 Kexi Capital이 참여했으며, 자금은 AI 기술 개발 및 사업 확장에 활용될 것으로 보인다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181478-china-s-mataria-raises-15m-seed-for-materials-ai-second-round-in-two-mon/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "company": "Acromet",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 20.0,
+    "currency": "KRW",
+    "unit": "billion"
+   },
+   "amount_usd": 15088600,
+   "stage": "시리즈 B",
+   "investors": [
+    "Eco Pro Partners",
+    "IBK Asset Management",
+    "Hanil Venture"
+   ],
+   "lead_investor": null,
+   "country": "한국",
+   "region": "동아시아",
+   "ai_summary_ko": "Acromet는 한국 소재 에너지 소재 스타트업으로, 한국재료과학연구소(KIMS)에서 스핀오프되었습니다. 시리즈 B 라운드에서 200억 원(약 1,510만 달러)을 유치했으며, Eco Pro Partners, IBK Asset Management, Hanil Venture 등이 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181508-korea-s-acromet-raises-15-1m-series-b-for-power-conversion-materials/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "company": "TrueDoc",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 3.6,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 3600000,
+   "stage": "시리즈 A",
+   "investors": [
+    "TNB Aura"
+   ],
+   "lead_investor": "TNB Aura",
+   "country": "베트남",
+   "region": "동남아",
+   "ai_summary_ko": "TrueDoc는 베트남 기반의 디지털 헬스케어 플랫폼으로, TNB Aura가 주도한 시리즈 A 라운드에서 360만 달러를 유치했습니다. 싱가포르 기반 벤처캐피탈 TNB Aura는 300만 달러를 투자하며 초기 투자를 바탕으로 추가 지원을 하고 있습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181510-truedoc-lands-3-6m-series-a-to-expand-healthcare-across-vietnam/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "company": "DEEPX",
+   "sector": "AI",
+   "amount_original": {
+    "value": 20.0,
+    "currency": "KRW",
+    "unit": "billion"
+   },
+   "amount_usd": 15088600,
+   "stage": "비공개",
+   "investors": [
+    "한국수출입은행"
+   ],
+   "lead_investor": "한국수출입은행",
+   "country": "한국",
+   "region": "동아시아",
+   "ai_summary_ko": "서울 기반 온디바이스 AI 칩 설계사인 DEEPX가 한국수출입은행으로부터 200억 원(약 1,510만 달러)의 직접 투자를 유치했다. 투자금은 DEEPX의 사업 확장을 지원할 예정이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181511-korea-s-export-import-bank-puts-15-1m-into-on-device-ai-chipmaker-deepx/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "company": "FLIGHTS",
+   "sector": "기타",
+   "amount_original": {
+    "value": 1.2,
+    "currency": "JPY",
+    "unit": "billion"
+   },
+   "amount_usd": 7444080,
+   "stage": "시리즈 A",
+   "investors": [],
+   "lead_investor": null,
+   "country": "일본",
+   "region": "동아시아",
+   "ai_summary_ko": "나고야 기반 스타트업 FLIGHTS가 약 12억 엔(약 743만 달러) 규모의 시리즈 A 펀딩을 완료했다. 최종 클로징에 6개의 신규 투자자가 참여했으며, 회사는 3D 건설 데이터 분야에서 사업을 영위하고 있다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181512-japan-s-flights-closes-series-a-at-7-43m-for-3d-construction-data/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "company": "Vaani AI Research",
+   "sector": "AI",
+   "amount_original": {
+    "value": 1.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 1000000,
+   "stage": "비공개",
+   "investors": [
+    "Bajaj Finance"
+   ],
+   "lead_investor": "Bajaj Finance",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "벵갈루루 기반의 음성 AI 스타트업 Vaani AI Research가 Bajaj Finance로부터 100만 달러를 투자받았습니다. 이 회사는 다국어 음성 AI를 위한 독점 기초 음성 모델과 실시간 인프라를 개발하고 있습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181521-bajaj-finance-backs-india-voice-ai-startup-vaani-in-1m-round/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "company": "EHang Biomedicine",
+   "sector": "바이오",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시리즈 B",
+   "investors": [
+    "Bozhou Life and Health Industry Fund",
+    "Tiantu Beauty Industry Fund"
+   ],
+   "lead_investor": null,
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "중국의 AI 및 세포외 소포 기술 플랫폼인 EHang Biomedicine이 시리즈 B 라운드의 첫 번째 클로징을 완료했다. Bozhou Life and Health Industry Fund와 Tiantu Beauty Industry Fund 등 여러 투자자가 참여했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181522-ehang-biomedicine-lands-series-b-first-close-for-ai-exosome-platform/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "company": "LINE Games",
+   "sector": "게임",
+   "amount_original": {
+    "value": 27.0,
+    "currency": "KRW",
+    "unit": "billion"
+   },
+   "amount_usd": 20369610,
+   "stage": "그로스",
+   "investors": [
+    "Kakao Games"
+   ],
+   "lead_investor": "Kakao Games",
+   "country": "일본",
+   "region": "동아시아",
+   "ai_summary_ko": "LINE Games가 Kakao Games로부터 27억 원(약 $20.4M)의 후기 단계 투자를 유치했다. Kakao Games는 유일한 투자자로 회사의 PC 및 콘솔 타이틀 개발을 지원한다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181524-line-games-raises-20-4m-from-kakao-games-to-build-pc-console-titles/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "company": "Studio Ambira",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Alex L. Smith"
+   ],
+   "lead_investor": "Alex L. Smith",
+   "country": "호주",
+   "region": "오세아니아",
+   "ai_summary_ko": "멜버른 AI 비즈니스 Studio Ambira가 현지 부동산 및 사업 운영자 Alex L. Smith를 전략적 투자자 겸 공동 창업자로 영입했다. Smith는 회사의 성장을 위해 투자와 경영 역할을 함께 수행할 예정이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181525-studio-ambira-adds-co-founder-alex-l-smith-ahead-of-national-push/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "company": "OliveLabs",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시드",
+   "investors": [
+    "Kakao Ventures",
+    "BASS Ventures"
+   ],
+   "lead_investor": null,
+   "country": "한국",
+   "region": "동아시아",
+   "ai_summary_ko": "서울 기반 AI 스타트업 OliveLabs가 Kakao Ventures와 BASS Ventures로부터 시드 라운드 투자를 유치했다. 국제 운송주선 산업을 위한 자율 AI 워커 개발에 투자 자금을 사용할 계획이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181526-olivelabs-raises-seed-round-for-ai-freight-forwarding-workers/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "company": "Thesiad Ai",
+   "sector": "AI",
+   "amount_original": {
+    "value": 115000.0,
+    "currency": "GBP",
+    "unit": "unit"
+   },
+   "amount_usd": 149006,
+   "stage": "시드",
+   "investors": [
+    "Southern Angel Investors Club"
+   ],
+   "lead_investor": "Southern Angel Investors Club",
+   "country": "영국",
+   "region": "유럽",
+   "ai_summary_ko": "런던 기반 AI 플랫폼 Thesiad Ai가 Southern Angel Investors Club으로부터 약 115,000파운드(약 148,517달러) 규모의 시드 투자를 유치했다. 이 회사는 투자자, 로펌, 자문사를 위해 실사(due diligence)를 자동화하는 솔루션을 제공한다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181533-thesiad-ai-lands-115k-seed-anchor-for-ai-diligence-tool/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "company": "CYC Technology",
+   "sector": "모빌리티",
+   "amount_original": {
+    "value": 100.0,
+    "currency": "HKD",
+    "unit": "million"
+   },
+   "amount_usd": 12767000,
+   "stage": "시리즈 B",
+   "investors": [
+    "Brizan Ventures",
+    "Forebright Capital",
+    "Peak Patience Capital Ventures"
+   ],
+   "lead_investor": "Brizan Ventures",
+   "country": "홍콩",
+   "region": "동아시아",
+   "ai_summary_ko": "홍콩 설립 딥테크 모빌리티 기업 CYC Technology가 1억 홍콩달러 규모의 시리즈 B 펀딩을 완료했습니다. Brizan Ventures와 Forebright Capital이 주도했으며, Peak Patience Capital Ventures 등이 참여했습니다. 전기 오토바이 사업을 중심으로 사업을 확장하고 있습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181540-cyc-technology-raises-12-8m-series-b-for-electric-dirt-bikes/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "company": "Skillmatics",
+   "sector": "게임",
+   "amount_original": {
+    "value": 600.0,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 64920000,
+   "stage": "그로스",
+   "investors": [
+    "Premji Invest",
+    "Asiana Fund",
+    "Sofina"
+   ],
+   "lead_investor": "Premji Invest",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "완구 및 게임 브랜드 Skillmatics가 Premji Invest가 주도하는 펀딩 라운드에서 600크로르 루피를 유치했습니다. 이 자금은 새로운 제품 카테고리로의 확장과 미국, 인도, 영국의 핵심 시장에서의 입지 강화에 사용될 예정입니다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/toys-games-brand-skillmatics-raises-rs-600-cr-funding-premji-invest"
+    },
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181520-skillmatics-raises-65-1m-as-premji-invest-bets-on-toys-from-india/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "company": "Constl",
+   "sector": "AI",
+   "amount_original": {
+    "value": 60.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 60000000,
+   "stage": "그로스",
+   "investors": [
+    "360 One Asset"
+   ],
+   "lead_investor": "360 One Asset",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "Constl은 Space World Group의 자회사로, 360 ONE Asset이 주도한 그로스 펀딩을 통해 6천만 달러를 조달했습니다. 이 자금은 하이퍼스케일러와 데이터센터 운영자를 위한 인도 전역의 AI 준비 네트워크 인프라 구축에 사용될 예정입니다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/constl-raises-60m-in-equity-from-360-one-asset"
+    },
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181465-constl-raises-60m-to-wire-india-s-ai-corridors/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "company": "EvoNatura",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 300000.0,
+    "currency": "USD",
+    "unit": "unit"
+   },
+   "amount_usd": 300000,
+   "stage": "시드",
+   "investors": [
+    "MassChallenge",
+    "SeaAhead",
+    "Cleantech Open",
+    "Social Enterprise Greenhouse"
+   ],
+   "lead_investor": null,
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "미국 바이오테크 스타트업 EvoNatura가 MassChallenge, SeaAhead, Cleantech Open, Social Enterprise Greenhouse로부터 $300,000의 비딜루티브 그랜트 펀딩을 확보했다. 회사는 생분해성 플라스틱 개발을 하고 있다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181407-evonatura-raises-300k-in-grants-to-make-compostable-plastics-break-down/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "company": "Braivix",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Opportunity Translations"
+   ],
+   "lead_investor": "Opportunity Translations",
+   "country": "브라질",
+   "region": "중남미",
+   "ai_summary_ko": "브라질의 언어 서비스 회사인 Opportunity Translations가 AI 플랫폼 Braivix에 R$2백만 이상을 투자했다. Braivix는 40개 이상의 언어로 분당 100만 단어 이상을 처리할 수 있는 AI 플랫폼이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181410-brazil-s-opportunity-translations-bets-370k-on-ai-platform-braivix/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "company": "AIQ Global",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 7751977.0,
+    "currency": "USD",
+    "unit": "unit"
+   },
+   "amount_usd": 7751977,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "위스콘신 주 매디슨의 헬스케어 소프트웨어 회사 AIQ Global이 총 960만 달러 규모의 사모 펀드 모집 중 775만 달러를 모금했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181415-cancer-imaging-startup-aiq-global-banks-7-75m-toward-9-6m-raise/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "company": "archTIS",
+   "sector": "보안",
+   "amount_original": {
+    "value": 4.66,
+    "currency": "AUD",
+    "unit": "million"
+   },
+   "amount_usd": 3044564,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "오스트레일리아",
+   "region": "오세아니아",
+   "ai_summary_ko": "캔버라 기반 데이터 보안 회사 archTIS가 1월 만기 은행 채무 상환을 위해 할인된 주식 배치를 통해 466만 호주달러를 조달했으며, 추가로 회장과 관련된 법인으로부터 100만 호주달러의 무담보 대출을 받았습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/181425-archtis-raises-3-04m-to-clear-looming-bank-debt-before-january/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-13",
    "company": "K2Lab",
    "sector": "AI",
@@ -1573,6 +2322,10 @@
     {
      "name": "Dealroom",
      "url": "https://dealroom.co/news/180996-tbx-raises-30m-to-take-corporate-banking-infrastructure-global/"
+    },
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/what-december-lull-startups-raise-403m"
     }
    ]
   },
@@ -2498,6 +3251,10 @@
     {
      "name": "YourStory",
      "url": "https://yourstory.com/2026/12/oolka-raises-45-million-series-b-led-by-bessemer-venture-partners"
+    },
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/what-december-lull-startups-raise-403m"
     }
    ]
   },
