@@ -9350,16 +9350,20 @@
   {
    "date": "2026-11-18",
    "company": "Kara",
-   "sector": "기타",
-   "amount_original": null,
-   "amount_usd": null,
+   "sector": "AI",
+   "amount_original": {
+    "value": 8.2,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 8200000,
    "stage": "시드",
    "investors": [
     "Tekedia Capital",
     "Rebel Fund",
     "Y Combinator"
    ],
-   "lead_investor": null,
+   "lead_investor": "Y Combinator",
    "country": "미국",
    "region": "북미",
    "ai_summary_ko": "San Francisco 기반의 반도체 다이아몬드 웨이퍼 제조 스타트업 Kara가 Tekedia Capital, Rebel Fund, Y Combinator로부터 시드 라운드 펀딩을 조달했습니다. 구체적인 펀딩 규모는 공개되지 않았습니다.",
@@ -9367,6 +9371,14 @@
     {
      "name": "Dealroom",
      "url": "https://dealroom.co/news/174099-kara-raises-seed-round-from-tekedia-rebel-fund-yc-for-diamond-chips/"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+    },
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/y-combinator-backed-kara-raises-seed-funding"
     }
    ]
   },
