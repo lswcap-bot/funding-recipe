@@ -2,6 +2,191 @@
  "month": "2026-12",
  "deals": [
   {
+   "date": "2026-12-17",
+   "company": "Minds",
+   "sector": "기타",
+   "amount_original": {
+    "value": 5.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 5000000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": null,
+   "region": null,
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "KrASIA",
+     "url": "https://kr-asia.com/deals-in-brief-ntu-and-insignia-ventures-partners-launch-deep-tech-fund-minds-raises-usd-5-million-eight-china-investments-and-more"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "company": "NTU and Insignia Ventures Partners",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": null,
+   "region": null,
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "KrASIA",
+     "url": "https://kr-asia.com/deals-in-brief-ntu-and-insignia-ventures-partners-launch-deep-tech-fund-minds-raises-usd-5-million-eight-china-investments-and-more"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "company": "Anthropic",
+   "sector": "AI",
+   "amount_original": {
+    "value": 17.0,
+    "currency": "USD",
+    "unit": "billion"
+   },
+   "amount_usd": 17000000000,
+   "stage": "비공개",
+   "investors": [
+    "Amazon",
+    "Google"
+   ],
+   "lead_investor": null,
+   "country": null,
+   "region": "북미",
+   "ai_summary_ko": "Anthropic이 Nvidia 칩 구매를 위해 약 170억 달러 규모의 펀딩을 조기 단계로 논의 중입니다. Amazon과 Google이 주요 백커로 수십억 달러 규모의 투자와 클라우드 지원을 제공하고 있습니다.",
+   "sources": [
+    {
+     "name": "Tech in Asia",
+     "url": "https://www.techinasia.com/anthropic-shares-fall-nvidia-ai-stocks-rally"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "company": "Grapple",
+   "sector": "핀테크",
+   "amount_original": {
+    "value": 10.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 10000000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "호주",
+   "region": "오세아니아",
+   "ai_summary_ko": "Grapple이 중소기업 금융 서비스를 위해 1,000만 달러의 투자금을 유치했습니다. 미지급 중소기업 송장을 현금으로 전환하는 서비스를 제공하며, 1억 6,500만 달러의 부채 편의도 함께 확보했습니다.",
+   "sources": [
+    {
+     "name": "Startup Daily",
+     "url": "https://www.startupdaily.net/topic/funding/invoice-lender-grapple-raises-10-million-for-sme-finance/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "company": "VyomIC",
+   "sector": "기타",
+   "amount_original": {
+    "value": 11.5,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 11500000,
+   "stage": "비공개",
+   "investors": [
+    "Rainmatter"
+   ],
+   "lead_investor": "Rainmatter",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "위성 항법 스타트업 VyomIC이 Rainmatter가 주도하는 1,150만 달러 규모의 펀딩을 유치했다. 회사는 2027년 첫 위성 발사를 목표로 하고 있으며, 2033년까지 250개 위성의 글로벌 성좌 구축을 계획하고 있다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/vyomic-bags-115m-to-develop-independent-satellite-navigation-network"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "company": "Ramp",
+   "sector": "핀테크",
+   "amount_original": {
+    "value": 3.0,
+    "currency": "USD",
+    "unit": "billion"
+   },
+   "amount_usd": 3000000000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "Ramp은 금융 운영 플랫폼과 AI 도구 제품군 확대를 위해 30억 달러를 조달했다. 이는 6개월 간 기업 가치가 거의 두 배가 되어 780억 달러 평가액에 도달한 올해 세 번째 펀딩이다.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "company": "Fervo Energy",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 4.8,
+    "currency": "USD",
+    "unit": "billion"
+   },
+   "amount_usd": 4800000000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "Fervo Energy는 Google을 위해 건설 중인 대규모 지열 발전소 완성을 위해 미국 에너지부로부터 48억 달러 규모의 대출을 받는다. 이 발전소는 최대 1GW의 용량으로 확장될 수 있는 프로젝트이다.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "company": "Cyera",
+   "sector": "보안",
+   "amount_original": {
+    "value": 1.0,
+    "currency": "USD",
+    "unit": "billion"
+   },
+   "amount_usd": 1000000000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "Cyera는 AI 에이전트의 안전성 모니터링 및 승인을 돕는 소프트웨어 플랫폼을 판매하는 사이버보안 스타트업으로, 10억 달러 규모의 투자 유치를 통해 기업 가치 200억 달러로 평가받았다.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-16",
    "company": "Kargo Technologies",
    "sector": "모빌리티",

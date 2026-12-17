@@ -6783,14 +6783,20 @@
    "date": "2026-11-20",
    "company": "Databricks",
    "sector": "AI",
-   "amount_original": null,
-   "amount_usd": null,
+   "amount_original": {
+    "value": 4.0,
+    "currency": "USD",
+    "unit": "billion"
+   },
+   "amount_usd": 4000000000,
    "stage": "비공개",
-   "investors": [],
-   "lead_investor": null,
-   "country": null,
+   "investors": [
+    "TPG"
+   ],
+   "lead_investor": "TPG",
+   "country": "미국",
    "region": "북미",
-   "ai_summary_ko": "데이터 및 AI 소프트웨어 기업 Databricks가 약 2,250억 달러 밸류에이션으로 여러 억 달러 규모의 신규 라운드 펀딩을 초기 단계로 논의 중이다.",
+   "ai_summary_ko": "Databricks가 TPG 주도의 투자 라운드에서 40억 달러를 조성했으며, 기업 평가액은 2,360억 달러입니다. 이번 펀딩은 Genie 지원에 사용될 예정입니다.",
    "sources": [
     {
      "name": "Tech in Asia",
@@ -6799,6 +6805,10 @@
     {
      "name": "Dealroom",
      "url": "https://dealroom.co/news/174744-databricks-in-early-talks-to-raise-several-billion-dollars-at-a-225b-val/"
+    },
+    {
+     "name": "Tech in Asia",
+     "url": "https://www.techinasia.com/databricks-raised-5b-190b-valuation"
     }
    ]
   },
