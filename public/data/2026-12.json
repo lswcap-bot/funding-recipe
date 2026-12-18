@@ -3,6 +3,103 @@
  "deals": [
   {
    "date": "2026-12-17",
+   "company": "Grid Robotics",
+   "sector": "로보틱스",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "DeepSeek",
+    "HongShan",
+    "Monolith Management",
+    "LimX Dynamics"
+   ],
+   "lead_investor": null,
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "베이징 기반의 embodied AI 스타트업 그리드 로보틱스(Grid Robotics)가 DeepSeek, HongShan, Monolith Management, LimX Dynamics로부터 투자를 유치했다. 2026년 9월 설립된 그리드 로보틱스는 대형 언어모델과 embodied 지능을 결합한 로봇용 범용 AI 시스템을 개발 중이다.",
+   "sources": [
+    {
+     "name": "TechNode",
+     "url": "https://technode.com/2026/12/17/deepseek-invests-in-embodied-ai-startup-grid-robotics/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "company": "Nexxis",
+   "sector": "로보틱스",
+   "amount_original": {
+    "value": 10.5,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 10500000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "호주",
+   "region": "오세아니아",
+   "ai_summary_ko": "퍼스 소재 로봇 유지보수 기업 Nexxis가 12년간의 부트스트래핑을 마치고 1050만 달러를 조달했습니다. 이 자금으로 유지보수 로봇의 글로벌 확장을 추진할 계획입니다.",
+   "sources": [
+    {
+     "name": "Startup Daily",
+     "url": "https://www.startupdaily.net/topic/funding/perth-robotics-firm-ends-12-years-of-bootstrapping-with-10-5-million-raise/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "company": "Clean Slate Clinic",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 9.3,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 9300000,
+   "stage": "시리즈 A",
+   "investors": [
+    "Giant Leap",
+    "Rubio Impact Ventures",
+    "No Brand Holdings"
+   ],
+   "lead_investor": null,
+   "country": "호주",
+   "region": "오세아니아",
+   "ai_summary_ko": "텔레헬스 스타트업 Clean Slate Clinic이 미화 930만 달러 규모의 시리즈 A 펀딩을 조달했습니다. Giant Leap이 주도 투자사로 참여했고, 유럽의 VC인 Rubio Impact Ventures와 No Brand Holdings 등이 함께 투자했습니다.",
+   "sources": [
+    {
+     "name": "Startup Daily",
+     "url": "https://www.startupdaily.net/other/alcohol-detox-startup-clean-slate-clinic-lands-9-3-million-series-a/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "company": "FincFriends",
+   "sector": "핀테크",
+   "amount_original": {
+    "value": 393.0,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 42581550,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "인도",
+   "region": null,
+   "ai_summary_ko": "FincFriends가 393크로어 루피의 부채 자금을 조달했습니다. 이 자금은 대출 포트폴리오 확대, RupeeRedee 차용자의 신용 접근성 확대, 운영 강화 및 운전자본 요구사항 충족에 사용될 예정입니다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/fincfriends-raises-rs-393-cr-in-debt"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
    "company": "Minds",
    "sector": "기타",
    "amount_original": {
