@@ -2,6 +2,290 @@
  "month": "2026-12",
  "deals": [
   {
+   "date": "2026-12-19",
+   "company": "OliX Pharmaceutical",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": null,
+   "region": null,
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "Tech in Asia",
+     "url": "https://www.techinasia.com/a-moo-ving-investment"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "company": "Yarbo",
+   "sector": "로보틱스",
+   "amount_original": {
+    "value": 200.0,
+    "currency": "CNY",
+    "unit": "million"
+   },
+   "amount_usd": 29834000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "Yarbo는 2015년 설립된 중국 선전 기반 로봇 회사로, 2026년 12월에 약 2억 위안의 신규 펀딩을 확보했습니다. 현재 50,000대 이상을 전 세계적으로 판매하고 있으며 30개 이상의 국가와 지역에 진출해 있습니다.",
+   "sources": [
+    {
+     "name": "TechNode",
+     "url": "https://technode.com/2026/12/18/is-it-worth-buying-a-5000-snow-removal-robot-to-replace-traditional-tools-and-tend-your-yard-year-round/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "company": "Jirui Zhixin (Xpeng Turing AI chip business)",
+   "sector": "AI",
+   "amount_original": {
+    "value": 30.0,
+    "currency": "CNY",
+    "unit": "million"
+   },
+   "amount_usd": 4475100,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "TechNode",
+     "url": "https://technode.com/2026/12/18/xpeng-reportedly-spinning-off-turing-ai-chip-business-to-seek-outside-funding/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "company": "Motai",
+   "sector": "커머스",
+   "amount_original": {
+    "value": 110.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 110000000,
+   "stage": "시드",
+   "investors": [],
+   "lead_investor": null,
+   "country": "콜롬비아",
+   "region": "중남미",
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "LatamList",
+     "url": "https://latamlist.com/motai-raises-110m-in-a-seed-round-through-equity-and-debt/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "company": "Oddness",
+   "sector": "모빌리티",
+   "amount_original": {
+    "value": 1.8,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 1800000,
+   "stage": "프리시리즈A",
+   "investors": [
+    "Kamay Ventures"
+   ],
+   "lead_investor": "Kamay Ventures",
+   "country": "칠레",
+   "region": "중남미",
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "LatamList",
+     "url": "https://latamlist.com/oddness-raises-1-8m-to-expand-across-latin-america/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "company": "Pragma",
+   "sector": "AI",
+   "amount_original": {
+    "value": 1.75,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 1750000,
+   "stage": "시드",
+   "investors": [
+    "Caravela Capital"
+   ],
+   "lead_investor": "Caravela Capital",
+   "country": "브라질",
+   "region": "중남미",
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "LatamList",
+     "url": "https://latamlist.com/pragma-raises-1-75m-in-seed-round/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "company": "Quipu",
+   "sector": "핀테크",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "브릿지",
+   "investors": [
+    "Compensar"
+   ],
+   "lead_investor": "Compensar",
+   "country": "콜롬비아",
+   "region": "중남미",
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "LatamList",
+     "url": "https://latamlist.com/quipu-secures-investment-from-compensar/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "company": "Fonder",
+   "sector": "핀테크",
+   "amount_original": {
+    "value": 500000.0,
+    "currency": "USD",
+    "unit": "unit"
+   },
+   "amount_usd": 500000,
+   "stage": "프리시드",
+   "investors": [
+    "Plug and Play",
+    "Natan VC",
+    "Latitud"
+   ],
+   "lead_investor": null,
+   "country": "아르헨티나",
+   "region": "중남미",
+   "ai_summary_ko": "아르헨티나 핀테크 스타트업 폰더가 플러그 앤 플레이, 나탄 VC, 라티투드가 참여한 프리시드 라운드에서 50만 달러를 조성했습니다. 이 자금은 재무 관리 자동화 솔루션 개발에 사용될 예정입니다.",
+   "sources": [
+    {
+     "name": "LatamList",
+     "url": "https://latamlist.com/fonder-raises-500k-to-automate-treasury-management/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "company": "Prozo",
+   "sector": "기타",
+   "amount_original": {
+    "value": 330.0,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 35748900,
+   "stage": "비공개",
+   "investors": [
+    "L Catterton"
+   ],
+   "lead_investor": "L Catterton",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "물류 회사 Prozo가 L Catterton의 주도로 330크로르 루피 규모의 펀딩을 받았다. 이번 투자는 인도 소매 부문의 성장에 따른 기술 기반 공급망 및 이행 솔루션 수요 증가에 대응하기 위해 사용될 예정이다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/l-catterton-to-lead-a-rs-330-crore-series-c-funding-round-prozo"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "company": "Sugar.fit",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 17.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 17000000,
+   "stage": "비공개",
+   "investors": [
+    "Bertelsmann India Investments"
+   ],
+   "lead_investor": "Bertelsmann India Investments",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "헬스케어 스타트업 Sugar.fit이 Bertelsmann India Investments의 주도로 1,700만 달러 규모의 투자를 유치했다. 자금은 기술 및 AI 역량 강화, 임상 네트워크 확대, 물리적 헬스케어 인프라 구축, 통합 케어 서비스 확대 및 인도 전역 지리적 확장에 사용될 계획이다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "company": "LionsBot",
+   "sector": "로보틱스",
+   "amount_original": {
+    "value": 84.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 84000000,
+   "stage": "시리즈 B2",
+   "investors": [],
+   "lead_investor": null,
+   "country": "싱가포르",
+   "region": "동남아",
+   "ai_summary_ko": "싱가포르의 로보틱스 회사 LionsBot이 시리즈 B2 라운드에서 8,400만 달러의 투자를 유치했다. 회사는 올해 R5 바닥 청소용 로봇과 S3 청소 로봇을 출시했다.",
+   "sources": [
+    {
+     "name": "Tech in Asia",
+     "url": "https://www.techinasia.com/mapping-southeast-asias-physical-ai-startup-ecosystem"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "company": "Allugg",
+   "sector": "기타",
+   "amount_original": {
+    "value": 5.3,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 5300000,
+   "stage": "비공개",
+   "investors": [
+    "Polo Capital"
+   ],
+   "lead_investor": "Polo Capital",
+   "country": "브라질",
+   "region": "중남미",
+   "ai_summary_ko": "브라질 기술장비 임대 스타트업 Allugg가 Polo Capital로부터 530만 달러를 신용채권투자기금(FIDC)을 통해 조달했습니다. 이번 투자는 회사의 사업 확장을 위한 자금 조달입니다.",
+   "sources": [
+    {
+     "name": "LatamList",
+     "url": "https://latamlist.com/allugg-secures-5-3m-fidc-2/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-17",
    "company": "Grid Robotics",
    "sector": "로보틱스",
@@ -64,7 +348,7 @@
     "Rubio Impact Ventures",
     "No Brand Holdings"
    ],
-   "lead_investor": null,
+   "lead_investor": "Giant Leap",
    "country": "호주",
    "region": "오세아니아",
    "ai_summary_ko": "텔레헬스 스타트업 Clean Slate Clinic이 미화 930만 달러 규모의 시리즈 A 펀딩을 조달했습니다. Giant Leap이 주도 투자사로 참여했고, 유럽의 VC인 Rubio Impact Ventures와 No Brand Holdings 등이 함께 투자했습니다.",
@@ -72,6 +356,10 @@
     {
      "name": "Startup Daily",
      "url": "https://www.startupdaily.net/other/alcohol-detox-startup-clean-slate-clinic-lands-9-3-million-series-a/"
+    },
+    {
+     "name": "Startup Daily",
+     "url": "https://www.startupdaily.net/topic/funding/alcohol-detox-startup-clean-slate-clinic-lands-9-3-million-series-a/"
     }
    ]
   },
@@ -1346,6 +1634,10 @@
     {
      "name": "Startup Daily",
      "url": "https://www.startupdaily.net/topic/funding/kiwi-cattle-collar-agtech-halter-hits-8-billion-valuation-after-385m-series-f/"
+    },
+    {
+     "name": "Tech in Asia",
+     "url": "https://www.techinasia.com/a-moo-ving-investment"
     }
    ]
   },
@@ -2029,6 +2321,10 @@
     {
      "name": "Dealroom",
      "url": "https://dealroom.co/news/182019-israel-s-irregular-raises-200m-to-test-ai-models-after-rogue-agent-breac/"
+    },
+    {
+     "name": "Tech in Asia",
+     "url": "https://www.techinasia.com/a-moo-ving-investment"
     }
    ]
   },
