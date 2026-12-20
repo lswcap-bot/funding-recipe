@@ -3,6 +3,29 @@
  "deals": [
   {
    "date": "2026-12-19",
+   "company": "Savitar",
+   "sector": "AI",
+   "amount_original": {
+    "value": 45.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 45000000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "Savitar는 에너지 및 유틸리티를 위한 AI 플랫폼을 개발하는 SaaS 회사로, 4,500만 달러 규모의 투자를 유치했다. 이 자금은 미국과 중동 지역의 사업 확장과 인도 내 제품 엔지니어링 및 데이터팀 강화에 사용될 예정이다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
    "company": "OliX Pharmaceutical",
    "sector": "기타",
    "amount_original": null,
