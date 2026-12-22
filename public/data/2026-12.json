@@ -2,6 +2,153 @@
  "month": "2026-12",
  "deals": [
   {
+   "date": "2026-12-22",
+   "company": "Lorikeet",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 2.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 2000000,
+   "stage": "시드",
+   "investors": [],
+   "lead_investor": null,
+   "country": "호주",
+   "region": "오세아니아",
+   "ai_summary_ko": "당뇨병 치료 스타트업 Lorikeet이 혈당 급증을 완화하고 1형 당뇨병 환자의 인슐린 의존도를 줄이기 위해 시드 라운드에서 200만 달러를 유치했다. 이 자금으로 근육이 식후 포도당을 흡수하도록 하는 기술 개발을 진행할 계획이다.",
+   "sources": [
+    {
+     "name": "Startup Daily",
+     "url": "https://www.startupdaily.net/other/monash-diabetes-spinout-scores-2-million-seed-round-to-tackle-blood-sugar-spikes/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "company": "Huayi Quantum",
+   "sector": "AI",
+   "amount_original": {
+    "value": 100.0,
+    "currency": "CNY",
+    "unit": "million"
+   },
+   "amount_usd": 14916000,
+   "stage": "시리즈 B",
+   "investors": [
+    "Shenzhen Capital Group",
+    "Huakong Fund",
+    "IDG Capital",
+    "CDH Investments",
+    "TCL Venture Capital",
+    "Legend Capital"
+   ],
+   "lead_investor": "Shenzhen Capital Group",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "중국의 갇힌 이온 양자컴퓨터 개발사 Huayi Quantum이 Shenzhen Capital Group과 Huakong Fund 주도로 수억 위안 규모의 시리즈 B 펀딩을 완료했습니다. IDG Capital, CDH Investments, TCL Venture Capital 등이 참여했으며, 기존 투자자인 Legend Capital도 함께했습니다.",
+   "sources": [
+    {
+     "name": "TechNode",
+     "url": "https://technode.com/2026/12/21/huayi-quantum-raises-hundreds-of-millions-of-yuan-for-trapped-ion-quantum-computers/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "company": "FPR Energy",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 14.5,
+    "currency": "AUD",
+    "unit": "million"
+   },
+   "amount_usd": 9399480,
+   "stage": "비공개",
+   "investors": [
+    "ARENA"
+   ],
+   "lead_investor": "ARENA",
+   "country": "호주",
+   "region": "오세아니아",
+   "ai_summary_ko": "CSIRO 스핀아웃 기업인 FPR Energy가 ARENA로부터 1,450만 호주달러를 유치했습니다. 이 자금은 산업용 가스 대체를 위한 800°C 태양열 스팀 기술 테스트에 사용될 예정입니다.",
+   "sources": [
+    {
+     "name": "Startup Daily",
+     "url": "https://www.startupdaily.net/topic/funding/arena-slings-14-5-million-at-csiro-spinout-to-replace-gas-with-solar-steam/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "company": "Lymph Labs",
+   "sector": "AI",
+   "amount_original": {
+    "value": 38.0,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 4113500,
+   "stage": "비공개",
+   "investors": [
+    "upGrad"
+   ],
+   "lead_investor": "upGrad",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "의료 AI 스타트업 Lymph Labs가 upGrad로부터 38크로어 루피의 투자를 유치했다. 이 자금은 엔지니어링 및 임상 팀 확대와 자체 AI 모델 및 소프트웨어 개발에 사용될 계획이다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/upgrad-invests-rs-38-cr-in-medical-ai-startup-lymph-labs"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "company": "Battery Smart",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시드",
+   "investors": [
+    "BlueGreen"
+   ],
+   "lead_investor": "BlueGreen",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "BlueGreen VC펀드의 Anup Jain과 Rajeev Suri가 Battery Smart를 시드 단계에서 투자했으며, 신규 펀드를 통해 재투자했습니다. IPO 예정 중입니다.",
+   "sources": [
+    {
+     "name": "Tech in Asia",
+     "url": "https://www.techinasia.com/indian-vc-blume-ventures-closes-260m-5th-fund"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "company": "Earendil",
+   "sector": "AI",
+   "amount_original": {
+    "value": 25.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 25000000,
+   "stage": "시드",
+   "investors": [],
+   "lead_investor": null,
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "Earendil은 코딩 도구 Pi를 만든 회사로, 시드 펀딩 2,500만 달러를 유치했습니다. 오픈소스 에이전틱 운영체제인 Pi Roam을 출시했습니다.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-19",
    "company": "Savitar",
    "sector": "AI",
