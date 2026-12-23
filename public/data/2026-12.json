@@ -2,6 +2,190 @@
  "month": "2026-12",
  "deals": [
   {
+   "date": "2026-12-23",
+   "company": "Hocco",
+   "sector": "푸드테크",
+   "amount_original": {
+    "value": 460.0,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 49569600,
+   "stage": "비공개",
+   "investors": [
+    "Sofina"
+   ],
+   "lead_investor": "Sofina",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "아이스크림 브랜드 Hocco가 벨기에 투자사 Sofina로부터 4억6000만 루피를 투자유치했습니다. 자금은 전국 사업 확대, 제조 역량 강화, 유통 및 콜드체인 인프라 확충에 사용될 예정입니다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/ice-cream-brand-hocco-raises-rs-460-cr-belgian-investment-firm-sofina"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "company": "CXMT",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": null,
+   "region": null,
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "KrASIA",
+     "url": "https://kr-asia.com/deals-in-brief-lionsbot-raises-series-b2-funding-rakuten-backs-kristin-company-cxmt-to-acquire-stake-in-zte-and-more"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "company": "Kristin Company",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Rakuten"
+   ],
+   "lead_investor": null,
+   "country": null,
+   "region": null,
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "KrASIA",
+     "url": "https://kr-asia.com/deals-in-brief-lionsbot-raises-series-b2-funding-rakuten-backs-kristin-company-cxmt-to-acquire-stake-in-zte-and-more"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "company": "Dreame",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "JD.com"
+   ],
+   "lead_investor": "JD.com",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "중국 가전사 Dreame가 전자상거래 대형사 JD.com으로부터 투자를 받기 위해 협상 중이다. 로봇 청소기 출하량 감소 등으로 재정 압박을 받고 있는 Dreame는 현재 자금 조달을 추진 중이다.",
+   "sources": [
+    {
+     "name": "TechNode",
+     "url": "https://technode.com/2026/12/22/dreame-reportedly-in-funding-talks-with-jd-com-as-robot-vacuum-shipments-plunge/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "company": "Lorikeet",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 2.0,
+    "currency": "AUD",
+    "unit": "million"
+   },
+   "amount_usd": 1299060,
+   "stage": "시드",
+   "investors": [],
+   "lead_investor": null,
+   "country": "호주",
+   "region": "오세아니아",
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "Startup Daily",
+     "url": "https://www.startupdaily.net/topic/funding/monash-diabetes-spinout-scores-2-million-seed-round-to-tackle-blood-sugar-spikes/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "company": "Metafin",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 150.0,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 16164000,
+   "stage": "비공개",
+   "investors": [
+    "Lightrock"
+   ],
+   "lead_investor": "Lightrock",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "태양광 융자 플랫폼 Metafin이 Lightrock 주도로 1억5000만 루피를 투자유치했습니다. 2030년까지 100만 태양광 사용자에게 서비스 제공을 목표로, 기금은 기존 지역 확대, 신규 지역 진출, 팀과 기술 강화에 사용됩니다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/solar-financing-platform-metafin-raises-rs-150-cr-funding-round-led-lightrock"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "company": "Bergner India",
+   "sector": "커머스",
+   "amount_original": {
+    "value": 250.0,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 26940000,
+   "stage": "시리즈 A",
+   "investors": [
+    "A91 Partners"
+   ],
+   "lead_investor": "A91 Partners",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "의류 소매 기업 Bergner India가 A91 Partners로부터 2억5000만 루피를 투자유치했습니다. 이 자금은 시장 진출, 제조 시설 확대, 브랜드 강화에 사용될 예정입니다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/bergner-india-raises-rs-250-crore-from-a91-partners"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "company": "Traya",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 500.0,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 53880000,
+   "stage": "비공개",
+   "investors": [
+    "Verlinvest"
+   ],
+   "lead_investor": "Verlinvest",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "헤어 헬스 스타트업 트라야가 벨린베스트로부터 500크로어 루피를 투자유치했습니다. 이 자금은 오프라인 센터 확장, R&D 강화, 국제시장 진출에 사용될 예정입니다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/hair-health-startup-traya-raises-rs-500-cr-from-verlinvest"
+    }
+   ]
+  },
+  {
    "date": "2026-12-22",
    "company": "Lorikeet",
    "sector": "헬스케어",
@@ -21,6 +205,58 @@
     {
      "name": "Startup Daily",
      "url": "https://www.startupdaily.net/other/monash-diabetes-spinout-scores-2-million-seed-round-to-tackle-blood-sugar-spikes/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "company": "Avla",
+   "sector": "핀테크",
+   "amount_original": {
+    "value": 47.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 47000000,
+   "stage": "비공개",
+   "investors": [
+    "DEG",
+    "Creation Investments",
+    "Altra"
+   ],
+   "lead_investor": null,
+   "country": "칠레",
+   "region": "중남미",
+   "ai_summary_ko": "칠레 보험회사 Avla가 기존 투자자 DEG, Creation Investments, Altra로부터 $47M을 투자유치했다. 2013년 설립된 Avla는 미국과 라틴아메리카 확장에 자금을 활용할 계획이다.",
+   "sources": [
+    {
+     "name": "LatamList",
+     "url": "https://latamlist.com/avla-raises-47m-to-expand-across-the-us-and-latin-america/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "company": "Cyan Analytics",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 355000.0,
+    "currency": "USD",
+    "unit": "unit"
+   },
+   "amount_usd": 355000,
+   "stage": "비공개",
+   "investors": [
+    "BR Angels"
+   ],
+   "lead_investor": "BR Angels",
+   "country": "브라질",
+   "region": "중남미",
+   "ai_summary_ko": "브라질 기후기술 스타트업 Cyan Analytics가 BR Angels로부터 $355K를 투자유치했다. 이번 투자로 누적 펀딩액은 $710K에 달한다.",
+   "sources": [
+    {
+     "name": "LatamList",
+     "url": "https://latamlist.com/cyan-analytics-raises-355k-from-br-angels/"
     }
    ]
   },
@@ -427,6 +663,10 @@
     {
      "name": "Tech in Asia",
      "url": "https://www.techinasia.com/mapping-southeast-asias-physical-ai-startup-ecosystem"
+    },
+    {
+     "name": "KrASIA",
+     "url": "https://kr-asia.com/deals-in-brief-lionsbot-raises-series-b2-funding-rakuten-backs-kristin-company-cxmt-to-acquire-stake-in-zte-and-more"
     }
    ]
   },
@@ -11857,21 +12097,29 @@
    "date": "2026-12-03",
    "company": "Galaxies",
    "sector": "AI",
-   "amount_original": null,
-   "amount_usd": null,
-   "stage": "비공개",
+   "amount_original": {
+    "value": 4.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 4000000,
+   "stage": "시드",
    "investors": [
     "Monashees Capital",
     "Google AI Futures Fund"
    ],
    "lead_investor": null,
-   "country": null,
+   "country": "브라질",
    "region": "남미",
    "ai_summary_ko": null,
    "sources": [
     {
      "name": "Dealroom",
      "url": "https://dealroom.co/news/178694-google-and-monashees-10m-gama-fund-names-first-four-ai-startups/"
+    },
+    {
+     "name": "LatamList",
+     "url": "https://latamlist.com/galaxies-raises-4m-in-a-seed-round/"
     }
    ]
   },
