@@ -3,6 +3,61 @@
  "deals": [
   {
    "date": "2026-12-23",
+   "company": "Dreame Technology",
+   "sector": "로보틱스",
+   "amount_original": {
+    "value": 2000000000.0,
+    "currency": "CNY",
+    "unit": "unit"
+   },
+   "amount_usd": 298380000,
+   "stage": "비공개",
+   "investors": [
+    "JD.com"
+   ],
+   "lead_investor": "JD.com",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "로봇 청소기 제조사 드림(Dreame Technology)이 JD닷컴으로부터 약 20억 위안(2억 8500만 달러) 규모의 투자를 유치했다. 이 투자는 경영난에 처한 드림의 사업 안정화를 돕기 위한 것으로, 약 2주 전에 중개인을 통해 거래가 체결되었다.",
+   "sources": [
+    {
+     "name": "TechNode",
+     "url": "https://technode.com/2026/12/23/jd-com-confirms-investment-in-dreame-reportedly-worth-285-million/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "company": "Bounce",
+   "sector": "모빌리티",
+   "amount_original": {
+    "value": 27.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 27000000,
+   "stage": "비공개",
+   "investors": [
+    "Sofina",
+    "Eicher Motors"
+   ],
+   "lead_investor": "Sofina",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "전동 이륜차 제조사 Bounce가 Sofina, Eicher Motors 등으로부터 2,700만 달러를 유치했다. 주로 배송 노동자를 대상으로 사업하는 이 회사는 향후 24개월 내 보유 스쿠터 규모를 1만 5,000대에서 10만대로 확대할 계획이다.",
+   "sources": [
+    {
+     "name": "Tech in Asia",
+     "url": "https://www.techinasia.com/doordash-shares-rise-on-strong-q1-forecast"
+    },
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/funding-bounce-bags-27m-from-sofina-eicher-motors-others"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
    "company": "Hocco",
    "sector": "푸드테크",
    "amount_original": {
