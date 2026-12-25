@@ -2,6 +2,124 @@
  "month": "2026-12",
  "deals": [
   {
+   "date": "2026-12-24",
+   "company": "Dreame Technology",
+   "sector": "기타",
+   "amount_original": {
+    "value": 60.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 60000000,
+   "stage": "비공개",
+   "investors": [
+    "International Finance Corporation"
+   ],
+   "lead_investor": "International Finance Corporation",
+   "country": "중국",
+   "region": "동남아",
+   "ai_summary_ko": "중국 가전제조사 드리미 테크놀로지가 세계은행 그룹의 민간부문 금융기관인 IFC로부터 6천만 달러 규모의 대출을 승인받았습니다. 이 자금은 동남아 지역에서의 사업 확장을 지원할 예정이며, 전자상거래 대기업 JD.com도 함께 재정 지원하고 있습니다.",
+   "sources": [
+    {
+     "name": "TechNode",
+     "url": "https://technode.com/2026/12/24/dreame-secures-approval-for-60-million-ifc-loan-to-expand-in-southeast-asia/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "company": "Dispute Buddy",
+   "sector": "법률테크",
+   "amount_original": {
+    "value": 680000.0,
+    "currency": "AUD",
+    "unit": "unit"
+   },
+   "amount_usd": 443129,
+   "stage": "시드",
+   "investors": [],
+   "lead_investor": null,
+   "country": "뉴질랜드",
+   "region": "오세아니아",
+   "ai_summary_ko": "뉴질랜드 법률테크 스타트업 Dispute Buddy가 15.7백만 뉴질랜드 달러 평가액으로 시드 펀딩에서 68만 달러를 유치했으며, 현재 100만 달러의 매출을 기록했다.",
+   "sources": [
+    {
+     "name": "Startup Daily",
+     "url": "https://www.startupdaily.net/topic/funding/kiwi-legal-tech-dispute-buddy-banks-680000-seed-raise-as-it-hits-1-million-in-sales/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "company": "Tamil Nadu spacetech startups (13개)",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "타밀나두 주가 발사 시스템, 위성, 추진 및 지리공간 정보 기술을 다루는 13개의 우주기술 스타트업에 첫 번째 단계 펀딩을 지원했다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/tamil-nadu-backs-13-spacetech-startups-in-first-phase-of-fund"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "company": "Atomberg Innovation",
+   "sector": "기타",
+   "amount_original": {
+    "value": 81.99,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 8826224,
+   "stage": "시리즈 A",
+   "investors": [
+    "Mirae Asset Venture Investments (India)",
+    "Jungle Ventures",
+    "Aar EM Ventures",
+    "Inflexor Ventures"
+   ],
+   "lead_investor": "Mirae Asset Venture Investments (India)",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "Atomberg Innovation이 시리즈 A 펀딩 라운드에서 Mirae Asset Venture Investments와 Jungle Ventures의 주도로 81.99억 루피를 유치했다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/atomberg-innovation-raises-rs-8199-cr-in-series-a-funding-round"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "company": "RDI Fund 포트폴리오 23개 프로젝트",
+   "sector": "AI",
+   "amount_original": {
+    "value": 1214.0,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 130687100,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "인도의 RDI Fund가 23개의 딥테크 프로젝트에 총 1,214 크로어 루피를 투자하기로 결정했습니다. 이 펀딩은 AI, 로보틱스, 국내 기술 개발을 중심으로 진행됩니다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/rdi-fund-backs-23-projects-with-rs-1214-crore"
+    }
+   ]
+  },
+  {
    "date": "2026-12-23",
    "company": "Dreame Technology",
    "sector": "로보틱스",
@@ -39,7 +157,8 @@
    "stage": "비공개",
    "investors": [
     "Sofina",
-    "Eicher Motors"
+    "Eicher Motors",
+    "Royal Enfield maker"
    ],
    "lead_investor": "Sofina",
    "country": "인도",
@@ -53,6 +172,10 @@
     {
      "name": "YourStory",
      "url": "https://yourstory.com/2026/12/funding-bounce-bags-27m-from-sofina-eicher-motors-others"
+    },
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/12/sarvam-ais-rs-340-cr-compute-bill-royal-enfield-maker-backs-bounce"
     }
    ]
   },
