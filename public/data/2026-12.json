@@ -2,6 +2,776 @@
  "month": "2026-12",
  "deals": [
   {
+   "date": "2026-12-26",
+   "company": "Junior Kuppanna",
+   "sector": "푸드테크",
+   "amount_original": {
+    "value": 50.0,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 5382500,
+   "stage": "비공개",
+   "investors": [
+    "Chandramari Group"
+   ],
+   "lead_investor": "Chandramari Group",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "1960년에 설립된 타밀나두 지역 음식점 체인 Junior Kuppanna가 Chandramari Group으로부터 50크로어 루피(약 538만 달러)를 조달했습니다. 현재 40개 아울렛을 운영 중이며, Chandramari Group은 숙박업 및 교육 사업을 영위하는 대형 복합기업입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184958-junior-kuppanna-raises-5-38m-to-expand-tamil-nadu-food-chain/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "company": "Telagri",
+   "sector": "핀테크",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시드",
+   "investors": [
+    "Alden Zecha"
+   ],
+   "lead_investor": "Alden Zecha",
+   "country": "조지아",
+   "region": "유럽",
+   "ai_summary_ko": "조지아 소재 농업금융기술 스타트업 Telagri가 국제 투자자 Alden Zecha로부터 엔젤 투자를 유치했습니다. 투자자는 Global Tech Weekend 2026 행사에서 창립자 Irakli Chikava를 만나 투자를 결정했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184959-georgia-s-telagri-lands-angel-backing-from-investor-alden-zecha/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "company": "Immens",
+   "sector": "게임",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시드",
+   "investors": [],
+   "lead_investor": null,
+   "country": null,
+   "region": "북미",
+   "ai_summary_ko": "에픽게임즈 경력자들이 AI 기반 3D 게임 엔진 Immens를 개발했으며, 게임 및 기술 산업의 미명시 파트너들로부터 첫 투자 라운드를 유치했습니다. 현재까지 구체적인 금액은 공개되지 않았습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184961-epic-veterans-raise-undisclosed-round-for-ai-engine-immens/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "company": "Decapods Aquaculture Technologies",
+   "sector": "농업",
+   "amount_original": {
+    "value": 100.0,
+    "currency": "INR",
+    "unit": "million"
+   },
+   "amount_usd": 1076500,
+   "stage": "프리시드",
+   "investors": [
+    "Priya Parthasarathy"
+   ],
+   "lead_investor": null,
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "첸나이 기반 Decapods Aquaculture Technologies는 새우와 물고기 양식장을 위한 AI 및 센서 도구 개발을 위해 1,080만 달러(1억 루피) 규모의 초기 단계 투자유치를 완료했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184967-decapods-raises-1-08m-to-put-ai-on-india-s-shrimp-farms/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "company": "Olbrain Labs",
+   "sector": "AI",
+   "amount_original": {
+    "value": 2.74,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 294961,
+   "stage": "프리시드",
+   "investors": [],
+   "lead_investor": null,
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "Olbrain Labs는 약 2.74 크로어 루피(약 $295,000)의 프리시드 에인절 펀딩을 두 차례에 걸쳐 조성했다. 이 자금은 엔터프라이즈를 위한 '머신 브레인'이라는 에이전틱 AI 플랫폼 개발에 사용될 예정이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184971-olbrain-labs-raises-295k-pre-seed-to-build-its-enterprise-machine-brain/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "company": "Kaze.AI",
+   "sector": "AI",
+   "amount_original": {
+    "value": 1.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 1000000,
+   "stage": "비공개",
+   "investors": [
+    "Sarvam AI"
+   ],
+   "lead_investor": "Sarvam AI",
+   "country": "싱가포르",
+   "region": "동남아",
+   "ai_summary_ko": "싱가포르 기반 Kaze.AI가 Sarvam AI로부터 100만 달러를 투자받으며 16.6% 지분을 확보했다. 이는 Sarvam AI가 AI 모델과 소프트웨어를 넘어 스마트 글래스 분야로 사업 영역을 확장하려는 전략의 일환이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184972-sarvam-plans-1m-bet-on-kaze-ai-to-push-into-smart-glasses/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "company": "Tradomate",
+   "sector": "핀테크",
+   "amount_original": {
+    "value": 2.5,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 2500000,
+   "stage": "시드",
+   "investors": [
+    "Roots Ventures",
+    "Antler"
+   ],
+   "lead_investor": "Roots Ventures",
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "벵갈루루 기반 핀테크 스타트업 Tradomate가 Roots Ventures가 주도한 시드 라운드에서 250만 달러를 유치했습니다. Antler를 포함한 여러 에인절 투자자들이 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184978-tradomate-raises-2-5m-seed-to-build-its-stockbroking-arm/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "company": "Conta",
+   "sector": "AI",
+   "amount_original": {
+    "value": 250000.0,
+    "currency": "USD",
+    "unit": "unit"
+   },
+   "amount_usd": 250000,
+   "stage": "비공개",
+   "investors": [
+    "Colosseum"
+   ],
+   "lead_investor": "Colosseum",
+   "country": "브라질",
+   "region": "남미",
+   "ai_summary_ko": "브라질 암호화폐 스타트업 Conta가 Colosseum의 6번째 가속기 프로그램에 선발되어 벤처펀드로부터 250,000달러를 투자받았습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184994-conta-joins-colosseum-accelerator-with-250k-check/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "company": "1024EX",
+   "sector": "AI",
+   "amount_original": {
+    "value": 2.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 2000000,
+   "stage": "비공개",
+   "investors": [
+    "Token 360",
+    "Recursion and Iteration Trading"
+   ],
+   "lead_investor": null,
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "1024EX는 토큰 360과 Recursion and Iteration Trading의 공동 투자로 200만 달러 규모의 펀딩을 완료했으며, 이를 통해 기업 가치가 8천만 달러에 도달했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184869-ai-trading-platform-1024ex-raises-2m-at-80m-valuation/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "company": "GrowPro Consulting and Services",
+   "sector": "보안",
+   "amount_original": {
+    "value": 842000.0,
+    "currency": "USD",
+    "unit": "unit"
+   },
+   "amount_usd": 842000,
+   "stage": "비공개",
+   "investors": [
+    "DITTO (Thailand) PCL"
+   ],
+   "lead_investor": "DITTO (Thailand) PCL",
+   "country": "태국",
+   "region": "동남아",
+   "ai_summary_ko": "태국의 DITTO가 사이버보안 기업 GrowPro Consulting and Services에 842,000달러를 투자하여 지분을 35%로 증대했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184880-ditto-buys-842k-growpro-stake-lifting-holding-to-35/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "company": "Kokoro Mill",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시리즈 B",
+   "investors": [
+    "ALHD partner's&investment LLP"
+   ],
+   "lead_investor": "ALHD partner's&investment LLP",
+   "country": "일본",
+   "region": "동아시아",
+   "ai_summary_ko": "도쿄 소재 Kokoro Mill은 ALHD partner's&investment LLP가 주도하는 시리즈 B 펀딩 라운드를 완료했다. 2028년 IPO를 목표로 하고 있으며, 2021년 11월 설립된 회사이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184881-japan-s-kokoro-mill-closes-series-b-to-fund-2028-ipo-push/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "company": "Wuyou Media",
+   "sector": "기타",
+   "amount_original": {
+    "value": 6.5,
+    "currency": "CNY",
+    "unit": "billion"
+   },
+   "amount_usd": 973180000,
+   "stage": "시리즈 C",
+   "investors": [],
+   "lead_investor": null,
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "중국 최대 MCN 에이전시인 Wuyou Media(Douyin 플랫폼 최대 MCN)가 후기 단계 라운드에서 약 65억 위안(약 9억 달러)의 평가액으로 수억 위안대 투자를 유치했다. 회사는 홍콩 상장을 추진 중이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184882-china-s-top-douyin-mcn-raises-at-900m-valuation-eyes-hk-listing/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "company": "Force Tech",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Septeni Holdings"
+   ],
+   "lead_investor": "Septeni Holdings",
+   "country": "일본",
+   "region": "동아시아",
+   "ai_summary_ko": "도쿄 소재 Force Tech는 태양광 구동 스마트 쓰레기통 'SmaGO'를 개발하는 스타트업으로, Septeni Holdings로부터 엔젤 투자를 유치했다. 구체적인 투자 규모는 공개되지 않았다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184883-septeni-backs-smart-bin-maker-force-tech-to-push-smago-nationwide/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "company": "Puri Prince",
+   "sector": "AI",
+   "amount_original": {
+    "value": 99600000.0,
+    "currency": "JPY",
+    "unit": "unit"
+   },
+   "amount_usd": 614990,
+   "stage": "시드",
+   "investors": [
+    "Tohokushinsha Film Corporation"
+   ],
+   "lead_investor": "Tohokushinsha Film Corporation",
+   "country": "일본",
+   "region": "동아시아",
+   "ai_summary_ko": "도쿄 소재 AI 영상 스타트업 Puri Prince가 Tohokushinsha Film Corporation으로부터 약 99,600,000엔(약 615,000달러)에 해당하는 초기 단계 투자를 유치했다. 투자자는 신규 발행 우선주로 약 9.9% 지분을 인수했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184885-tohokushinsha-backs-ai-video-startup-puri-prince-in-615k-deal/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "company": "H2 Corporation",
+   "sector": "AI",
+   "amount_original": {
+    "value": 2.3,
+    "currency": "JPY",
+    "unit": "billion"
+   },
+   "amount_usd": 14201580,
+   "stage": "시리즈 A",
+   "investors": [
+    "Brick & Mortar Ventures",
+    "New Enterprise Associates",
+    "Coral Capital"
+   ],
+   "lead_investor": "Brick & Mortar Ventures",
+   "country": "일본",
+   "region": "동아시아",
+   "ai_summary_ko": "도쿄 기반 건설 AI 회사 H2 Corporation이 Brick & Mortar Ventures와 NEA가 공동으로 주도한 시리즈 A 라운드에서 약 14.2백만 달러(23억 엔)를 조달했으며, Coral Capital이 주요 투자자로 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184903-japan-s-h2-raises-14-2m-series-a-for-construction-ai/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "company": "DigiTherapy",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 777000.0,
+    "currency": "NPR",
+    "unit": "unit"
+   },
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Shark Tank Nepal investors"
+   ],
+   "lead_investor": null,
+   "country": "네팔",
+   "region": "남아시아",
+   "ai_summary_ko": "네팔의 정신건강 스타트업 DigiTherapy가 Shark Tank Nepal에서 5명의 투자자로부터 77만 7,000 네팔 루피(약 5,220달러)를 조달했다. 창업자들은 7% 지분을 양도했으며, 이를 통해 회사 가치를 약정했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184907-mental-health-startup-digitherapy-lands-5-220-shark-tank-nepal-deal/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "company": "Shanghai Xilian Technology (SiClink)",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 100.0,
+    "currency": "CNY",
+    "unit": "million"
+   },
+   "amount_usd": 14972000,
+   "stage": "엔젤+",
+   "investors": [
+    "Shenzhen Capital Group (SCGC)",
+    "Yuanjing Capital",
+    "Orient"
+   ],
+   "lead_investor": null,
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "뇌 임플란트 기술을 개발하는 중국 스타트업 Shanghai Xilian Technology(SiClink)가 1억 위안(약 1,500만 달러) 규모의 엔젤+ 라운드 펀딩을 조달했다. 심천캐피탈그룹, 위안징캐피탈, 오리엔트 등의 투자사가 참여했으며, 이 자금은 침습형 뇌 임플란트 기술 개발에 사용될 예정이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184908-china-s-xilian-raises-15m-angel-round-for-invasive-brain-implants/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "company": "Garawell Games",
+   "sector": "게임",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Tencent",
+    "Laton Ventures"
+   ],
+   "lead_investor": "Tencent",
+   "country": "터키",
+   "region": "중동/아프리카",
+   "ai_summary_ko": "이스탄불 기반 모바일 게임 스튜디오 Garawell Games가 Tencent 주도의 초기 단계 투자 라운드를 유치했습니다. Laton Ventures도 참여했으며, 금액은 소수 지분 투자로 비공개입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184912-tencent-leads-early-vc-round-in-istanbul-s-garawell-games/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "company": "SomebodyMakeIt",
+   "sector": "AI",
+   "amount_original": {
+    "value": 590000.0,
+    "currency": "USD",
+    "unit": "unit"
+   },
+   "amount_usd": 590000,
+   "stage": "비공개",
+   "investors": [
+    "Random Ventures",
+    "Peter Vesterbacka",
+    "Innovation Norway"
+   ],
+   "lead_investor": "Random Ventures",
+   "country": "노르웨이",
+   "region": "유럽",
+   "ai_summary_ko": "오슬로 소재 SomebodyMakeIt이 AI 기반 라이선싱 플랫폼을 위해 약 59만 달러(600만 노르웨이 크로네)를 유치했습니다. 투자자는 Random Ventures, Angry Birds 창업자 Peter Vesterbacka, Innovation Norway 등이 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184917-angry-birds-founder-backs-oslo-licensing-startup-in-590k-raise/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "company": "Shanghai Jiangxin Medical Technology",
+   "sector": "헬스케어",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시리즈 B",
+   "investors": [
+    "Futeng Capital",
+    "Shanghai Minhang Financial Investment Development"
+   ],
+   "lead_investor": "Futeng Capital",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "중국 의료기기 회사 Shanghai Jiangxin Medical Technology가 Futeng Capital 주도로 수천만 위안 규모의 시리즈 B 펀딩을 완료했으며, 중국 의약청의 드문 허가를 획득한 혈관성형술 기술을 보유하고 있다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184925-jiangxin-lands-series-b-after-rare-chinese-atherectomy-approval/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "company": "Shaoguang Xincai",
+   "sector": "기타",
+   "amount_original": {
+    "value": 74.8,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 74800000,
+   "stage": "시리즈 D",
+   "investors": [
+    "Ceyuan Capital",
+    "Celosia"
+   ],
+   "lead_investor": "Ceyuan Capital",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "중국 반도체 포토마스크 베이스 소재 제조업체 Shaoguang Xincai가 약 5억 위안(약 7,480만 달러) 규모의 시리즈 D 펀딩을 완료했으며, Ceyuan Capital이 주도 투자사로 참여했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184926-china-s-shaoguang-xincai-raises-74-8m-to-localise-chip-photomask-base/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "company": "estaie",
+   "sector": "기타",
+   "amount_original": {
+    "value": 5.2,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 5200000,
+   "stage": "시드",
+   "investors": [],
+   "lead_investor": null,
+   "country": "아랍에미리트",
+   "region": "중동/아프리카",
+   "ai_summary_ko": "두바이 기반 AI 네이티브 장기 숙박 예약 플랫폼 estaie가 두바이 홀딩의 'Innovate For Tomorrow 2026' 프로그램에 선정되었으며, $5.2M 규모의 시드 펀드 조성을 계획하고 있습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184928-dubai-s-estaie-joins-dubai-holding-s-scale-programme-ahead-of-5-2m-seed-/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "company": "Nanka",
+   "sector": "에듀테크",
+   "amount_original": {
+    "value": 20.0,
+    "currency": "JPY",
+    "unit": "million"
+   },
+   "amount_usd": 123492,
+   "stage": "시드",
+   "investors": [
+    "Hyogo Regional Revitalization Fund"
+   ],
+   "lead_investor": "Hyogo Regional Revitalization Fund",
+   "country": "일본",
+   "region": "동아시아",
+   "ai_summary_ko": "고베 기반 난독증 학습 앱 개발 스타트업 Nanka가 현지 뵤고 지역 재생 펀드로부터 약 2천만 엔(약 $124,000) 규모의 시드 펀딩을 유치했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184930-hyogo-fund-backs-dyslexia-app-nanka-in-124k-seed-round/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "company": "Aokefu Robotics",
+   "sector": "로보틱스",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시드",
+   "investors": [
+    "HKSTP Co Acceleration Fund"
+   ],
+   "lead_investor": "HKSTP Co Acceleration Fund",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "Aokefu Robotics는 인프라 점검용 등반 로봇을 개발하는 중국 로보틱스 기업으로, HKSTP Co Acceleration Fund가 주도한 시드 라운드에서 수천만 위안대의 투자를 유치했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184932-aokefu-raises-tens-of-millions-of-yuan-seed-round-for-climbing-robots/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "company": "HyperVault AI Data Centre",
+   "sector": "AI",
+   "amount_original": {
+    "value": 91.5,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 91500000,
+   "stage": "비공개",
+   "investors": [
+    "Tata Consultancy Services",
+    "TPG"
+   ],
+   "lead_investor": null,
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "HyperVault AI Data Centre는 Tata Consultancy Services(TCS)와 사모펀드 TPG로부터 약 9,150만 달러의 추가 투자를 유치했습니다. 이는 두 회사의 합작투자사로, 인도의 AI 데이터센터 사업에 집중하고 있습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184934-tcs-tpg-add-91-5m-to-hypervault-lifting-india-ai-data-centre-bet/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "company": "Your Stand",
+   "sector": "모빌리티",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시드",
+   "investors": [
+    "Jidosha Fund",
+    "IA Group"
+   ],
+   "lead_investor": null,
+   "country": "일본",
+   "region": "동아시아",
+   "ai_summary_ko": "도쿄 기반의 사업용 EV 충전 인프라 운영사인 Your Stand가 Jidosha Fund와 IA Group으로부터 비공개 규모의 초기 단계 투자를 유치했으며, 이를 통해 '충전 디포' 구축에 나설 계획입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184939-your-stand-raises-undisclosed-round-to-build-shared-ev-charging-depots/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "company": "Wuke Jinsi",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 300.0,
+    "currency": "CNY",
+    "unit": "million"
+   },
+   "amount_usd": 44916000,
+   "stage": "시리즈 B",
+   "investors": [
+    "Shanda Investment",
+    "Chang'an"
+   ],
+   "lead_investor": null,
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "중국 규소 기반 음극재 제조사인 Sichuan Wuke Jinsi New Materials Technology가 리튬 배터리용 음극재 생산 확대를 위해 Shanda Investment와 Chang'an 등으로부터 3억 위안(약 4,490만 달러) 규모의 시리즈 B 투자를 유치했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184941-wuke-jinsi-raises-44-9m-to-scale-silicon-battery-anode-output/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "company": "Sakana AI",
+   "sector": "AI",
+   "amount_original": {
+    "value": 22.0,
+    "currency": "JPY",
+    "unit": "billion"
+   },
+   "amount_usd": 135841200,
+   "stage": "비공개",
+   "investors": [
+    "Japan's Ministry of Economy, Trade and Industry"
+   ],
+   "lead_investor": "Japan's Ministry of Economy, Trade and Industry",
+   "country": "일본",
+   "region": "동아시아",
+   "ai_summary_ko": "일본 경제산업성이 AI 기업 Sakana AI에 최대 220억 엔(약 1억 3,600만 달러)의 연구개발 보조금을 제공한다. 신에너지산업기술종합개발기구(NEDO)를 통해 지원되며 물리적 AI 연구 활성화를 목표로 한다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184942-japan-backs-sakana-ai-with-up-to-136m-for-physical-ai-research/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "company": "PocketSign",
+   "sector": "핀테크",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Mizuho Bank",
+    "Hokkoku Bank"
+   ],
+   "lead_investor": null,
+   "country": "일본",
+   "region": "동아시아",
+   "ai_summary_ko": "도쿄 기반 금융기술 회사 PocketSign이 미즈호은행과 호쿠코쿠은행으로부터 비공개 규모의 은행 차입금을 조달했다. 2022년 설립 이후 지분과 채무를 합친 누적 펀딩이 24.2억 엔에 도달했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184946-pocketsign-raises-bank-debt-lifting-total-funding-to-14-9m/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "company": "Chengdu Gaotong Isotope",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 600.0,
+    "currency": "CNY",
+    "unit": "million"
+   },
+   "amount_usd": 89832000,
+   "stage": "그로스",
+   "investors": [],
+   "lead_investor": null,
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "중국 동위원소 방사능 기업인 Chengdu Gaotong Isotope가 성장 자본금 조달 라운드를 통해 약 6억 위안(약 8,970만 달러)을 모금했다. 이는 중국동위원소방사능공사(CIRC)의 자회사로서 핵 동위원소 사업 확대를 위한 투자다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184947-china-s-chengdu-gaotong-isotope-raises-89-7m-to-expand-nuclear-isotope-b/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "company": "Silicon Watch",
+   "sector": "AI",
+   "amount_original": {
+    "value": 100.0,
+    "currency": "CNY",
+    "unit": "million"
+   },
+   "amount_usd": 14972000,
+   "stage": "엔젤",
+   "investors": [
+    "Beijing Shunxi Fund",
+    "Fortune Capital",
+    "ENN Capital",
+    "Shuimu"
+   ],
+   "lead_investor": "Beijing Shunxi Fund",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "Beijing Shunxi Fund과 Fortune Capital이 주도한 엔젤 라운드에서 약 100만 CNY(약 1,500만 달러)를 조달했습니다. ENN Capital과 Shuimu도 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184951-silicon-watch-raises-15m-angel-round-for-ai-safety-tools/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "company": "Urban Harvest",
+   "sector": "기타",
+   "amount_original": {
+    "value": 22.6,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 22600000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": null,
+   "region": null,
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184956-urban-harvest-founder-says-it-raised-22-6m-at-332m-valuation/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "company": "Dreame Technology",
    "sector": "기타",
