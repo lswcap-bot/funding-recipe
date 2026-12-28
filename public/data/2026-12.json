@@ -2,6 +2,54 @@
  "month": "2026-12",
  "deals": [
   {
+   "date": "2026-12-27",
+   "company": "Dragonfly Wing Dynamics",
+   "sector": "모빌리티",
+   "amount_original": {
+    "value": 0.0,
+    "currency": "CNY",
+    "unit": "million"
+   },
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Zhongguancun Capital",
+    "Aviation Investment Group",
+    "Shunde Kechuang"
+   ],
+   "lead_investor": null,
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "중국의 전기수직이착륙항공기(eVTOL) 스타트업 Dragonfly Wing Dynamics가 초기 단계 라운드에서 수천만 위안을 조달했습니다. Zhongguancun Capital, Aviation Investment Group, Shunde Kechuang이 투자했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/184996-china-s-dragonfly-wing-raises-tens-of-millions-rmb-for-joby-style-evtol/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "company": "OpenGraph Labs",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "프리시드",
+   "investors": [
+    "NAVER"
+   ],
+   "lead_investor": "NAVER",
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "OpenGraph Labs는 로봇 손을 훈련하기 위한 촉각 및 비전 데이터를 수집하고 처리하는 물리 AI 스타트업입니다. NAVER로부터 프리시드 투자를 유치했으며, 미국의 주요 기술 기업 5곳 중 4곳과 계약을 체결했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185001-naver-backs-tactile-data-startup-that-signed-four-of-five-us-big-tech-fi/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-26",
    "company": "Junior Kuppanna",
    "sector": "푸드테크",
