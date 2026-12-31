@@ -2,6 +2,755 @@
  "month": "2026-12",
  "deals": [
   {
+   "date": "2026-12-31",
+   "company": "Blaize Holdings",
+   "sector": "AI",
+   "amount_original": {
+    "value": 2.3,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 2300000,
+   "stage": "브릿지",
+   "investors": [],
+   "lead_investor": null,
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "Blaize Holdings는 AI 칩 회사로서 2026년 12월 30일 기존 투자자들로부터 $2.3M 규모의 선순위 담보 전환사채 펀딩을 완료했습니다. 회사는 추가 자금 필요성을 경고하고 있습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185888-blaize-raises-2-3m-bridge-note-as-it-warns-it-needs-more-cash/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "company": "Vennre",
+   "sector": "SaaS",
+   "amount_original": {
+    "value": 9.6,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 9600000,
+   "stage": "프리시리즈A",
+   "investors": [],
+   "lead_investor": null,
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "Vennre는 디지털 프라이빗 마켓 플랫폼으로 2026년 사용자 베이스를 3배 이상 확대했으며, $9.6M의 프리시리즈A 펀딩을 유치했습니다. 플랫폼의 누적 투자액은 연말까지 $55M을 초과할 것으로 예상됩니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185889-vennre-triples-user-base-after-9-6m-pre-series-a/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "company": "Aleph Technologies",
+   "sector": "기타",
+   "amount_original": {
+    "value": 2.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 2000000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": null,
+   "region": null,
+   "ai_summary_ko": null,
+   "sources": [
+    {
+     "name": "KrASIA",
+     "url": "https://kr-asia.com/deals-in-brief-wondermind-raises-series-a-funding-aleph-technologies-snags-usd-2-million-in-backing-seven-china-investments-and-more"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "intoDNA",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 1.0,
+    "currency": "EUR",
+    "unit": "million"
+   },
+   "amount_usd": 1059700,
+   "stage": "프리시드",
+   "investors": [
+    "Bitspiration Biotech III"
+   ],
+   "lead_investor": "Bitspiration Biotech III",
+   "country": "폴란드",
+   "region": "유럽",
+   "ai_summary_ko": "폴란드 바이오텍 기업 intoDNA가 Bitspiration VC의 바이오테크 펀드인 Bitspiration Biotech III 주도로 100만 유로를 조성했습니다. 미국 시장 진출을 목표로 하는 초기 단계 투자이며, 회사는 Jagiellonian University에서 분사한 암 진단 개발 회사입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185738-intodna-raises-1-million-to-fund-us-expansion-in-cancer-diagnostics/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "VUI Labs",
+   "sector": "AI",
+   "amount_original": {
+    "value": 15.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 15000000,
+   "stage": "프리시리즈A",
+   "investors": [
+    "Yunqi Partners",
+    "HKSTP Co-Acceleration Fund"
+   ],
+   "lead_investor": "Yunqi Partners",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "음성 AI 개발사 VUI Labs(유성월반 지능 기술)가 프리시리즈A 라운드에서 1,500만 달러(약 1억 위안)를 조달했습니다. 윤치 파트너스와 HKSTP 공동가속화 펀드가 주도 투자자로 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185751-china-s-vui-labs-raises-15m-pre-a-for-voice-ai/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Arctic Bioscience",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 2.8,
+    "currency": "NOK",
+    "unit": "million"
+   },
+   "amount_usd": 279328,
+   "stage": "브릿지",
+   "investors": [
+    "Brødrene Vartdal AS"
+   ],
+   "lead_investor": null,
+   "country": "노르웨이",
+   "region": "유럽",
+   "ai_summary_ko": "노르웨이 바이오테크 기업 Arctic Bioscience가 기존 주주로부터 280만 NOK(약 28만 달러) 규모의 전환사채를 조달했습니다. 두 명의 이사회 멤버와 연계된 투자자들이 전체 금액을 인수했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185757-arctic-bioscience-raises-280k-convertible-loan-from-insiders/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Ewally",
+   "sector": "핀테크",
+   "amount_original": {
+    "value": 22.5,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 22500000,
+   "stage": "비공개",
+   "investors": [
+    "Carrefour"
+   ],
+   "lead_investor": "Carrefour",
+   "country": "브라질",
+   "region": "남미",
+   "ai_summary_ko": "브라질의 핀테크 Ewally는 Carrefour로부터 미화 2,250만 달러를 투자받았으나 회사를 폐지할 계획이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185763-brazil-s-ewally-to-shut-after-carrefour-pumped-in-r-88m/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Beijing Qianjue Technology",
+   "sector": "로보틱스",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시리즈 B",
+   "investors": [
+    "Ning Chuangtou",
+    "Zhongshan Sci-Tech Innovation Fund"
+   ],
+   "lead_investor": null,
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "베이징 첨진 테크놀로지가 로봇 '브레인' 소프트웨어 사업으로 수억 위안 규모의 시리즈 B 라운드를 종료했다. 닝 창투와 중산 과학기술혁신펀드가 공동 주도했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185780-qianjue-raises-hundreds-of-millions-of-yuan-in-series-b-for-robot-brain/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Liangwei Biotech",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 300.0,
+    "currency": "CNY",
+    "unit": "million"
+   },
+   "amount_usd": 45030000,
+   "stage": "그로스",
+   "investors": [
+    "Guofang Capital-managed Yangtze"
+   ],
+   "lead_investor": "Guofang Capital-managed Yangtze",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "중국 합성생물학 회사 리앙웨이 바이오테크가 황 화합물 바이오 제조 사업을 확대하기 위해 3억 위안(약 4,500만 달러)의 후기 단계 전략 투자 라운드를 종료했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185782-liangwei-biotech-raises-45m-to-scale-sulfur-compound-bio-manufacturing/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Bayuegua Technology",
+   "sector": "기타",
+   "amount_original": {
+    "value": 100.0,
+    "currency": "CNY",
+    "unit": "million"
+   },
+   "amount_usd": 15010000,
+   "stage": "비공개",
+   "investors": [
+    "Shanghai Guofang",
+    "Shunxi Fund"
+   ],
+   "lead_investor": null,
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "베이징 소재 바유에과 테크놀로지가 정부 및 산업 펀드로부터 약 1억 위안(약 1,500만 달러)을 유치했다. 투자자는 상하이 궈팡과 순시 펀드 등이 참여했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185783-bayuegua-raises-15m-for-its-patent-data-platform/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Angkun Semiconductor",
+   "sector": "기타",
+   "amount_original": {
+    "value": 1000000000.0,
+    "currency": "CNY",
+    "unit": "unit"
+   },
+   "amount_usd": 150100000,
+   "stage": "시리즈 D+",
+   "investors": [
+    "Futeng Capital"
+   ],
+   "lead_investor": "Futeng Capital",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "베이징 광학 웨이퍼 검사·측정 장비 제조사 Angkun Semiconductor이 10억 위안(약 1억 5천만 달러) 규모의 후기 단계 전략 투자를 유치했다. 상하이 국영 투자사 Futeng Capital이 주도 투자사로 참여했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185786-angkun-raises-150m-to-break-kla-s-grip-on-chip-inspection/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "ActionFit",
+   "sector": "게임",
+   "amount_original": {
+    "value": 5000000000.0,
+    "currency": "KRW",
+    "unit": "unit"
+   },
+   "amount_usd": 3749800,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "한국",
+   "region": "동아시아",
+   "ai_summary_ko": "한국 모바일 게임 스튜디오 ActionFit이 정부 보조금 50억 원(약 375만 달러)을 확보했다. 이 자금은 모바일 게임에서 플레이어의 상호작용을 분석하고 예측하는 AI 도구 개발에 사용될 예정이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185790-south-korea-s-actionfit-lands-3-75m-grant-for-player-behavior-ai/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Peptidus Biotech",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 1.5,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 1500000,
+   "stage": "시드",
+   "investors": [
+    "SP Ventures",
+    "The Ganesha Lab",
+    "Air Capital",
+    "Emerge"
+   ],
+   "lead_investor": null,
+   "country": "브라질",
+   "region": "중남미",
+   "ai_summary_ko": "브라질 스타트업 Peptidus Biotech가 인공지능으로 동물 질병 치료용 펩타이드를 설계하는 사업을 하고 있으며, $150만의 시드 펀딩을 조달했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185806-peptidus-raises-1-5m-seed-to-design-animal-health-peptides-with-ai/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Our Bond",
+   "sector": "보안",
+   "amount_original": {
+    "value": 2.75,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 2750000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "뉴욕 기반 AI 개인보안 회사 Our Bond가 Nasdaq에 OBAI로 상장되어 있으며, 기존 주주들로부터 최대 $275만 규모의 우선주 사모 배치 계약을 체결했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185807-bond-raises-up-to-2-75m-pipe-from-backers-who-have-held-on-since-2018/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Biofrontera",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 7.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 7000000,
+   "stage": "비공개",
+   "investors": [
+    "Rosalind Advisors",
+    "AIGH Capital Management"
+   ],
+   "lead_investor": null,
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "매사추세츠주 Woburn 기반 생물의약품 회사 Biofrontera가 기존 투자자 Rosalind Advisors와 AIGH Capital Management로부터 $700만의 전환우선주 사모 배치를 통해 자금을 조달했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185808-biofrontera-raises-7m-to-cut-debt-ahead-of-2027-drug-launch/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Foundry BioSciences",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 10.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 10000000,
+   "stage": "비공개",
+   "investors": [
+    "Yunqi Capital",
+    "Baidu Ventures"
+   ],
+   "lead_investor": "Yunqi Capital",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "광동 기반 스타트업 Foundry BioSciences가 생성형 AI로 단백질을 설계하는 사업을 하고 있으며, Yunqi Capital이 주도한 수천만 달러 규모의 초기 단계 투자 라운드를 유치했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185810-yunqi-leads-tens-of-millions-round-in-ai-protein-startup-foundry-bio/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Silicon Life",
+   "sector": "헬스케어",
+   "amount_original": {
+    "value": 60.0,
+    "currency": "CNY",
+    "unit": "million"
+   },
+   "amount_usd": 9006000,
+   "stage": "프리시리즈A",
+   "investors": [
+    "Yuanming Capital",
+    "Luxin Venture Capital"
+   ],
+   "lead_investor": null,
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "우한 소재 의료기기 회사 Silicon Life가 뇌신호 기반 인공방광 개발을 위해 Yuanming Capital과 Luxin Venture Capital이 공동 주도하는 프리A 라운드에서 6천만 위안 이상을 모금했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185816-china-s-silicon-life-raises-9m-to-build-a-brain-signal-artificial-bladde/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "WeBrain",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시드",
+   "investors": [
+    "Valrosa Holding"
+   ],
+   "lead_investor": "Valrosa Holding",
+   "country": "오스트리아",
+   "region": "유럽",
+   "ai_summary_ko": "오스트리아의 AI 스타트업 WeBrain이 AI 관리 도구 개발을 위해 Valrosa Holding이 주도하는 초기 단계 투자라운드에서 6자리 수의 투자금을 유치했으며, 별도의 스위스 투자자가 7자리 수의 약정을 체결했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185818-webrain-lands-six-figure-round-from-valrosa-for-ai-management-tool/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Rongjun Technology",
+   "sector": "모빌리티",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시리즈 B",
+   "investors": [
+    "Qianhai Fangzhou"
+   ],
+   "lead_investor": "Qianhai Fangzhou",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "중국의 전기·지능형 자동차용 분산형 드라이브 제어 시스템 개발사 Rongjun Technology가 Qianhai Fangzhou로부터 수천만 위안대의 시리즈 B 투자를 유치했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185822-rongjun-technology-raises-tens-of-millions-of-yuan-in-series-b-for-wheel/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "SHAKED",
+   "sector": "푸드테크",
+   "amount_original": {
+    "value": 100000.0,
+    "currency": "USD",
+    "unit": "unit"
+   },
+   "amount_usd": 100000,
+   "stage": "시드",
+   "investors": [
+    "Hassan Ezzeddine",
+    "Christine Assouad"
+   ],
+   "lead_investor": null,
+   "country": "레바논",
+   "region": "중동/아프리카",
+   "ai_summary_ko": "레바논의 스포츠 영양 스타트업 SHAKED가 Shark Tank Lebanon에서 투자자 Hassan Ezzeddine과 Christine Assouad로부터 10만 달러를 투자받았으며, 이는 33% 지분에 해당한다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185823-lebanon-s-shaked-lands-100k-angel-deal-on-shark-tank/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "BambooCloud",
+   "sector": "보안",
+   "amount_original": {
+    "value": 45.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 45000000,
+   "stage": "시리즈 D",
+   "investors": [
+    "Shenzhen Nanshan Strategic"
+   ],
+   "lead_investor": null,
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "중국의 아이덴티티 접근 관리(IAM) 제공업체 BambooCloud가 시리즈 D 라운드에서 약 4,500만 달러(3억 위안)를 조달했습니다. 본 라운드는 선전 난산 전략 등 3개의 국가 연계 투자자들이 지원했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185834-bamboocloud-raises-45m-series-d-for-ai-agent-identity-management/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Aptera Motors",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 10.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 10000000,
+   "stage": "비공개",
+   "investors": [],
+   "lead_investor": null,
+   "country": null,
+   "region": "북미",
+   "ai_summary_ko": "태양광 전기자동차 제조업체 Aptera Motors가 $1,000만의 유상증자를 통해 자금을 조달했습니다. 이는 생산 단계로의 진출을 추진하기 위한 자금 조달로, B급 보통주 877만주를 주식당 $1.14에 판매했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185838-aptera-raises-10m-as-solar-ev-maker-chases-production/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Coza",
+   "sector": "푸드테크",
+   "amount_original": {
+    "value": 2.99,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 2990000,
+   "stage": "시리즈 A",
+   "investors": [
+    "Lotte Ventures"
+   ],
+   "lead_investor": "Lotte Ventures",
+   "country": "한국",
+   "region": "동아시아",
+   "ai_summary_ko": "한국의 수면 보조 식품 브랜드 Coza가 Lotte Ventures의 주도 하에 시리즈 A에서 299만 달러를 유치했다. 이 회사는 취침 전 음료, 식물성 멜라토닌 샷, 그래놀라, 젤리 등 수면 개선을 목표로 한 제품을 판매하고 있다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185845-korean-sleep-food-brand-coza-raises-2-99m-series-a/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Continuity Biosciences",
+   "sector": "바이오",
+   "amount_original": {
+    "value": 12.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 12000000,
+   "stage": "비공개",
+   "investors": [
+    "Private investors"
+   ],
+   "lead_investor": null,
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "Continuity Biosciences는 정밀 약물 전달 플랫폼을 개발하는 플로리다 주 바이오테크 스타트업으로, 민간 투자자들로부터 1,200만 달러 이상의 투자를 유치했다. Gates Foundation의 지원을 받고 있으며 SEC 제출 서류에 따르면 이번 펀딩을 통해 약물 전달 기술 개발을 진행할 계획이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185854-gates-foundation-backed-continuity-raises-12m-for-drug-delivery-work/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Vocals",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "프리시드",
+   "investors": [
+    "Abac Nest Ventures",
+    "4Founders Capital"
+   ],
+   "lead_investor": "Abac Nest Ventures",
+   "country": null,
+   "region": null,
+   "ai_summary_ko": "유지보수 기술자를 위한 음성 AI 어시스턴트를 개발하는 스타트업 Vocals가 프리시드 라운드에서 €1.3M을 유치했습니다. Abac Capital의 벤처암인 Abac Nest Ventures가 주도했으며, 4Founders Capital 등이 참여했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185856-vocals-raises-1-3m-for-its-voice-ai-agent-for-maintenance-techs/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Video Rebirth",
+   "sector": "AI",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Xingyun Technology"
+   ],
+   "lead_investor": "Xingyun Technology",
+   "country": "싱가포르",
+   "region": "동남아",
+   "ai_summary_ko": "싱가포르 기반 AI 비디오 스타트업 Video Rebirth가 Xingyun Technology로부터 전략적 투자를 유치했으며, 양사는 BACH 비디오 모델 판매를 위한 협력 계약을 체결했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185860-xingyun-takes-1-stake-in-video-rebirth-to-sell-bach-video-models/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Dvar AI",
+   "sector": "AI",
+   "amount_original": {
+    "value": 6.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 6000000,
+   "stage": "프리시드",
+   "investors": [
+    "General Catalyst",
+    "Picus Capital",
+    "QED Investors"
+   ],
+   "lead_investor": null,
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "벵갈루루 기반 Dvar AI가 AI 배포 도구 개발을 위해 제너럴 카탈리스트와 피쿠스 캐피탈이 주도하는 프리시드 라운드에서 600만 달러를 조성했다. QED 인베스터스 및 엔젤 투자자들도 참여했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185863-dvar-ai-raises-6m-pre-seed-to-build-ai-deployment-tools/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Santroll",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 100.0,
+    "currency": "CNY",
+    "unit": "million"
+   },
+   "amount_usd": 15010000,
+   "stage": "시리즈 A",
+   "investors": [
+    "Shenzhen EHang Oriental Low-Altitude Economy"
+   ],
+   "lead_investor": "Shenzhen EHang Oriental Low-Altitude Economy",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "청두 소재 전기추진시스템 개발사 Santroll이 eVTOL 및 저고도 항공기용 전기추진시스템 개발을 위해 1억 위안(약 1,500만 달러) 규모의 시리즈 A2 라운드 펀딩을 완료했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185870-santroll-raises-15m-series-a-for-evtol-power-systems/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "A1A Beach Club",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "시드",
+   "investors": [
+    "Erik Yehezkel"
+   ],
+   "lead_investor": "Erik Yehezkel",
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "마이애미 비치의 짐, 커뮤니티 센터, 의류 브랜드인 A1A Beach Club이 현지 기업가이자 투자자인 Erik Yehezkel로부터 에인절 투자를 유치했다. 2026년 12월에 딜을 발표했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185872-miami-investor-erik-yehezkel-backs-a1a-beach-club-in-angel-deal/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Kayro",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "브릿지",
+   "investors": [
+    "CV Idexo",
+    "Norte Ventures"
+   ],
+   "lead_investor": "CV Idexo",
+   "country": "케이만 제도",
+   "region": "중남미",
+   "ai_summary_ko": "케이만 제도 기반 회사 카이로가 CV Idexo와 Norte Ventures가 주도하는 미래지분약정(SAFE)을 통해 비공개 규모의 전환형 자금조달을 실시했습니다. 금액은 공개되지 않았으며, 사업 성장을 위한 자본 조달로 추정됩니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185875-kayro-raises-undisclosed-safe-led-by-cv-idexo-and-norte-ventures/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "company": "Bushiroad",
+   "sector": "게임",
+   "amount_original": {
+    "value": 2343528000.0,
+    "currency": "JPY",
+    "unit": "unit"
+   },
+   "amount_usd": 14419259,
+   "stage": "비공개",
+   "investors": [
+    "SBI Holdings"
+   ],
+   "lead_investor": "SBI Holdings",
+   "country": "일본",
+   "region": "동아시아",
+   "ai_summary_ko": "일본 엔터테인먼트 회사 부시로드가 금융 그룹 SBI 홀딩스로부터 약 1,440만 달러(약 234억 3,500만 엔)를 주식 처분을 통해 조달했습니다. 이는 광범위한 자본 및 사업 제휴의 일환으로, 트레이딩 카드 판매를 2배로 늘리기 위한 목표를 추진하기 위함입니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/185877-bushiroad-raises-14-4m-from-sbi-to-double-trading-card-sales/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-30",
    "company": "Pebblous",
    "sector": "AI",
@@ -1611,6 +2360,10 @@
     {
      "name": "Dealroom",
      "url": "https://dealroom.co/news/185062-wondermind-lands-multi-million-dollar-series-a-for-indonesia-edtech-push/"
+    },
+    {
+     "name": "KrASIA",
+     "url": "https://kr-asia.com/deals-in-brief-wondermind-raises-series-a-funding-aleph-technologies-snags-usd-2-million-in-backing-seven-china-investments-and-more"
     }
    ]
   },
@@ -3247,8 +4000,12 @@
    "date": "2026-12-22",
    "company": "Dreame",
    "sector": "기타",
-   "amount_original": null,
-   "amount_usd": null,
+   "amount_original": {
+    "value": 2.0,
+    "currency": "CNY",
+    "unit": "billion"
+   },
+   "amount_usd": 300200000,
    "stage": "비공개",
    "investors": [
     "JD.com"
@@ -3261,6 +4018,10 @@
     {
      "name": "TechNode",
      "url": "https://technode.com/2026/12/22/dreame-reportedly-in-funding-talks-with-jd-com-as-robot-vacuum-shipments-plunge/"
+    },
+    {
+     "name": "KrASIA",
+     "url": "https://kr-asia.com/jd-com-plans-rmb-2-billion-investment-in-cash-strapped-dreame"
     }
    ]
   },
