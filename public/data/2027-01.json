@@ -1,0 +1,189 @@
+{
+ "month": "2027-01",
+ "deals": [
+  {
+   "date": "2027-01-02",
+   "company": "ZIWO",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Amplify Growth Fund"
+   ],
+   "lead_investor": "Amplify Growth Fund",
+   "country": null,
+   "region": "중동/아프리카",
+   "ai_summary_ko": "ZIWO는 아랍어 중심의 클라우드 기반 콜센터 플랫폼으로, Ajeej Capital이 관리하는 Amplify Growth Fund로부터 전략적 성장 부채 투자를 확보했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/186173-ziwo-lands-growth-debt-to-scale-arabic-first-contact-centre-across-mena/"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "company": "FLIP",
+   "sector": "기타",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "브릿지",
+   "investors": [
+    "Golden Key Investment Partners"
+   ],
+   "lead_investor": "Golden Key Investment Partners",
+   "country": "한국",
+   "region": "동아시아",
+   "ai_summary_ko": "FLIP은 청각장애인을 꽃배달원으로 훈련하고 고용하는 한국 스타트업이다. Golden Key Investment Partners로부터 브릿지 라운드 투자를 유치했으며 투자 금액은 공개되지 않았다. 자금은 기업을 대상으로 하는 새로운 서비스 확장에 사용될 계획이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/186093-flip-raises-bridge-round-to-expand-deaf-florist-model-to-companies/"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "company": "BrainCrew",
+   "sector": "AI",
+   "amount_original": {
+    "value": 2.5,
+    "currency": "KRW",
+    "unit": "billion"
+   },
+   "amount_usd": 1882025,
+   "stage": "시리즈 A",
+   "investors": [
+    "Insight Equity Partners"
+   ],
+   "lead_investor": "Insight Equity Partners",
+   "country": null,
+   "region": "유럽",
+   "ai_summary_ko": "BrainCrew는 기업이 업무용 AI 에이전트를 구축하고 관리할 수 있는 플랫폼을 제공한다. Insight Equity Partners로부터 25억 원(약 188만 달러) 규모의 시리즈 A 투자를 유치했다. 이 자금은 AI 에이전트 플랫폼의 개발 및 확장에 사용될 예정이다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/186094-braincrew-raises-1-88m-series-a-for-enterprise-ai-agent-platform/"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "company": "Buckstop",
+   "sector": "에너지",
+   "amount_original": {
+    "value": 2.0,
+    "currency": "USD",
+    "unit": "million"
+   },
+   "amount_usd": 2000000,
+   "stage": "프리시드",
+   "investors": [
+    "Cox Enterprises"
+   ],
+   "lead_investor": "Cox Enterprises",
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "Buckstop은 미국 태양광 농장의 가치를 평가하는 레지스트리를 구축하는 스타트업으로, Cox Enterprises를 포함한 투자자로부터 200만 달러의 프리시드 펀딩을 조달했습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/186095-buckstop-raises-2m-to-value-us-solar-farms-backed-by-cox-enterprises/"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "company": "Visionox Technology",
+   "sector": "기타",
+   "amount_original": {
+    "value": 1.5,
+    "currency": "CNY",
+    "unit": "billion"
+   },
+   "amount_usd": 225000000,
+   "stage": "비공개",
+   "investors": [
+    "Hefei Jianshu Investment Co., Ltd."
+   ],
+   "lead_investor": "Hefei Jianshu Investment Co., Ltd.",
+   "country": "중국",
+   "region": "동아시아",
+   "ai_summary_ko": "Visionox Technology가 관련 회사인 Hefei Jianshu Investment Co., Ltd.로부터 15억 위안(약 2억 2,500만 달러) 규모의 영구 부채 자금조달을 받았습니다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/186096-visionox-lands-cny1-5b-225m-perpetual-debt-from-related-party/"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "company": "Fasqon",
+   "sector": "핀테크",
+   "amount_original": {
+    "value": 5.0,
+    "currency": "EUR",
+    "unit": "million"
+   },
+   "amount_usd": 5292500,
+   "stage": "시드",
+   "investors": [],
+   "lead_investor": null,
+   "country": "포르투갈",
+   "region": "유럽",
+   "ai_summary_ko": "리스본 기반 네오뱅크 Fasqon이 국경 간 금융 거래가 필요한 기업과 개인을 대상으로 500만 유로 규모의 시드 펀딩을 확보했으며, 이 중 전략적 리드 투자자로부터 100만 유로의 앵커 딜을 체결했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/186158-fasqon-lands-1m-anchor-deal-in-5m-seed-for-ai-native-neobank/"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "company": "IntroApp",
+   "sector": "SaaS",
+   "amount_original": null,
+   "amount_usd": null,
+   "stage": "비공개",
+   "investors": [
+    "Kibbutz Fund"
+   ],
+   "lead_investor": "Kibbutz Fund",
+   "country": "미국",
+   "region": "북미",
+   "ai_summary_ko": "IntroApp은 직업 구직자, 모집담당자, 창업자 등 전문가들이 네트워크 연결을 돕는 개인 CRM 플랫폼으로, Kibbutz Fund로부터 투자를 유치했다.",
+   "sources": [
+    {
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/186166-introapp-raises-from-kibbutz-fund-to-challenge-boardy-and-happenstance/"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "company": "Zepto",
+   "sector": "기타",
+   "amount_original": {
+    "value": 444.0,
+    "currency": "INR",
+    "unit": "crore"
+   },
+   "amount_usd": 47472480,
+   "stage": "프리시리즈A",
+   "investors": [],
+   "lead_investor": null,
+   "country": "인도",
+   "region": "남아시아",
+   "ai_summary_ko": "Zepto가 프리IPO 배치를 통해 Rs 444 crore를 조달했다. 회사는 2026년 12월 31일에 액면가 Rs 10인 의무전환우선주 145백만주를 주당 Rs 30.63에 배정했다.",
+   "sources": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2027/01/zepto-raises-rs-444-cr-in-pre-ipo-placement-led-by-glade-brook"
+    }
+   ]
+  }
+ ]
+}
